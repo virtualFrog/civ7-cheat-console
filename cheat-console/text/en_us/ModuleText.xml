@@ -118,18 +118,6 @@
 		<Row Tag="LOC_CHEAT_CONSOLE_CELEBRATE">
 			<Text>Start celebration</Text>
 		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES">
-			<Text>Attributes</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ADD_POINT">
-			<Text>+1 point</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_POLICIES">
-			<Text>Policies</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ADD_SLOT">
-			<Text>+1 slot</Text>
-		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_MAP">
 			<Text>Map</Text>
 		</Row>
@@ -138,12 +126,6 @@
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG">
 			<Text>Remove fog of war</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT">
-			<Text>+1 Attribute point</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT">
-			<Text>+1 Policy slot</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED">
 			<Text>Celebration started.</Text>
@@ -213,12 +195,6 @@
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION">
 			<Text>Finish production</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION">
-			<Text>+1 population</Text>
-		</Row>
-		<Row Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT">
-			<Text>+1 resource slot</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_ON">
 			<Text>On</Text>
@@ -396,6 +372,225 @@
 		</Row>
 		<Row Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION">
 			<Text>Spawn units, place or grant resources, add great works and yields, repair settlements and more. Press F2 in game or use the wand button at the top left. Disabled in online multiplayer.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES">
+			<Text>Attribute points</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_POLICIES">
+			<Text>Policy slots</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_DIPLOMACY">
+			<Text>Diplomacy</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_TECHS">
+			<Text>All technologies</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_CIVICS">
+			<Text>All civics</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_OF_THIS_AGE">
+			<Text>Of the current Age</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LEARN_ALL">
+			<Text>Learn all</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CONFIRM">
+			<Text>Click again</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LEARNING">
+			<Text>Learning {1_Text} entries...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LEARNED">
+			<Text>Learned: {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LEARN_FAILED">
+			<Text>The game did not grant anything.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NOTHING_LEFT">
+			<Text>Everything available is already learned.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_POPULATION">
+			<Text>Population</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESOURCE_SLOTS">
+			<Text>Resource slots</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AMOUNT">
+			<Text>Amount per click</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AMOUNT_NOTE">
+			<Text>For the two rows below</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_DECLARE_WAR">
+			<Text>Declare war</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FORM_ALLIANCE">
+			<Text>Form alliance</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AT_WAR">
+			<Text>At war</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALLIED">
+			<Text>Allied</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NOBODY_MET">
+			<Text>You have not met another civilization yet.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RELATION_CHANGED">
+			<Text>{1_Text}: relationship is now {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RELATION_SAME">
+			<Text>{1_Text}: the relationship did not change.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_WAR_DECLARED">
+			<Text>You are now at war with {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_WAR_FAILED">
+			<Text>The game did not start a war with {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALREADY_WAR">
+			<Text>you are already at war</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALREADY_ALLIED">
+			<Text>you are already allied</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALLIANCE_FORMED">
+			<Text>{1_Text} is now your ally.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALLIANCE_PROPOSED">
+			<Text>Alliance proposed to {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALLIANCE_REFUSED">
+			<Text>not allowed yet, improve the relationship first</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TERRAIN">
+			<Text>Terrain</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_BIOMES">
+			<Text>Biomes</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FEATURES">
+			<Text>Features</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SEARCH_MAP">
+			<Text>Search terrain</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_FEATURE">
+			<Text>Remove feature</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FEATURE_REMOVED">
+			<Text>Feature removed at {1_Text}, {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_BUILT">
+			<Text>something is built on this tile</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_OCCUPIED">
+			<Text>move the unit off this tile first</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_WATER">
+			<Text>land stays land and water stays water</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_SPECIAL">
+			<Text>rivers and natural wonders cannot be changed</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_MAP">
+			<Text>Pick a terrain or feature, then click tiles on the map.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_DIPLOMACY">
+			<Text>Shows every civilization you have met.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FOR">
+			<Text>For:</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_YOU">
+			<Text>You</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PREVIOUS_CIV">
+			<Text>Previous civilization</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NEXT_CIV">
+			<Text>Next civilization</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_OTHER">
+			<Text>Everything you give here goes to {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AGE_PROGRESS">
+			<Text>Age progress</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AGE_NOTE">
+			<Text>{1_Text} of {2_Text}, for all players</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AGE_NOW">
+			<Text>Age progress is now {1_Text} of {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AGE_SAME">
+			<Text>The Age progress did not change.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AGE_OVER">
+			<Text>The Age is over. End your turn to move on.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY">
+			<Text>Upgrade to city</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE">
+			<Text>At the normal gold price</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY">
+			<Text>This is already a city.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADING">
+			<Text>Upgrading...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADED">
+			<Text>Now a city.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED">
+			<Text>Not possible right now. Do you have enough gold?</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTOPLAY">
+			<Text>Autoplay</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_NOTE">
+			<Text>Turns the computer plays for you</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_RUNNING">
+			<Text>The computer is playing. Turns: {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_ENDED">
+			<Text>You are in control again.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_UNIT">
+			<Text>Remove unit</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVING_UNIT">
+			<Text>Removing {1_Text}...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNIT_REMOVED">
+			<Text>{1_Text} removed at {2_Text}, {3_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNIT_NOT_REMOVED">
+			<Text>The game did not remove {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_UNIT_HERE">
+			<Text>there is no unit on this tile</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TOWN">
+			<Text>Town</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_NO_SETTLEMENT">
+			<Text>choose a land tile without mountains</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MAKE_PEACE">
+			<Text>Make peace</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PEACE_MADE">
+			<Text>You are now at peace with {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PEACE_PROPOSED">
+			<Text>Peace offered to {1_Text}, no answer yet.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED">
+			<Text>Still at war with {1_Text}.</Text>
 		</Row>
 	</EnglishText>
 </Database>

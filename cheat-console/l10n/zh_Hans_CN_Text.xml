@@ -118,18 +118,6 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="zh_Hans_CN">
 			<Text>开始庆典</Text>
 		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="zh_Hans_CN">
-			<Text>属性</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="zh_Hans_CN">
-			<Text>+1 点</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="zh_Hans_CN">
-			<Text>政策</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="zh_Hans_CN">
-			<Text>+1 槽位</Text>
-		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="zh_Hans_CN">
 			<Text>地图</Text>
 		</Replace>
@@ -138,12 +126,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="zh_Hans_CN">
 			<Text>移除战争迷雾</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="zh_Hans_CN">
-			<Text>属性点 +1</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="zh_Hans_CN">
-			<Text>政策槽位 +1</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="zh_Hans_CN">
 			<Text>庆典已开始。</Text>
@@ -213,12 +195,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="zh_Hans_CN">
 			<Text>完成生产</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="zh_Hans_CN">
-			<Text>+1 人口</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="zh_Hans_CN">
-			<Text>+1 资源槽位</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="zh_Hans_CN">
 			<Text>开启</Text>
@@ -396,6 +372,225 @@
 		</Replace>
 		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="zh_Hans_CN">
 			<Text>生成单位，添加资源、巨作和产出，修复定居点等。在游戏中按 F2 或点击左上角的魔杖按钮。在线多人游戏中已禁用。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="zh_Hans_CN">
+			<Text>属性点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="zh_Hans_CN">
+			<Text>政策槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DIPLOMACY" Language="zh_Hans_CN">
+			<Text>外交</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TECHS" Language="zh_Hans_CN">
+			<Text>所有科技</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_CIVICS" Language="zh_Hans_CN">
+			<Text>所有市政</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OF_THIS_AGE" Language="zh_Hans_CN">
+			<Text>当前时代</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_ALL" Language="zh_Hans_CN">
+			<Text>全部学会</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CONFIRM" Language="zh_Hans_CN">
+			<Text>再次点击</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNING" Language="zh_Hans_CN">
+			<Text>正在学习 {1_Text} 项...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNED" Language="zh_Hans_CN">
+			<Text>已学会：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_FAILED" Language="zh_Hans_CN">
+			<Text>游戏未授予任何内容。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOTHING_LEFT" Language="zh_Hans_CN">
+			<Text>可学内容均已学会。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POPULATION" Language="zh_Hans_CN">
+			<Text>人口</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCE_SLOTS" Language="zh_Hans_CN">
+			<Text>资源槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT" Language="zh_Hans_CN">
+			<Text>每次点击数量</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT_NOTE" Language="zh_Hans_CN">
+			<Text>用于下面两行</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DECLARE_WAR" Language="zh_Hans_CN">
+			<Text>宣战</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FORM_ALLIANCE" Language="zh_Hans_CN">
+			<Text>缔结同盟</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AT_WAR" Language="zh_Hans_CN">
+			<Text>交战</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIED" Language="zh_Hans_CN">
+			<Text>同盟</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOBODY_MET" Language="zh_Hans_CN">
+			<Text>尚未遇见其他文明。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_CHANGED" Language="zh_Hans_CN">
+			<Text>{1_Text}：当前关系为 {2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_SAME" Language="zh_Hans_CN">
+			<Text>{1_Text}：关系未改变。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_DECLARED" Language="zh_Hans_CN">
+			<Text>已与{1_Text}交战。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_FAILED" Language="zh_Hans_CN">
+			<Text>未能与{1_Text}开战。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_WAR" Language="zh_Hans_CN">
+			<Text>已处于交战状态</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_ALLIED" Language="zh_Hans_CN">
+			<Text>已是同盟</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_FORMED" Language="zh_Hans_CN">
+			<Text>已与{1_Text}结盟。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_PROPOSED" Language="zh_Hans_CN">
+			<Text>已向{1_Text}提议结盟。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_REFUSED" Language="zh_Hans_CN">
+			<Text>暂不可行，请先改善关系</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TERRAIN" Language="zh_Hans_CN">
+			<Text>地形</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BIOMES" Language="zh_Hans_CN">
+			<Text>生物群系</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURES" Language="zh_Hans_CN">
+			<Text>地貌</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_MAP" Language="zh_Hans_CN">
+			<Text>搜索地形</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FEATURE" Language="zh_Hans_CN">
+			<Text>移除地貌</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURE_REMOVED" Language="zh_Hans_CN">
+			<Text>已移除 {1_Text}, {2_Text} 的地貌。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_BUILT" Language="zh_Hans_CN">
+			<Text>该地块已有建筑</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_OCCUPIED" Language="zh_Hans_CN">
+			<Text>请先移开该地块上的单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_WATER" Language="zh_Hans_CN">
+			<Text>陆地与水域不能互换</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_SPECIAL" Language="zh_Hans_CN">
+			<Text>河流和自然奇观无法更改</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_MAP" Language="zh_Hans_CN">
+			<Text>选择地形，然后点击地图上的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_DIPLOMACY" Language="zh_Hans_CN">
+			<Text>显示你遇见过的所有文明。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOR" Language="zh_Hans_CN">
+			<Text>对象：</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_YOU" Language="zh_Hans_CN">
+			<Text>自己</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PREVIOUS_CIV" Language="zh_Hans_CN">
+			<Text>上一个文明</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEXT_CIV" Language="zh_Hans_CN">
+			<Text>下一个文明</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_OTHER" Language="zh_Hans_CN">
+			<Text>此处给予的一切都归{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_PROGRESS" Language="zh_Hans_CN">
+			<Text>时代进度</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOTE" Language="zh_Hans_CN">
+			<Text>{1_Text} / {2_Text}，所有玩家共用</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOW" Language="zh_Hans_CN">
+			<Text>时代进度现为 {1_Text} / {2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_SAME" Language="zh_Hans_CN">
+			<Text>时代进度未改变。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_OVER" Language="zh_Hans_CN">
+			<Text>时代已结束，请结束回合。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY" Language="zh_Hans_CN">
+			<Text>转换为城市</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="zh_Hans_CN">
+			<Text>按正常金币价格</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="zh_Hans_CN">
+			<Text>这已经是城市。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADING" Language="zh_Hans_CN">
+			<Text>正在转换...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADED" Language="zh_Hans_CN">
+			<Text>现在是城市。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="zh_Hans_CN">
+			<Text>现在无法转换。金币足够吗？</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="zh_Hans_CN">
+			<Text>自动游玩</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_NOTE" Language="zh_Hans_CN">
+			<Text>由电脑代打的回合数</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_RUNNING" Language="zh_Hans_CN">
+			<Text>电脑正在游玩，回合数：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_ENDED" Language="zh_Hans_CN">
+			<Text>已恢复由你操控。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_UNIT" Language="zh_Hans_CN">
+			<Text>移除单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVING_UNIT" Language="zh_Hans_CN">
+			<Text>正在移除{1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_REMOVED" Language="zh_Hans_CN">
+			<Text>已移除 {2_Text}, {3_Text} 的{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_NOT_REMOVED" Language="zh_Hans_CN">
+			<Text>未能移除{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT_HERE" Language="zh_Hans_CN">
+			<Text>该地块上没有单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOWN" Language="zh_Hans_CN">
+			<Text>城镇</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_SETTLEMENT" Language="zh_Hans_CN">
+			<Text>请选择没有山脉的陆地地块</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAKE_PEACE" Language="zh_Hans_CN">
+			<Text>议和</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_MADE" Language="zh_Hans_CN">
+			<Text>已与{1_Text}议和。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_PROPOSED" Language="zh_Hans_CN">
+			<Text>已向{1_Text}提议议和，等待答复。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="zh_Hans_CN">
+			<Text>仍与{1_Text}交战。</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

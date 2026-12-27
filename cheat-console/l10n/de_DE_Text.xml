@@ -118,18 +118,6 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="de_DE">
 			<Text>Feier starten</Text>
 		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="de_DE">
-			<Text>Attribute</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="de_DE">
-			<Text>+1 Punkt</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="de_DE">
-			<Text>Politiken</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="de_DE">
-			<Text>+1 Platz</Text>
-		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="de_DE">
 			<Text>Karte</Text>
 		</Replace>
@@ -138,12 +126,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="de_DE">
 			<Text>Nebel entfernen</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="de_DE">
-			<Text>+1 Attributpunkt</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="de_DE">
-			<Text>+1 Politikplatz</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="de_DE">
 			<Text>Die Feier hat begonnen.</Text>
@@ -213,12 +195,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="de_DE">
 			<Text>Produktion beenden</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="de_DE">
-			<Text>+1 Bevölkerung</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="de_DE">
-			<Text>+1 Ressourcenplatz</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="de_DE">
 			<Text>An</Text>
@@ -396,6 +372,225 @@
 		</Replace>
 		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="de_DE">
 			<Text>Erschaffe Einheiten, erhalte Ressourcen, Große Werke und Erträge, repariere Siedlungen und mehr. Drücke im Spiel F2 oder den Zauberstab oben links. Im Online-Mehrspielermodus deaktiviert.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="de_DE">
+			<Text>Attributpunkte</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="de_DE">
+			<Text>Politikplätze</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DIPLOMACY" Language="de_DE">
+			<Text>Diplomatie</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TECHS" Language="de_DE">
+			<Text>Alle Technologien</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_CIVICS" Language="de_DE">
+			<Text>Alle Ausrichtungen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OF_THIS_AGE" Language="de_DE">
+			<Text>Des aktuellen Zeitalters</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_ALL" Language="de_DE">
+			<Text>Alle erforschen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CONFIRM" Language="de_DE">
+			<Text>Nochmals klicken</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNING" Language="de_DE">
+			<Text>{1_Text} Einträge werden erforscht...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNED" Language="de_DE">
+			<Text>Erforscht: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_FAILED" Language="de_DE">
+			<Text>Das Spiel hat nichts freigegeben.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOTHING_LEFT" Language="de_DE">
+			<Text>Alles Verfügbare ist bereits erforscht.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POPULATION" Language="de_DE">
+			<Text>Bevölkerung</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCE_SLOTS" Language="de_DE">
+			<Text>Ressourcenplätze</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT" Language="de_DE">
+			<Text>Menge pro Klick</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT_NOTE" Language="de_DE">
+			<Text>Für die zwei Zeilen darunter</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DECLARE_WAR" Language="de_DE">
+			<Text>Krieg erklären</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FORM_ALLIANCE" Language="de_DE">
+			<Text>Allianz schließen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AT_WAR" Language="de_DE">
+			<Text>Im Krieg</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIED" Language="de_DE">
+			<Text>Verbündet</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOBODY_MET" Language="de_DE">
+			<Text>Noch keine andere Zivilisation getroffen.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_CHANGED" Language="de_DE">
+			<Text>{1_Text}: Beziehung jetzt {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_SAME" Language="de_DE">
+			<Text>{1_Text}: Die Beziehung hat sich nicht geändert.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_DECLARED" Language="de_DE">
+			<Text>Krieg erklärt: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_FAILED" Language="de_DE">
+			<Text>Das Spiel hat keinen Krieg begonnen: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_WAR" Language="de_DE">
+			<Text>es herrscht bereits Krieg</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_ALLIED" Language="de_DE">
+			<Text>ihr seid bereits verbündet</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_FORMED" Language="de_DE">
+			<Text>Neue Allianz: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_PROPOSED" Language="de_DE">
+			<Text>Allianz vorgeschlagen: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_REFUSED" Language="de_DE">
+			<Text>noch nicht möglich, zuerst die Beziehung verbessern</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TERRAIN" Language="de_DE">
+			<Text>Gelände</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BIOMES" Language="de_DE">
+			<Text>Biome</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURES" Language="de_DE">
+			<Text>Merkmale</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_MAP" Language="de_DE">
+			<Text>Gelände suchen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FEATURE" Language="de_DE">
+			<Text>Merkmal entfernen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURE_REMOVED" Language="de_DE">
+			<Text>Merkmal bei {1_Text}, {2_Text} entfernt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_BUILT" Language="de_DE">
+			<Text>das Feld ist bebaut</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_OCCUPIED" Language="de_DE">
+			<Text>zuerst die Einheit vom Feld bewegen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_WATER" Language="de_DE">
+			<Text>Land bleibt Land und Wasser bleibt Wasser</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_SPECIAL" Language="de_DE">
+			<Text>Flüsse und Naturwunder sind unveränderbar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_MAP" Language="de_DE">
+			<Text>Gelände wählen, dann Felder auf der Karte anklicken.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_DIPLOMACY" Language="de_DE">
+			<Text>Zeigt alle Zivilisationen, die du getroffen hast.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOR" Language="de_DE">
+			<Text>Für:</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_YOU" Language="de_DE">
+			<Text>Dich</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PREVIOUS_CIV" Language="de_DE">
+			<Text>Vorherige Zivilisation</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEXT_CIV" Language="de_DE">
+			<Text>Nächste Zivilisation</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_OTHER" Language="de_DE">
+			<Text>Alles hier geht an: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_PROGRESS" Language="de_DE">
+			<Text>Zeitalter-Fortschritt</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOTE" Language="de_DE">
+			<Text>{1_Text} von {2_Text}, für alle</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOW" Language="de_DE">
+			<Text>Zeitalter-Fortschritt jetzt {1_Text} von {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_SAME" Language="de_DE">
+			<Text>Der Zeitalter-Fortschritt blieb gleich.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_OVER" Language="de_DE">
+			<Text>Das Zeitalter ist vorbei. Beende deine Runde.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY" Language="de_DE">
+			<Text>In Stadt umwandeln</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="de_DE">
+			<Text>Zum normalen Goldpreis</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="de_DE">
+			<Text>Das ist schon eine Stadt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADING" Language="de_DE">
+			<Text>Wird umgewandelt ...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADED" Language="de_DE">
+			<Text>Jetzt eine Stadt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="de_DE">
+			<Text>Gerade nicht möglich. Hast du genug Gold?</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="de_DE">
+			<Text>Autoplay</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_NOTE" Language="de_DE">
+			<Text>Runden, die der Computer spielt</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_RUNNING" Language="de_DE">
+			<Text>Der Computer spielt. Runden: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_ENDED" Language="de_DE">
+			<Text>Du hast wieder die Kontrolle.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_UNIT" Language="de_DE">
+			<Text>Einheit entfernen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVING_UNIT" Language="de_DE">
+			<Text>{1_Text} wird entfernt...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_REMOVED" Language="de_DE">
+			<Text>{1_Text} bei {2_Text}, {3_Text} entfernt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_NOT_REMOVED" Language="de_DE">
+			<Text>Das Spiel hat {1_Text} nicht entfernt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT_HERE" Language="de_DE">
+			<Text>auf diesem Feld steht keine Einheit</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOWN" Language="de_DE">
+			<Text>Gemeinde</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_SETTLEMENT" Language="de_DE">
+			<Text>wähle ein Landfeld ohne Berge</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAKE_PEACE" Language="de_DE">
+			<Text>Frieden schließen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_MADE" Language="de_DE">
+			<Text>Frieden geschlossen: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_PROPOSED" Language="de_DE">
+			<Text>Frieden angeboten, Antwort steht aus: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="de_DE">
+			<Text>Weiterhin im Krieg: {1_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

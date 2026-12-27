@@ -7,7 +7,12 @@ Press [b]F2[/b] in game, or click the wand button in the row at the top left.
 [*][b]Spawn units:[/b] pick a unit of the current Age, then click tiles on the map. Filter by type and tier.
 [*][b]Add resources:[/b] send them straight to your empire, or place and clear them on the map.
 [*][b]Get great works and inventory items.[/b]
-[*][b]Boost your empire:[/b] add gold, influence, science, culture and happiness. Finish the current tech or civic, start a celebration, or gain attribute points and policy slots.
+[*][b]Boost your empire:[/b] add gold, influence, science, culture and happiness. Finish the current tech or civic, learn all of this Age, start a celebration, or gain attribute points and policy slots.
+[*][b]Steer diplomacy:[/b] improve or worsen relations, form alliances, declare war or make peace.
+[*][b]Edit the map:[/b] change terrain, biomes and features, place towns, or remove any unit by clicking tiles.
+[*][b]Help or challenge others:[/b] give yields or units to any civilization you have met.
+[*][b]Age progress:[/b] add 10 points for all players. It comes as a Future Tech, with its usual rewards.
+[*][b]Autoplay:[/b] let the computer play 1, 5 or 10 turns for you.
 [*][b]Reveal the map:[/b] explore all of it, or remove the fog of war.
 [*][b]Command your units:[/b] attack again in the same turn, by hand or automatically after every attack, heal, restore movement, switch on unlimited movement, or give commanders experience.
 [*][b]Help your settlements:[/b] repair damage, finish production, add population and resource slots.
@@ -22,6 +27,7 @@ You can search resources, units and items by name. Drag the panel anywhere by it
 [*]You can only spawn units of the current Age, because the game does not load the others.
 [*]Great works need a free slot in one of your buildings.
 [*]Reset action replaces a unit that has attacked with an identical new one at the same health. It does not work on commanders, units in an army or embarked units.
+[*]Map editing keeps land as land and water as water. It leaves rivers, natural wonders and built-up tiles alone.
 [*]The panel follows the language of your game (12 languages). Corrections are welcome in the comments.
 [*]It was made for game version 1.5.1, and a later patch may break individual cheats.
 [/list]

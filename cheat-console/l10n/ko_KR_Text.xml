@@ -118,18 +118,6 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="ko_KR">
 			<Text>기념 행사 시작</Text>
 		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ko_KR">
-			<Text>지도자 속성</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="ko_KR">
-			<Text>+1 점</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ko_KR">
-			<Text>정책</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="ko_KR">
-			<Text>+1 슬롯</Text>
-		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="ko_KR">
 			<Text>지도</Text>
 		</Replace>
@@ -138,12 +126,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="ko_KR">
 			<Text>전장의 안개 제거</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="ko_KR">
-			<Text>지도자 속성 점수 +1</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="ko_KR">
-			<Text>정책 슬롯 +1</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="ko_KR">
 			<Text>기념 행사를 시작했습니다.</Text>
@@ -213,12 +195,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="ko_KR">
 			<Text>생산 완료</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="ko_KR">
-			<Text>인구 +1</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="ko_KR">
-			<Text>자원 슬롯 +1</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="ko_KR">
 			<Text>켜기</Text>
@@ -396,6 +372,225 @@
 		</Replace>
 		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="ko_KR">
 			<Text>유닛 생성, 자원과 걸작 추가, 산출량 증가, 정착지 수리 등을 할 수 있습니다. 게임에서 F2를 누르거나 왼쪽 위의 지팡이 버튼을 누르세요. 온라인 멀티플레이에서는 사용할 수 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ko_KR">
+			<Text>지도자 속성 점수</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ko_KR">
+			<Text>정책 슬롯</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DIPLOMACY" Language="ko_KR">
+			<Text>외교</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TECHS" Language="ko_KR">
+			<Text>모든 기술</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_CIVICS" Language="ko_KR">
+			<Text>모든 사회 제도</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OF_THIS_AGE" Language="ko_KR">
+			<Text>현재 시대</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_ALL" Language="ko_KR">
+			<Text>모두 습득</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CONFIRM" Language="ko_KR">
+			<Text>다시 클릭</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNING" Language="ko_KR">
+			<Text>{1_Text}개 습득 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNED" Language="ko_KR">
+			<Text>습득: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_FAILED" Language="ko_KR">
+			<Text>아무것도 습득하지 못했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOTHING_LEFT" Language="ko_KR">
+			<Text>습득 가능한 것을 모두 습득했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POPULATION" Language="ko_KR">
+			<Text>인구</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCE_SLOTS" Language="ko_KR">
+			<Text>자원 슬롯</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT" Language="ko_KR">
+			<Text>클릭당 수량</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT_NOTE" Language="ko_KR">
+			<Text>아래 두 줄에 적용</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DECLARE_WAR" Language="ko_KR">
+			<Text>선전포고</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FORM_ALLIANCE" Language="ko_KR">
+			<Text>동맹 맺기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AT_WAR" Language="ko_KR">
+			<Text>전쟁 중</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIED" Language="ko_KR">
+			<Text>동맹</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOBODY_MET" Language="ko_KR">
+			<Text>아직 만난 문명이 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_CHANGED" Language="ko_KR">
+			<Text>{1_Text}: 현재 관계 {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_SAME" Language="ko_KR">
+			<Text>{1_Text}: 관계가 변하지 않았습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_DECLARED" Language="ko_KR">
+			<Text>{1_Text}: 전쟁이 시작되었습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_FAILED" Language="ko_KR">
+			<Text>{1_Text}: 전쟁이 시작되지 않았습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_WAR" Language="ko_KR">
+			<Text>이미 전쟁 중입니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_ALLIED" Language="ko_KR">
+			<Text>이미 동맹입니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_FORMED" Language="ko_KR">
+			<Text>{1_Text}: 동맹을 맺었습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_PROPOSED" Language="ko_KR">
+			<Text>{1_Text}: 동맹을 제안했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_REFUSED" Language="ko_KR">
+			<Text>아직 불가능합니다. 먼저 관계를 개선하세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TERRAIN" Language="ko_KR">
+			<Text>지형</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BIOMES" Language="ko_KR">
+			<Text>생물군계</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURES" Language="ko_KR">
+			<Text>특징</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_MAP" Language="ko_KR">
+			<Text>지형 검색</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FEATURE" Language="ko_KR">
+			<Text>특징 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURE_REMOVED" Language="ko_KR">
+			<Text>특징 제거 완료 ({1_Text}, {2_Text}).</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_BUILT" Language="ko_KR">
+			<Text>이 타일에 건물이 있습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_OCCUPIED" Language="ko_KR">
+			<Text>먼저 유닛을 옮기세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_WATER" Language="ko_KR">
+			<Text>땅과 물은 서로 바꿀 수 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_SPECIAL" Language="ko_KR">
+			<Text>강과 자연경관은 바꿀 수 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_MAP" Language="ko_KR">
+			<Text>지형을 고른 뒤 지도의 타일을 클릭하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_DIPLOMACY" Language="ko_KR">
+			<Text>만난 문명이 모두 표시됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOR" Language="ko_KR">
+			<Text>대상:</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_YOU" Language="ko_KR">
+			<Text>나</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PREVIOUS_CIV" Language="ko_KR">
+			<Text>이전 문명</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEXT_CIV" Language="ko_KR">
+			<Text>다음 문명</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_OTHER" Language="ko_KR">
+			<Text>여기서 주는 것은 모두 {1_Text}에게 갑니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_PROGRESS" Language="ko_KR">
+			<Text>시대 진행도</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOTE" Language="ko_KR">
+			<Text>{1_Text} / {2_Text}, 모두 공통</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOW" Language="ko_KR">
+			<Text>시대 진행도: {1_Text} / {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_SAME" Language="ko_KR">
+			<Text>시대 진행도가 변하지 않았습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_OVER" Language="ko_KR">
+			<Text>시대가 끝났습니다. 턴을 종료하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY" Language="ko_KR">
+			<Text>도시로 전환</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="ko_KR">
+			<Text>일반 금 가격</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="ko_KR">
+			<Text>이미 도시입니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADING" Language="ko_KR">
+			<Text>전환 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADED" Language="ko_KR">
+			<Text>이제 도시입니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="ko_KR">
+			<Text>지금은 할 수 없습니다. 금이 충분한가요?</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="ko_KR">
+			<Text>자동 플레이</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_NOTE" Language="ko_KR">
+			<Text>컴퓨터가 대신할 턴 수</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_RUNNING" Language="ko_KR">
+			<Text>컴퓨터가 플레이 중입니다. 턴: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_ENDED" Language="ko_KR">
+			<Text>다시 직접 조작할 수 있습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_UNIT" Language="ko_KR">
+			<Text>유닛 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVING_UNIT" Language="ko_KR">
+			<Text>{1_Text} 제거 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_REMOVED" Language="ko_KR">
+			<Text>{1_Text} 제거 완료 ({2_Text}, {3_Text}).</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_NOT_REMOVED" Language="ko_KR">
+			<Text>{1_Text}: 제거하지 못했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT_HERE" Language="ko_KR">
+			<Text>이 타일에 유닛이 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOWN" Language="ko_KR">
+			<Text>마을</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_SETTLEMENT" Language="ko_KR">
+			<Text>산이 아닌 육지 타일을 고르세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAKE_PEACE" Language="ko_KR">
+			<Text>평화 맺기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_MADE" Language="ko_KR">
+			<Text>{1_Text}: 평화를 맺었습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_PROPOSED" Language="ko_KR">
+			<Text>{1_Text}: 평화를 제안했고 답변을 기다립니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="ko_KR">
+			<Text>{1_Text}: 전쟁이 계속됩니다.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

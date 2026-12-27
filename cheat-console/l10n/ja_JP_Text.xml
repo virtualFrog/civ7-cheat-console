@@ -118,18 +118,6 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="ja_JP">
 			<Text>祝宴を開始</Text>
 		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ja_JP">
-			<Text>属性</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="ja_JP">
-			<Text>+1ポイント</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ja_JP">
-			<Text>政策</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="ja_JP">
-			<Text>+1スロット</Text>
-		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="ja_JP">
 			<Text>マップ</Text>
 		</Replace>
@@ -138,12 +126,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="ja_JP">
 			<Text>戦場の霧を除去</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="ja_JP">
-			<Text>属性ポイント +1</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="ja_JP">
-			<Text>政策スロット +1</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="ja_JP">
 			<Text>祝宴を開始しました。</Text>
@@ -213,12 +195,6 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="ja_JP">
 			<Text>生産を完了</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="ja_JP">
-			<Text>人口 +1</Text>
-		</Replace>
-		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="ja_JP">
-			<Text>資源スロット +1</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="ja_JP">
 			<Text>オン</Text>
@@ -396,6 +372,225 @@
 		</Replace>
 		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="ja_JP">
 			<Text>ユニットの出現、資源や傑作の追加、産出の増加、居住地の修理などができます。ゲーム中にF2キーか左上の杖のボタンを押してください。オンラインマルチプレイでは無効です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ja_JP">
+			<Text>属性ポイント</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ja_JP">
+			<Text>政策スロット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DIPLOMACY" Language="ja_JP">
+			<Text>外交</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TECHS" Language="ja_JP">
+			<Text>すべての技術</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_CIVICS" Language="ja_JP">
+			<Text>すべての社会制度</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OF_THIS_AGE" Language="ja_JP">
+			<Text>現在の時代のもの</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_ALL" Language="ja_JP">
+			<Text>すべて習得</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CONFIRM" Language="ja_JP">
+			<Text>もう一度クリック</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNING" Language="ja_JP">
+			<Text>{1_Text}件を習得中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARNED" Language="ja_JP">
+			<Text>習得：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEARN_FAILED" Language="ja_JP">
+			<Text>何も習得できませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOTHING_LEFT" Language="ja_JP">
+			<Text>習得できるものはすべて習得済みです。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POPULATION" Language="ja_JP">
+			<Text>人口</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCE_SLOTS" Language="ja_JP">
+			<Text>資源スロット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT" Language="ja_JP">
+			<Text>1クリックの数量</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AMOUNT_NOTE" Language="ja_JP">
+			<Text>下の2行に適用</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DECLARE_WAR" Language="ja_JP">
+			<Text>宣戦布告</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FORM_ALLIANCE" Language="ja_JP">
+			<Text>同盟を組む</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AT_WAR" Language="ja_JP">
+			<Text>戦争中</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIED" Language="ja_JP">
+			<Text>同盟中</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOBODY_MET" Language="ja_JP">
+			<Text>まだ他の文明に出会っていません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_CHANGED" Language="ja_JP">
+			<Text>{1_Text}：関係は現在{2_Text}です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RELATION_SAME" Language="ja_JP">
+			<Text>{1_Text}：関係は変わりませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_DECLARED" Language="ja_JP">
+			<Text>{1_Text}と戦争状態になりました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAR_FAILED" Language="ja_JP">
+			<Text>{1_Text}との戦争は始まりませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_WAR" Language="ja_JP">
+			<Text>すでに戦争中です</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_ALLIED" Language="ja_JP">
+			<Text>すでに同盟中です</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_FORMED" Language="ja_JP">
+			<Text>{1_Text}と同盟を結びました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_PROPOSED" Language="ja_JP">
+			<Text>{1_Text}に同盟を提案しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLIANCE_REFUSED" Language="ja_JP">
+			<Text>まだできません。先に関係を改善してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TERRAIN" Language="ja_JP">
+			<Text>地形</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BIOMES" Language="ja_JP">
+			<Text>バイオーム</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURES" Language="ja_JP">
+			<Text>特徴</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_MAP" Language="ja_JP">
+			<Text>地形を検索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FEATURE" Language="ja_JP">
+			<Text>特徴を除去</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FEATURE_REMOVED" Language="ja_JP">
+			<Text>特徴を除去しました（{1_Text}, {2_Text}）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_BUILT" Language="ja_JP">
+			<Text>このタイルには建造物があります</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_OCCUPIED" Language="ja_JP">
+			<Text>先にユニットを移動してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_WATER" Language="ja_JP">
+			<Text>陸と水は入れ替えられません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_SPECIAL" Language="ja_JP">
+			<Text>川と自然遺産は変更できません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_MAP" Language="ja_JP">
+			<Text>地形を選び、マップのタイルをクリックします。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_DIPLOMACY" Language="ja_JP">
+			<Text>出会った文明がすべて表示されます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOR" Language="ja_JP">
+			<Text>対象：</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_YOU" Language="ja_JP">
+			<Text>自分</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PREVIOUS_CIV" Language="ja_JP">
+			<Text>前の文明</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEXT_CIV" Language="ja_JP">
+			<Text>次の文明</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_OTHER" Language="ja_JP">
+			<Text>ここで与えるものはすべて{1_Text}に渡ります。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_PROGRESS" Language="ja_JP">
+			<Text>時代の進展</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOTE" Language="ja_JP">
+			<Text>{1_Text} / {2_Text}（全員共通）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_NOW" Language="ja_JP">
+			<Text>時代の進展は現在{1_Text} / {2_Text}です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_SAME" Language="ja_JP">
+			<Text>時代の進展は変わりませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AGE_OVER" Language="ja_JP">
+			<Text>時代が終わりました。ターンを終了してください。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY" Language="ja_JP">
+			<Text>都市にする</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="ja_JP">
+			<Text>通常のゴールド価格</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="ja_JP">
+			<Text>すでに都市です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADING" Language="ja_JP">
+			<Text>変更中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADED" Language="ja_JP">
+			<Text>都市になりました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="ja_JP">
+			<Text>今はできません。ゴールドは足りていますか？</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="ja_JP">
+			<Text>自動プレイ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_NOTE" Language="ja_JP">
+			<Text>コンピューターが進めるターン数</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_RUNNING" Language="ja_JP">
+			<Text>コンピューターがプレイ中（{1_Text}ターン）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY_ENDED" Language="ja_JP">
+			<Text>操作が自分に戻りました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_UNIT" Language="ja_JP">
+			<Text>ユニットを除去</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVING_UNIT" Language="ja_JP">
+			<Text>{1_Text}を除去中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_REMOVED" Language="ja_JP">
+			<Text>{1_Text}を除去しました（{2_Text}, {3_Text}）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_NOT_REMOVED" Language="ja_JP">
+			<Text>{1_Text}を除去できませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT_HERE" Language="ja_JP">
+			<Text>このタイルにユニットはいません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOWN" Language="ja_JP">
+			<Text>町</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_SETTLEMENT" Language="ja_JP">
+			<Text>山岳以外の陸地タイルを選んでください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAKE_PEACE" Language="ja_JP">
+			<Text>和平を結ぶ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_MADE" Language="ja_JP">
+			<Text>{1_Text}と和平を結びました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_PROPOSED" Language="ja_JP">
+			<Text>{1_Text}に和平を提案しました。返答待ちです。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="ja_JP">
+			<Text>{1_Text}との戦争は続いています。</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

@@ -1,9 +1,15 @@
-Version 2
+Version 3
 
 [list]
-[*][b]Reset after every attack:[/b] a new switch under Actions. Your units can attack again in the same turn without a click in between. It does not work on commanders, units in an army or embarked units.
-[*][b]12 languages:[/b] English, German, French, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Japanese, Korean, Simplified and Traditional Chinese. The panel follows the language of your game.
-[*][b]Better fitting names:[/b] long unit and resource names no longer break in the middle of a word.
+[*][b]Diplomacy:[/b] a new tab to improve or worsen relations, form alliances, declare war and make peace.
+[*][b]Map:[/b] a new tab to change terrain, biomes and features by clicking tiles.
+[*][b]Towns and units:[/b] place a town, upgrade it to a city, and remove any unit by clicking it.
+[*][b]Other civilizations:[/b] give yields or units to anyone you have met.
+[*][b]Age progress:[/b] add 10 points for all players.
+[*][b]Autoplay:[/b] let the computer play 1, 5 or 10 turns.
+[*][b]Learn everything:[/b] get all technologies or civics of the current Age.
+[*][b]Units in order:[/b] each upgrade line has its own row, with unique units right below the unit they replace.
+[*][b]Bigger steps:[/b] up to 10 attribute points, population or resource slots per click, also for all settlements at once.
 [/list]
 
-Found a wrong translation? Please leave a comment.
+Save before you edit the map. Found a wrong translation? Please leave a comment.
