@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MOD_CHEAT_CONSOLE_NAME">
+			<Text>Cheat Console</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESOURCES">
+			<Text>Resources</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNITS">
+			<Text>Units</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ITEMS">
+			<Text>Items</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EMPIRE">
+			<Text>Empire</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ACTIONS">
+			<Text>Actions</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS">
+			<Text>Settlements</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE">
+			<Text>Add to empire</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP">
+			<Text>Place on map</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE">
+			<Text>Clear a tile</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE">
+			<Text>Clear resource</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES">
+			<Text>Search resources</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS">
+			<Text>Search units</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS">
+			<Text>Search items</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH">
+			<Text>Clear search</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_MATCH">
+			<Text>Nothing matches your search and filters.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SHOW_ALL">
+			<Text>Show everything</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL">
+			<Text>All</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_TIERS">
+			<Text>All tiers</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LAND">
+			<Text>Land</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NAVAL">
+			<Text>Naval</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AIR">
+			<Text>Air</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_COMMANDERS">
+			<Text>Commanders</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CIVILIANS">
+			<Text>Civilians</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SUPPORT">
+			<Text>Support</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_INVENTORY">
+			<Text>Inventory</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_DISTANT">
+			<Text>{1_Text} (Distant)</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SELECTED">
+			<Text>Selected: {1_Text}</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED">
+			<Text>Last selected: {1_Text}</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_UNIT">
+			<Text>No unit selected</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_CITY">
+			<Text>No settlement selected yet</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_GOLD">
+			<Text>Gold</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_INFLUENCE">
+			<Text>Influence</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SCIENCE">
+			<Text>Science</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CULTURE">
+			<Text>Culture</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HAPPINESS">
+			<Text>Happiness</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_TECH">
+			<Text>Finish current tech</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC">
+			<Text>Finish current civic</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CELEBRATE">
+			<Text>Start celebration</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES">
+			<Text>Attributes</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_POINT">
+			<Text>+1 point</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_POLICIES">
+			<Text>Policies</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_SLOT">
+			<Text>+1 slot</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MAP">
+			<Text>Map</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EXPLORE">
+			<Text>Explore whole map</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG">
+			<Text>Remove fog of war</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT">
+			<Text>+1 Attribute point</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT">
+			<Text>+1 Policy slot</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED">
+			<Text>Celebration started.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED">
+			<Text>Map explored.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED">
+			<Text>Fog of war removed.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESET_ACTION">
+			<Text>Reset action</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE">
+			<Text>Can attack again this turn</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTO_RESET">
+			<Text>Reset after every attack</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE">
+			<Text>Not for commanders or armies</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT">
+			<Text>Restore movement</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL">
+			<Text>Restore all movement</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HEAL">
+			<Text>Heal</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HEAL_ALL">
+			<Text>Heal all</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_XP">
+			<Text>+500 experience</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE">
+			<Text>Commanders only</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNLIMITED">
+			<Text>Unlimited movement</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE">
+			<Text>Refills after every move or attack</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_THIS_UNIT">
+			<Text>This unit</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_UNITS">
+			<Text>All units</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_THIS_ONE">
+			<Text>This one</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM">
+			<Text>All of them</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REPAIR">
+			<Text>Repair</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL">
+			<Text>Repair everything</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE">
+			<Text>Buildings, districts and walls</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION">
+			<Text>Finish production</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION">
+			<Text>+1 population</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT">
+			<Text>+1 resource slot</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ON">
+			<Text>On</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_OFF">
+			<Text>Off</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STOP">
+			<Text>Stop</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MOVE">
+			<Text>Move</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT">
+			<Text>Snap to the left. Drag the title to place it anywhere.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT">
+			<Text>Snap to the right. Drag the title to place it anywhere.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MINIMISE">
+			<Text>Minimise</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP">
+			<Text>Minimise or restore</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLOSE">
+			<Text>Close</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP">
+			<Text>Pick a resource, then click tiles on the map.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE">
+			<Text>Pick a resource to add it to your empire.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_UNITS">
+			<Text>Pick a unit, then click tiles on the map.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS">
+			<Text>Pick an item to receive it. Great works need a free slot.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS">
+			<Text>Select a unit or settlement in the game, then choose an action.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE">
+			<Text>Changes apply at once and cannot be undone.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER">
+			<Text>Disabled in multiplayer.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FAILED">
+			<Text>{1_Text} failed: {2_Text}</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TAB_FAILED">
+			<Text>Could not build this tab: {1_Text}</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_PLAYER">
+			<Text>no local player</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT">
+			<Text>select a unit first</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SELECT_CITY">
+			<Text>select a settlement first</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_OWN_UNIT">
+			<Text>select one of your own units</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STILL_WORKING">
+			<Text>still working on the last unit</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY">
+			<Text>wait until the unit has finished</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNREADABLE">
+			<Text>could not read the unit</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS">
+			<Text>commanders cannot get their attack back</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY">
+			<Text>take the unit out of its army first</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EMBARKED">
+			<Text>not possible while embarked</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_TECH">
+			<Text>no tech is in progress</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_CIVIC">
+			<Text>no civic is in progress</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_COMPLETED">
+			<Text>Completed {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SPAWNING">
+			<Text>Spawning {1_Text}...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SPAWNED">
+			<Text>Spawned {1_Text} at {2_Text}, {3_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED">
+			<Text>The game refused {1_Text} there. Try an empty, suitable tile.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PLACING">
+			<Text>Placing {1_Text}...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PLACED">
+			<Text>Placed {1_Text} at {2_Text}, {3_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED">
+			<Text>{1_Text} did not appear on that tile. Try another one.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLEARED">
+			<Text>Cleared the resource at {1_Text}, {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ARMED">
+			<Text>{1_Text}: left-click a tile. Right-click to stop.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STOPPED">
+			<Text>Placement stopped.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_GRANTED">
+			<Text>Added {1_Text} x {2_Text}. Assign it on the Resources screen.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ADDED">
+			<Text>Added {1_Text} x {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REQUESTED">
+			<Text>Requested {1_Text}. It needs a free great work slot.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNIT">
+			<Text>Unit</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED">
+			<Text>{1_Text}: movement restored.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESETTING">
+			<Text>{1_Text}: resetting...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_READY">
+			<Text>{1_Text}: ready to attack again.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED">
+			<Text>{1_Text}: the game did not allow the reset. Nothing was changed.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY">
+			<Text>{1_Text}: replaced, but the new unit cannot attack this turn.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED">
+			<Text>Movement restored.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED">
+			<Text>Movement restored for {1_Text} units.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HEALED">
+			<Text>Unit healed.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_HEALED">
+			<Text>Healed {1_Text} units.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REPAIRED">
+			<Text>buildings repaired: {1_Text}, districts healed: {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED">
+			<Text>nothing was damaged.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS">
+			<Text>All settlements: {1_Text}</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED">
+			<Text>production finished.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TOGGLE">
+			<Text>Toggle Cheat Console</Text>
+		</Row>
+		<Row Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION">
+			<Text>Spawn units, place or grant resources, add great works and yields, repair settlements and more. Press F2 in game or use the wand button at the top left. Disabled in online multiplayer.</Text>
+		</Row>
+	</EnglishText>
+</Database>

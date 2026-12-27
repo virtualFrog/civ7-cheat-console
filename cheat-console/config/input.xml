@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<InputActions>
+		<Row ActionId="toggle-cheat-console" DeviceType="Keyboard" Name="LOC_CHEAT_CONSOLE_TOGGLE" Description="LOC_CHEAT_CONSOLE_TOGGLE" />
+	</InputActions>
+	<InputActionDefaultGestures>
+		<Row ActionId="toggle-cheat-console" Index="0" GestureType="KBMouse" GestureData="KEY_F2" />
+	</InputActionDefaultGestures>
+</Database>

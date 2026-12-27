@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="ja_JP">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="ja_JP">
+			<Text>資源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="ja_JP">
+			<Text>ユニット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="ja_JP">
+			<Text>アイテム</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="ja_JP">
+			<Text>帝国</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="ja_JP">
+			<Text>アクション</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="ja_JP">
+			<Text>居住地</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="ja_JP">
+			<Text>帝国に追加</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="ja_JP">
+			<Text>マップに配置</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="ja_JP">
+			<Text>タイルを空にする</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="ja_JP">
+			<Text>資源を除去</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="ja_JP">
+			<Text>資源を検索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="ja_JP">
+			<Text>ユニットを検索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="ja_JP">
+			<Text>アイテムを検索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="ja_JP">
+			<Text>検索をクリア</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="ja_JP">
+			<Text>検索とフィルターに一致するものがありません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="ja_JP">
+			<Text>すべて表示</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="ja_JP">
+			<Text>すべて</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="ja_JP">
+			<Text>全ランク</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="ja_JP">
+			<Text>陸上</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="ja_JP">
+			<Text>海洋</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="ja_JP">
+			<Text>航空</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="ja_JP">
+			<Text>司令官</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="ja_JP">
+			<Text>民間人</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="ja_JP">
+			<Text>支援</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="ja_JP">
+			<Text>インベントリ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="ja_JP">
+			<Text>{1_Text}（遠隔地）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="ja_JP">
+			<Text>選択中：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="ja_JP">
+			<Text>最後の選択：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="ja_JP">
+			<Text>ユニット未選択</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="ja_JP">
+			<Text>居住地未選択</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="ja_JP">
+			<Text>ゴールド</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="ja_JP">
+			<Text>影響力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="ja_JP">
+			<Text>科学力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="ja_JP">
+			<Text>文化力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="ja_JP">
+			<Text>幸福度</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="ja_JP">
+			<Text>現在の技術を完了</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="ja_JP">
+			<Text>現在の社会制度を完了</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="ja_JP">
+			<Text>祝宴を開始</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ja_JP">
+			<Text>属性</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="ja_JP">
+			<Text>+1ポイント</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ja_JP">
+			<Text>政策</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="ja_JP">
+			<Text>+1スロット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="ja_JP">
+			<Text>マップ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="ja_JP">
+			<Text>全マップを探索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="ja_JP">
+			<Text>戦場の霧を除去</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="ja_JP">
+			<Text>属性ポイント +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="ja_JP">
+			<Text>政策スロット +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="ja_JP">
+			<Text>祝宴を開始しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="ja_JP">
+			<Text>マップを探索しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="ja_JP">
+			<Text>戦場の霧を除去しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="ja_JP">
+			<Text>行動をリセット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="ja_JP">
+			<Text>このターンに再攻撃可能</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="ja_JP">
+			<Text>攻撃のたびにリセット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="ja_JP">
+			<Text>司令官と軍団は対象外</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="ja_JP">
+			<Text>移動力を回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="ja_JP">
+			<Text>全ユニットの移動力を回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="ja_JP">
+			<Text>回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="ja_JP">
+			<Text>すべて回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="ja_JP">
+			<Text>経験値 +500</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="ja_JP">
+			<Text>司令官のみ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="ja_JP">
+			<Text>移動力無制限</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="ja_JP">
+			<Text>移動や攻撃のたびに回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="ja_JP">
+			<Text>このユニット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="ja_JP">
+			<Text>全ユニット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="ja_JP">
+			<Text>この居住地</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="ja_JP">
+			<Text>すべて</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="ja_JP">
+			<Text>修理</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="ja_JP">
+			<Text>すべて修理</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="ja_JP">
+			<Text>建造物、区域、防壁</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="ja_JP">
+			<Text>生産を完了</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="ja_JP">
+			<Text>人口 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="ja_JP">
+			<Text>資源スロット +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="ja_JP">
+			<Text>オン</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="ja_JP">
+			<Text>オフ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="ja_JP">
+			<Text>停止</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="ja_JP">
+			<Text>移動</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="ja_JP">
+			<Text>左に寄せます。タイトルをドラッグすると自由に動かせます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="ja_JP">
+			<Text>右に寄せます。タイトルをドラッグすると自由に動かせます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="ja_JP">
+			<Text>最小化</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="ja_JP">
+			<Text>最小化／元に戻す</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="ja_JP">
+			<Text>閉じる</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="ja_JP">
+			<Text>資源を選び、マップのタイルをクリックします。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="ja_JP">
+			<Text>資源を選ぶと帝国に追加されます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="ja_JP">
+			<Text>ユニットを選び、マップのタイルをクリックします。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="ja_JP">
+			<Text>選ぶと入手できます。傑作には空きスロットが必要です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="ja_JP">
+			<Text>ユニットか居住地を選択してからアクションを選びます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="ja_JP">
+			<Text>変更はすぐに反映され、元に戻せません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="ja_JP">
+			<Text>マルチプレイでは無効です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="ja_JP">
+			<Text>{1_Text}に失敗：{2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="ja_JP">
+			<Text>このタブを表示できません：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="ja_JP">
+			<Text>ローカルプレイヤーがいません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="ja_JP">
+			<Text>先にユニットを選択してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="ja_JP">
+			<Text>先に居住地を選択してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="ja_JP">
+			<Text>自分のユニットを選択してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="ja_JP">
+			<Text>前のユニットを処理中です</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="ja_JP">
+			<Text>ユニットの行動が終わるまでお待ちください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="ja_JP">
+			<Text>ユニットを読み取れません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="ja_JP">
+			<Text>司令官は再攻撃できません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="ja_JP">
+			<Text>先にユニットを軍団から外してください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="ja_JP">
+			<Text>乗船中はできません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="ja_JP">
+			<Text>研究中の技術がありません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="ja_JP">
+			<Text>研究中の社会制度がありません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="ja_JP">
+			<Text>完了：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="ja_JP">
+			<Text>{1_Text}を出現中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="ja_JP">
+			<Text>{1_Text}を出現させました（{2_Text}, {3_Text}）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="ja_JP">
+			<Text>そこに{1_Text}は置けません。空いている適切なタイルを試してください。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="ja_JP">
+			<Text>{1_Text}を配置中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="ja_JP">
+			<Text>{1_Text}を配置しました（{2_Text}, {3_Text}）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="ja_JP">
+			<Text>そのタイルに{1_Text}は現れませんでした。別のタイルを試してください。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="ja_JP">
+			<Text>資源を除去しました（{1_Text}, {2_Text}）。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="ja_JP">
+			<Text>{1_Text}：左クリックで配置、右クリックで終了。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="ja_JP">
+			<Text>配置を終了しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="ja_JP">
+			<Text>{2_Text}を{1_Text}個追加しました。資源画面で割り当ててください。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="ja_JP">
+			<Text>{2_Text}を{1_Text}個追加しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="ja_JP">
+			<Text>{1_Text}を要求しました。傑作の空きスロットが必要です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="ja_JP">
+			<Text>ユニット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="ja_JP">
+			<Text>{1_Text}：移動力を回復しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="ja_JP">
+			<Text>{1_Text}：リセット中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="ja_JP">
+			<Text>{1_Text}：再び攻撃できます。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="ja_JP">
+			<Text>{1_Text}：リセットできませんでした。変更はありません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="ja_JP">
+			<Text>{1_Text}：交換しましたが、新しいユニットはこのターン攻撃できません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="ja_JP">
+			<Text>移動力を回復しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="ja_JP">
+			<Text>{1_Text}ユニットの移動力を回復しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="ja_JP">
+			<Text>ユニットを回復しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="ja_JP">
+			<Text>{1_Text}ユニットを回復しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="ja_JP">
+			<Text>建造物の修理：{1_Text}、区域の回復：{2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="ja_JP">
+			<Text>損傷はありません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="ja_JP">
+			<Text>すべての居住地：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="ja_JP">
+			<Text>生産を完了しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="ja_JP">
+			<Text>Cheat Consoleの表示切替</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="ja_JP">
+			<Text>ユニットの出現、資源や傑作の追加、産出の増加、居住地の修理などができます。ゲーム中にF2キーか左上の杖のボタンを押してください。オンラインマルチプレイでは無効です。</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

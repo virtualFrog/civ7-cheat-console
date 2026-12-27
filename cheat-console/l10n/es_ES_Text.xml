@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="es_ES">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="es_ES">
+			<Text>Recursos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="es_ES">
+			<Text>Unidades</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="es_ES">
+			<Text>Objetos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="es_ES">
+			<Text>Imperio</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="es_ES">
+			<Text>Acciones</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="es_ES">
+			<Text>Asentamientos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="es_ES">
+			<Text>Dar al imperio</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="es_ES">
+			<Text>Poner en el mapa</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="es_ES">
+			<Text>Vaciar casilla</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="es_ES">
+			<Text>Quitar recurso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="es_ES">
+			<Text>Buscar recursos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="es_ES">
+			<Text>Buscar unidades</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="es_ES">
+			<Text>Buscar objetos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="es_ES">
+			<Text>Borrar búsqueda</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="es_ES">
+			<Text>Nada coincide con la búsqueda y los filtros.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="es_ES">
+			<Text>Mostrar todo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="es_ES">
+			<Text>Todo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="es_ES">
+			<Text>Todo nivel</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="es_ES">
+			<Text>Tierra</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="es_ES">
+			<Text>Naval</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="es_ES">
+			<Text>Aire</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="es_ES">
+			<Text>Mandos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="es_ES">
+			<Text>Civiles</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="es_ES">
+			<Text>Apoyo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="es_ES">
+			<Text>Inventario</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="es_ES">
+			<Text>{1_Text} (Lejano)</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="es_ES">
+			<Text>Selección: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="es_ES">
+			<Text>Última selección: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="es_ES">
+			<Text>Ninguna unidad elegida</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="es_ES">
+			<Text>Ningún asentamiento</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="es_ES">
+			<Text>Oro</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="es_ES">
+			<Text>Influencia</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="es_ES">
+			<Text>Ciencia</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="es_ES">
+			<Text>Cultura</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="es_ES">
+			<Text>Felicidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="es_ES">
+			<Text>Acabar tecnología</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="es_ES">
+			<Text>Acabar principio</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="es_ES">
+			<Text>Iniciar celebración</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="es_ES">
+			<Text>Atributos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="es_ES">
+			<Text>+1 punto</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="es_ES">
+			<Text>Políticas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="es_ES">
+			<Text>+1 espacio</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="es_ES">
+			<Text>Mapa</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="es_ES">
+			<Text>Explorar mapa</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="es_ES">
+			<Text>Quitar niebla</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="es_ES">
+			<Text>+1 punto de atributo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="es_ES">
+			<Text>+1 espacio de política</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="es_ES">
+			<Text>Celebración iniciada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="es_ES">
+			<Text>Mapa explorado.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="es_ES">
+			<Text>Niebla de guerra eliminada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="es_ES">
+			<Text>Reiniciar acción</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="es_ES">
+			<Text>Puede volver a atacar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="es_ES">
+			<Text>Reiniciar tras cada ataque</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="es_ES">
+			<Text>No para comandantes ni ejércitos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="es_ES">
+			<Text>Restaurar movimiento</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="es_ES">
+			<Text>Restaurar todo el movimiento</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="es_ES">
+			<Text>Curar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="es_ES">
+			<Text>Curar todas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="es_ES">
+			<Text>+500 de experiencia</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="es_ES">
+			<Text>Solo comandantes</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="es_ES">
+			<Text>Movimiento ilimitado</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="es_ES">
+			<Text>Se recarga tras mover o atacar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="es_ES">
+			<Text>Esta unidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="es_ES">
+			<Text>Todas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="es_ES">
+			<Text>Este</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="es_ES">
+			<Text>Todos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="es_ES">
+			<Text>Reparar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="es_ES">
+			<Text>Reparar todo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="es_ES">
+			<Text>Edificios, distritos, murallas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="es_ES">
+			<Text>Acabar producción</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="es_ES">
+			<Text>+1 de población</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="es_ES">
+			<Text>+1 espacio de recurso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="es_ES">
+			<Text>Sí</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="es_ES">
+			<Text>No</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="es_ES">
+			<Text>Parar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="es_ES">
+			<Text>Mover</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="es_ES">
+			<Text>Fijar a la izquierda. Arrastra el título para moverlo.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="es_ES">
+			<Text>Fijar a la derecha. Arrastra el título para moverlo.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="es_ES">
+			<Text>Minimizar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="es_ES">
+			<Text>Minimizar o restaurar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="es_ES">
+			<Text>Cerrar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="es_ES">
+			<Text>Elige un recurso y haz clic en casillas del mapa.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="es_ES">
+			<Text>Elige un recurso para añadirlo a tu imperio.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="es_ES">
+			<Text>Elige una unidad y haz clic en casillas del mapa.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="es_ES">
+			<Text>Elige un objeto. Las grandes obras piden espacio libre.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="es_ES">
+			<Text>Selecciona una unidad o asentamiento y elige una acción.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="es_ES">
+			<Text>Los cambios son inmediatos e irreversibles.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="es_ES">
+			<Text>Desactivado en multijugador.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="es_ES">
+			<Text>{1_Text}, error: {2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="es_ES">
+			<Text>No se pudo crear esta pestaña: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="es_ES">
+			<Text>no hay jugador local</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="es_ES">
+			<Text>selecciona antes una unidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="es_ES">
+			<Text>selecciona antes un asentamiento</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="es_ES">
+			<Text>selecciona una unidad propia</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="es_ES">
+			<Text>la última unidad sigue en proceso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="es_ES">
+			<Text>espera a que termine la unidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="es_ES">
+			<Text>no se pudo leer la unidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="es_ES">
+			<Text>los comandantes no pueden volver a atacar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="es_ES">
+			<Text>saca antes la unidad de su ejército</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="es_ES">
+			<Text>no es posible mientras está embarcada</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="es_ES">
+			<Text>no hay ninguna tecnología en curso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="es_ES">
+			<Text>no hay ningún principio en curso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="es_ES">
+			<Text>Completado: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="es_ES">
+			<Text>Creando: {1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="es_ES">
+			<Text>Creado: {1_Text} en {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="es_ES">
+			<Text>El juego no permite {1_Text} ahí. Prueba una casilla vacía y adecuada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="es_ES">
+			<Text>Colocando: {1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="es_ES">
+			<Text>Colocado: {1_Text} en {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="es_ES">
+			<Text>{1_Text} no apareció en esa casilla. Prueba otra.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="es_ES">
+			<Text>Recurso eliminado en {1_Text}, {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="es_ES">
+			<Text>{1_Text}: clic izquierdo en una casilla. Clic derecho para parar.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="es_ES">
+			<Text>Colocación terminada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="es_ES">
+			<Text>Añadido: {1_Text} x {2_Text}. Asígnalo en la pantalla de recursos.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="es_ES">
+			<Text>Añadido: {1_Text} x {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="es_ES">
+			<Text>Solicitado: {1_Text}. Necesita un espacio libre para grandes obras.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="es_ES">
+			<Text>Unidad</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="es_ES">
+			<Text>{1_Text}: movimiento restaurado.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="es_ES">
+			<Text>{1_Text}: reiniciando...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="es_ES">
+			<Text>{1_Text}: puede atacar de nuevo.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="es_ES">
+			<Text>{1_Text}: el juego no permitió reiniciar. No ha cambiado nada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="es_ES">
+			<Text>{1_Text}: sustituida, pero la nueva unidad no puede atacar este turno.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="es_ES">
+			<Text>Movimiento restaurado.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="es_ES">
+			<Text>Movimiento restaurado, unidades: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="es_ES">
+			<Text>Unidad curada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="es_ES">
+			<Text>Unidades curadas: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="es_ES">
+			<Text>edificios reparados: {1_Text}, distritos curados: {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="es_ES">
+			<Text>no había daños.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="es_ES">
+			<Text>Todos los asentamientos: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="es_ES">
+			<Text>producción completada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="es_ES">
+			<Text>Abrir o cerrar Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="es_ES">
+			<Text>Crea unidades, consigue recursos, grandes obras y rendimientos, repara asentamientos y más. Pulsa F2 en la partida o usa el botón de la varita, arriba a la izquierda. Desactivado en el multijugador en línea.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

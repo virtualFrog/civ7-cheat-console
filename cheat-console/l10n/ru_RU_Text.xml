@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="ru_RU">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="ru_RU">
+			<Text>Ресурсы</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="ru_RU">
+			<Text>Юниты</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="ru_RU">
+			<Text>Вещи</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="ru_RU">
+			<Text>Империя</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="ru_RU">
+			<Text>Действия</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="ru_RU">
+			<Text>Поселения</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="ru_RU">
+			<Text>Дать империи</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="ru_RU">
+			<Text>На карту</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="ru_RU">
+			<Text>Очистить клетку</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="ru_RU">
+			<Text>Убрать ресурс</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="ru_RU">
+			<Text>Поиск ресурсов</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="ru_RU">
+			<Text>Поиск юнитов</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="ru_RU">
+			<Text>Поиск вещей</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="ru_RU">
+			<Text>Очистить поиск</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="ru_RU">
+			<Text>Ничего не найдено. Измените поиск или фильтры.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="ru_RU">
+			<Text>Показать всё</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="ru_RU">
+			<Text>Все</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="ru_RU">
+			<Text>Все уровни</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="ru_RU">
+			<Text>Суша</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="ru_RU">
+			<Text>Море</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="ru_RU">
+			<Text>Небо</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="ru_RU">
+			<Text>Командиры</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="ru_RU">
+			<Text>Мирные</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="ru_RU">
+			<Text>Помощь</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="ru_RU">
+			<Text>Инвентарь</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="ru_RU">
+			<Text>{1_Text} (Дальние)</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="ru_RU">
+			<Text>Выбрано: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="ru_RU">
+			<Text>Последний выбор: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="ru_RU">
+			<Text>Юнит не выбран</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="ru_RU">
+			<Text>Поселение не выбрано</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="ru_RU">
+			<Text>Золото</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="ru_RU">
+			<Text>Влияние</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="ru_RU">
+			<Text>Наука</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="ru_RU">
+			<Text>Культура</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="ru_RU">
+			<Text>Довольство</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="ru_RU">
+			<Text>Завершить технологию</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="ru_RU">
+			<Text>Завершить институт</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="ru_RU">
+			<Text>Начать празднество</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ru_RU">
+			<Text>Характеристики</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="ru_RU">
+			<Text>+1 очко</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ru_RU">
+			<Text>Курсы</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="ru_RU">
+			<Text>+1 ячейка</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="ru_RU">
+			<Text>Карта</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="ru_RU">
+			<Text>Открыть карту</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="ru_RU">
+			<Text>Убрать туман войны</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="ru_RU">
+			<Text>+1 очко характеристик</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="ru_RU">
+			<Text>+1 ячейка курса</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="ru_RU">
+			<Text>Празднество началось.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="ru_RU">
+			<Text>Карта открыта.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="ru_RU">
+			<Text>Туман войны убран.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="ru_RU">
+			<Text>Сбросить действие</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="ru_RU">
+			<Text>Может атаковать снова</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="ru_RU">
+			<Text>Сброс после каждой атаки</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="ru_RU">
+			<Text>Кроме командиров и армий</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="ru_RU">
+			<Text>Вернуть ход</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="ru_RU">
+			<Text>Вернуть ход всем</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="ru_RU">
+			<Text>Лечить</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="ru_RU">
+			<Text>Лечить всех</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="ru_RU">
+			<Text>+500 опыта</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="ru_RU">
+			<Text>Только командиры</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="ru_RU">
+			<Text>Бесконечный ход</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="ru_RU">
+			<Text>После каждого хода или атаки</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="ru_RU">
+			<Text>Этот юнит</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="ru_RU">
+			<Text>Все юниты</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="ru_RU">
+			<Text>Это</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="ru_RU">
+			<Text>Все</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="ru_RU">
+			<Text>Ремонт</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="ru_RU">
+			<Text>Починить всё</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="ru_RU">
+			<Text>Здания, районы, стены</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="ru_RU">
+			<Text>Завершить стройку</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="ru_RU">
+			<Text>+1 население</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="ru_RU">
+			<Text>+1 ячейка ресурса</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="ru_RU">
+			<Text>Вкл.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="ru_RU">
+			<Text>Выкл.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="ru_RU">
+			<Text>Стоп</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="ru_RU">
+			<Text>Переместить</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="ru_RU">
+			<Text>Сдвинуть влево. Перетащите за заголовок в любое место.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="ru_RU">
+			<Text>Сдвинуть вправо. Перетащите за заголовок в любое место.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="ru_RU">
+			<Text>Свернуть</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="ru_RU">
+			<Text>Свернуть или развернуть</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="ru_RU">
+			<Text>Закрыть</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="ru_RU">
+			<Text>Выберите ресурс и щёлкайте по клеткам карты.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="ru_RU">
+			<Text>Выберите ресурс, чтобы дать его империи.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="ru_RU">
+			<Text>Выберите юнита и щёлкайте по клеткам карты.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="ru_RU">
+			<Text>Выберите предмет. Шедеврам нужна свободная ячейка.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="ru_RU">
+			<Text>Выберите в игре юнита или поселение, затем действие.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="ru_RU">
+			<Text>Изменения мгновенны и необратимы.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="ru_RU">
+			<Text>Отключено в сетевой игре.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="ru_RU">
+			<Text>{1_Text}, ошибка: {2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="ru_RU">
+			<Text>Не удалось открыть вкладку: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="ru_RU">
+			<Text>нет локального игрока</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="ru_RU">
+			<Text>сначала выберите юнита</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="ru_RU">
+			<Text>сначала выберите поселение</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="ru_RU">
+			<Text>выберите своего юнита</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="ru_RU">
+			<Text>предыдущий юнит ещё в работе</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="ru_RU">
+			<Text>дождитесь, пока юнит закончит</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="ru_RU">
+			<Text>не удалось прочитать юнита</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="ru_RU">
+			<Text>командиры не могут атаковать снова</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="ru_RU">
+			<Text>сначала выведите юнита из армии</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="ru_RU">
+			<Text>невозможно во время плавания</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="ru_RU">
+			<Text>технология не изучается</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="ru_RU">
+			<Text>институт не изучается</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="ru_RU">
+			<Text>Завершено: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="ru_RU">
+			<Text>Создание: {1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="ru_RU">
+			<Text>Создано: {1_Text} на {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="ru_RU">
+			<Text>Здесь нельзя: {1_Text}. Выберите пустую подходящую клетку.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="ru_RU">
+			<Text>Размещение: {1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="ru_RU">
+			<Text>Размещено: {1_Text} на {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="ru_RU">
+			<Text>Не появилось: {1_Text}. Выберите другую клетку.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="ru_RU">
+			<Text>Ресурс убран на {1_Text}, {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="ru_RU">
+			<Text>{1_Text}: левый щелчок по клетке. Правый — стоп.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="ru_RU">
+			<Text>Размещение остановлено.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="ru_RU">
+			<Text>Добавлено: {1_Text} x {2_Text}. Назначьте на экране ресурсов.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="ru_RU">
+			<Text>Добавлено: {1_Text} x {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="ru_RU">
+			<Text>Запрошено: {1_Text}. Нужна свободная ячейка для шедевра.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="ru_RU">
+			<Text>Юнит</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="ru_RU">
+			<Text>{1_Text}: ход возвращён.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="ru_RU">
+			<Text>{1_Text}: сброс...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="ru_RU">
+			<Text>{1_Text}: может атаковать снова.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="ru_RU">
+			<Text>{1_Text}: игра не разрешила сброс. Ничего не изменилось.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="ru_RU">
+			<Text>{1_Text}: юнит заменён, но новый не может атаковать в этот ход.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="ru_RU">
+			<Text>Ход возвращён.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="ru_RU">
+			<Text>Ход возвращён, юнитов: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="ru_RU">
+			<Text>Юнит вылечен.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="ru_RU">
+			<Text>Вылечено юнитов: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="ru_RU">
+			<Text>зданий починено: {1_Text}, районов: {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="ru_RU">
+			<Text>повреждений нет.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="ru_RU">
+			<Text>Все поселения: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="ru_RU">
+			<Text>производство завершено.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="ru_RU">
+			<Text>Открыть или закрыть Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="ru_RU">
+			<Text>Создавайте юнитов, получайте ресурсы, шедевры и доход, ремонтируйте поселения и не только. Нажмите F2 в игре или кнопку с палочкой слева вверху. Отключено в сетевой игре.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

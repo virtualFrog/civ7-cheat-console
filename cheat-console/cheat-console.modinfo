@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="nevi0-cheat-console" version="2" xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MOD_CHEAT_CONSOLE_NAME</Name>
+		<Description>LOC_MOD_CHEAT_CONSOLE_DESCRIPTION</Description>
+		<Authors>nevi0</Authors>
+		<Package>Mod</Package>
+		<AffectsSavedGames>0</AffectsSavedGames>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME" />
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet></AlwaysMet>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<!-- Key bindings live in the shell (front-end) database. -->
+		<ActionGroup id="cheat-console-shell" scope="shell" criteria="always">
+			<Actions>
+				<UpdateDatabase>
+					<Item>config/input.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_us/ModuleText.xml</Item>
+					<Item locale="de_DE">l10n/de_DE_Text.xml</Item>
+					<Item locale="es_ES">l10n/es_ES_Text.xml</Item>
+					<Item locale="fr_FR">l10n/fr_FR_Text.xml</Item>
+					<Item locale="it_IT">l10n/it_IT_Text.xml</Item>
+					<Item locale="ja_JP">l10n/ja_JP_Text.xml</Item>
+					<Item locale="ko_KR">l10n/ko_KR_Text.xml</Item>
+					<Item locale="pl_PL">l10n/pl_PL_Text.xml</Item>
+					<Item locale="pt_BR">l10n/pt_BR_Text.xml</Item>
+					<Item locale="ru_RU">l10n/ru_RU_Text.xml</Item>
+					<Item locale="zh_Hans_CN">l10n/zh_Hans_CN_Text.xml</Item>
+					<Item locale="zh_Hant_HK">l10n/zh_Hant_HK_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="cheat-console-game" scope="game" criteria="always">
+			<Actions>
+				<UpdateText>
+					<Item>text/en_us/ModuleText.xml</Item>
+					<Item locale="de_DE">l10n/de_DE_Text.xml</Item>
+					<Item locale="es_ES">l10n/es_ES_Text.xml</Item>
+					<Item locale="fr_FR">l10n/fr_FR_Text.xml</Item>
+					<Item locale="it_IT">l10n/it_IT_Text.xml</Item>
+					<Item locale="ja_JP">l10n/ja_JP_Text.xml</Item>
+					<Item locale="ko_KR">l10n/ko_KR_Text.xml</Item>
+					<Item locale="pl_PL">l10n/pl_PL_Text.xml</Item>
+					<Item locale="pt_BR">l10n/pt_BR_Text.xml</Item>
+					<Item locale="ru_RU">l10n/ru_RU_Text.xml</Item>
+					<Item locale="zh_Hans_CN">l10n/zh_Hans_CN_Text.xml</Item>
+					<Item locale="zh_Hant_HK">l10n/zh_Hant_HK_Text.xml</Item>
+				</UpdateText>
+				<UIScripts>
+					<Item>ui/cheat-console.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/en_us/ModuleText.xml</File>
+		<File>l10n/de_DE_Text.xml</File>
+		<File>l10n/es_ES_Text.xml</File>
+		<File>l10n/fr_FR_Text.xml</File>
+		<File>l10n/it_IT_Text.xml</File>
+		<File>l10n/ja_JP_Text.xml</File>
+		<File>l10n/ko_KR_Text.xml</File>
+		<File>l10n/pl_PL_Text.xml</File>
+		<File>l10n/pt_BR_Text.xml</File>
+		<File>l10n/ru_RU_Text.xml</File>
+		<File>l10n/zh_Hans_CN_Text.xml</File>
+		<File>l10n/zh_Hant_HK_Text.xml</File>
+	</LocalizedText>
+</Mod>

@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="zh_Hant_HK">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="zh_Hant_HK">
+			<Text>資源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="zh_Hant_HK">
+			<Text>單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="zh_Hant_HK">
+			<Text>物品</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="zh_Hant_HK">
+			<Text>帝國</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="zh_Hant_HK">
+			<Text>行動</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="zh_Hant_HK">
+			<Text>聚落</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="zh_Hant_HK">
+			<Text>加入帝國</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="zh_Hant_HK">
+			<Text>放置到地圖</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="zh_Hant_HK">
+			<Text>清除格位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="zh_Hant_HK">
+			<Text>清除資源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="zh_Hant_HK">
+			<Text>搜尋資源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="zh_Hant_HK">
+			<Text>搜尋單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="zh_Hant_HK">
+			<Text>搜尋物品</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="zh_Hant_HK">
+			<Text>清除搜尋</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="zh_Hant_HK">
+			<Text>沒有符合搜尋和篩選條件的內容。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="zh_Hant_HK">
+			<Text>顯示全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="zh_Hant_HK">
+			<Text>全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="zh_Hant_HK">
+			<Text>所有等級</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="zh_Hant_HK">
+			<Text>陸地</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="zh_Hant_HK">
+			<Text>海上</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="zh_Hant_HK">
+			<Text>空中</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="zh_Hant_HK">
+			<Text>指揮官</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="zh_Hant_HK">
+			<Text>平民</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="zh_Hant_HK">
+			<Text>支援</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="zh_Hant_HK">
+			<Text>物品欄</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="zh_Hant_HK">
+			<Text>{1_Text}（遙遠土地）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="zh_Hant_HK">
+			<Text>已選擇：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="zh_Hant_HK">
+			<Text>上次選擇：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="zh_Hant_HK">
+			<Text>未選擇單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="zh_Hant_HK">
+			<Text>未選擇聚落</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="zh_Hant_HK">
+			<Text>金幣</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="zh_Hant_HK">
+			<Text>影響力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="zh_Hant_HK">
+			<Text>科技值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="zh_Hant_HK">
+			<Text>文化值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="zh_Hant_HK">
+			<Text>幸福感</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="zh_Hant_HK">
+			<Text>完成目前科技</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="zh_Hant_HK">
+			<Text>完成目前市政</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="zh_Hant_HK">
+			<Text>開始慶典</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="zh_Hant_HK">
+			<Text>屬性</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="zh_Hant_HK">
+			<Text>+1 點</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="zh_Hant_HK">
+			<Text>政策</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="zh_Hant_HK">
+			<Text>+1 槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="zh_Hant_HK">
+			<Text>地圖</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="zh_Hant_HK">
+			<Text>探索全圖</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="zh_Hant_HK">
+			<Text>移除戰爭迷霧</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="zh_Hant_HK">
+			<Text>屬性點 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="zh_Hant_HK">
+			<Text>政策槽位 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="zh_Hant_HK">
+			<Text>慶典已開始。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="zh_Hant_HK">
+			<Text>地圖已探索。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="zh_Hant_HK">
+			<Text>戰爭迷霧已移除。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="zh_Hant_HK">
+			<Text>重置行動</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="zh_Hant_HK">
+			<Text>本回合可再次攻擊</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="zh_Hant_HK">
+			<Text>每次攻擊後重置</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="zh_Hant_HK">
+			<Text>不適用於指揮官和軍隊</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="zh_Hant_HK">
+			<Text>恢復移動力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="zh_Hant_HK">
+			<Text>恢復所有移動力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="zh_Hant_HK">
+			<Text>治癒</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="zh_Hant_HK">
+			<Text>治癒全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="zh_Hant_HK">
+			<Text>+500 經驗值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="zh_Hant_HK">
+			<Text>僅限指揮官</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="zh_Hant_HK">
+			<Text>無限移動</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="zh_Hant_HK">
+			<Text>每次移動或攻擊後恢復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="zh_Hant_HK">
+			<Text>此單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="zh_Hant_HK">
+			<Text>所有單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="zh_Hant_HK">
+			<Text>此聚落</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="zh_Hant_HK">
+			<Text>全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="zh_Hant_HK">
+			<Text>修復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="zh_Hant_HK">
+			<Text>全部修復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="zh_Hant_HK">
+			<Text>建築、區域和城牆</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="zh_Hant_HK">
+			<Text>完成生產</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="zh_Hant_HK">
+			<Text>+1 人口</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="zh_Hant_HK">
+			<Text>+1 資源槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="zh_Hant_HK">
+			<Text>開</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="zh_Hant_HK">
+			<Text>關</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="zh_Hant_HK">
+			<Text>停止</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="zh_Hant_HK">
+			<Text>移動</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="zh_Hant_HK">
+			<Text>靠左放置。拖曳標題可移到任意位置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="zh_Hant_HK">
+			<Text>靠右放置。拖曳標題可移到任意位置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="zh_Hant_HK">
+			<Text>最小化</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="zh_Hant_HK">
+			<Text>最小化或還原</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="zh_Hant_HK">
+			<Text>關閉</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="zh_Hant_HK">
+			<Text>選擇資源，然後點擊地圖上的格位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="zh_Hant_HK">
+			<Text>選擇資源，將其加入帝國。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="zh_Hant_HK">
+			<Text>選擇單位，然後點擊地圖上的格位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="zh_Hant_HK">
+			<Text>選擇物品即可獲得。巨作需要空槽位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="zh_Hant_HK">
+			<Text>先在遊戲中選擇單位或聚落，再選擇行動。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="zh_Hant_HK">
+			<Text>變更立即生效，無法復原。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="zh_Hant_HK">
+			<Text>多人遊戲中已停用。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="zh_Hant_HK">
+			<Text>{1_Text}失敗：{2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="zh_Hant_HK">
+			<Text>無法顯示此分頁：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="zh_Hant_HK">
+			<Text>沒有本機玩家</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="zh_Hant_HK">
+			<Text>請先選擇單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="zh_Hant_HK">
+			<Text>請先選擇聚落</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="zh_Hant_HK">
+			<Text>請選擇己方單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="zh_Hant_HK">
+			<Text>仍在處理上一個單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="zh_Hant_HK">
+			<Text>請等待單位行動結束</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="zh_Hant_HK">
+			<Text>無法讀取單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="zh_Hant_HK">
+			<Text>指揮官無法再次攻擊</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="zh_Hant_HK">
+			<Text>請先將單位移出軍隊</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="zh_Hant_HK">
+			<Text>在上船時無法使用</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="zh_Hant_HK">
+			<Text>目前沒有研究科技</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="zh_Hant_HK">
+			<Text>目前沒有研究市政</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="zh_Hant_HK">
+			<Text>已完成：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="zh_Hant_HK">
+			<Text>正在生成{1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="zh_Hant_HK">
+			<Text>已在 {2_Text}, {3_Text} 生成{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="zh_Hant_HK">
+			<Text>無法在此生成{1_Text}。請嘗試合適的空格位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="zh_Hant_HK">
+			<Text>正在放置{1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="zh_Hant_HK">
+			<Text>已在 {2_Text}, {3_Text} 放置{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="zh_Hant_HK">
+			<Text>{1_Text}未出現在該格位。請嘗試其他格位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="zh_Hant_HK">
+			<Text>已清除 {1_Text}, {2_Text} 的資源。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="zh_Hant_HK">
+			<Text>{1_Text}：左鍵點擊格位，右鍵停止。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="zh_Hant_HK">
+			<Text>已停止放置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="zh_Hant_HK">
+			<Text>已加入 {1_Text} x {2_Text}。請在資源畫面分配。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="zh_Hant_HK">
+			<Text>已加入 {1_Text} x {2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="zh_Hant_HK">
+			<Text>已請求{1_Text}。需要空的巨作槽位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="zh_Hant_HK">
+			<Text>單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="zh_Hant_HK">
+			<Text>{1_Text}：移動力已恢復。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="zh_Hant_HK">
+			<Text>{1_Text}：正在重置...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="zh_Hant_HK">
+			<Text>{1_Text}：可以再次攻擊。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="zh_Hant_HK">
+			<Text>{1_Text}：遊戲不允許重置。未做任何變更。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="zh_Hant_HK">
+			<Text>{1_Text}：已替換，但新單位本回合無法攻擊。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="zh_Hant_HK">
+			<Text>移動力已恢復。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="zh_Hant_HK">
+			<Text>已恢復 {1_Text} 個單位的移動力。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="zh_Hant_HK">
+			<Text>單位已治癒。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="zh_Hant_HK">
+			<Text>已治癒 {1_Text} 個單位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="zh_Hant_HK">
+			<Text>修復建築：{1_Text}，恢復區域：{2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="zh_Hant_HK">
+			<Text>沒有損壞。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="zh_Hant_HK">
+			<Text>所有聚落：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="zh_Hant_HK">
+			<Text>生產已完成。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="zh_Hant_HK">
+			<Text>開關 Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="zh_Hant_HK">
+			<Text>生成單位，加入資源、巨作和產出，修復聚落等。在遊戲中按 F2 或點擊左上角的魔杖按鈕。線上多人遊戲中已停用。</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="zh_Hans_CN">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="zh_Hans_CN">
+			<Text>资源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="zh_Hans_CN">
+			<Text>单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="zh_Hans_CN">
+			<Text>物品</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="zh_Hans_CN">
+			<Text>帝国</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="zh_Hans_CN">
+			<Text>行动</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="zh_Hans_CN">
+			<Text>定居点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="zh_Hans_CN">
+			<Text>添加到帝国</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="zh_Hans_CN">
+			<Text>放置到地图</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="zh_Hans_CN">
+			<Text>清除地块</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="zh_Hans_CN">
+			<Text>清除资源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="zh_Hans_CN">
+			<Text>搜索资源</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="zh_Hans_CN">
+			<Text>搜索单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="zh_Hans_CN">
+			<Text>搜索物品</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="zh_Hans_CN">
+			<Text>清除搜索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="zh_Hans_CN">
+			<Text>没有符合搜索和筛选条件的内容。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="zh_Hans_CN">
+			<Text>显示全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="zh_Hans_CN">
+			<Text>所有</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="zh_Hans_CN">
+			<Text>所有等级</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="zh_Hans_CN">
+			<Text>陆地</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="zh_Hans_CN">
+			<Text>海上</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="zh_Hans_CN">
+			<Text>空中</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="zh_Hans_CN">
+			<Text>指挥官</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="zh_Hans_CN">
+			<Text>平民</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="zh_Hans_CN">
+			<Text>支援</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="zh_Hans_CN">
+			<Text>库存</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="zh_Hans_CN">
+			<Text>{1_Text}（遥远土地）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="zh_Hans_CN">
+			<Text>已选择：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="zh_Hans_CN">
+			<Text>上次选择：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="zh_Hans_CN">
+			<Text>未选择单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="zh_Hans_CN">
+			<Text>未选择定居点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="zh_Hans_CN">
+			<Text>金币</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="zh_Hans_CN">
+			<Text>影响力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="zh_Hans_CN">
+			<Text>科技值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="zh_Hans_CN">
+			<Text>文化值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="zh_Hans_CN">
+			<Text>幸福值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="zh_Hans_CN">
+			<Text>完成当前科技</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="zh_Hans_CN">
+			<Text>完成当前市政</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="zh_Hans_CN">
+			<Text>开始庆典</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="zh_Hans_CN">
+			<Text>属性</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="zh_Hans_CN">
+			<Text>+1 点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="zh_Hans_CN">
+			<Text>政策</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="zh_Hans_CN">
+			<Text>+1 槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="zh_Hans_CN">
+			<Text>地图</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="zh_Hans_CN">
+			<Text>探索全图</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="zh_Hans_CN">
+			<Text>移除战争迷雾</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="zh_Hans_CN">
+			<Text>属性点 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="zh_Hans_CN">
+			<Text>政策槽位 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="zh_Hans_CN">
+			<Text>庆典已开始。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="zh_Hans_CN">
+			<Text>地图已探索。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="zh_Hans_CN">
+			<Text>战争迷雾已移除。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="zh_Hans_CN">
+			<Text>重置行动</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="zh_Hans_CN">
+			<Text>本回合可再次攻击</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="zh_Hans_CN">
+			<Text>每次攻击后重置</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="zh_Hans_CN">
+			<Text>不适用于指挥官和军队</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="zh_Hans_CN">
+			<Text>恢复移动力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="zh_Hans_CN">
+			<Text>恢复所有移动力</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="zh_Hans_CN">
+			<Text>治疗</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="zh_Hans_CN">
+			<Text>治疗全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="zh_Hans_CN">
+			<Text>+500 经验值</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="zh_Hans_CN">
+			<Text>仅限指挥官</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="zh_Hans_CN">
+			<Text>无限移动</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="zh_Hans_CN">
+			<Text>每次移动或攻击后恢复</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="zh_Hans_CN">
+			<Text>此单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="zh_Hans_CN">
+			<Text>所有单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="zh_Hans_CN">
+			<Text>此定居点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="zh_Hans_CN">
+			<Text>全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="zh_Hans_CN">
+			<Text>修复</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="zh_Hans_CN">
+			<Text>全部修复</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="zh_Hans_CN">
+			<Text>建筑、区块和城墙</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="zh_Hans_CN">
+			<Text>完成生产</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="zh_Hans_CN">
+			<Text>+1 人口</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="zh_Hans_CN">
+			<Text>+1 资源槽位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="zh_Hans_CN">
+			<Text>开启</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="zh_Hans_CN">
+			<Text>关闭</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="zh_Hans_CN">
+			<Text>停止</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="zh_Hans_CN">
+			<Text>移动</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="zh_Hans_CN">
+			<Text>靠左放置。拖动标题可移到任意位置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="zh_Hans_CN">
+			<Text>靠右放置。拖动标题可移到任意位置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="zh_Hans_CN">
+			<Text>最小化</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="zh_Hans_CN">
+			<Text>最小化或还原</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="zh_Hans_CN">
+			<Text>关闭</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="zh_Hans_CN">
+			<Text>选择资源，然后点击地图上的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="zh_Hans_CN">
+			<Text>选择资源，将其添加到帝国。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="zh_Hans_CN">
+			<Text>选择单位，然后点击地图上的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="zh_Hans_CN">
+			<Text>选择物品即可获得。巨作需要空槽位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="zh_Hans_CN">
+			<Text>先在游戏中选择单位或定居点，再选择行动。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="zh_Hans_CN">
+			<Text>更改立即生效，无法撤销。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="zh_Hans_CN">
+			<Text>多人游戏中已禁用。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="zh_Hans_CN">
+			<Text>{1_Text}失败：{2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="zh_Hans_CN">
+			<Text>无法显示此标签页：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="zh_Hans_CN">
+			<Text>没有本地玩家</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="zh_Hans_CN">
+			<Text>请先选择单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="zh_Hans_CN">
+			<Text>请先选择定居点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="zh_Hans_CN">
+			<Text>请选择己方单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="zh_Hans_CN">
+			<Text>仍在处理上一个单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="zh_Hans_CN">
+			<Text>请等待单位行动结束</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="zh_Hans_CN">
+			<Text>无法读取单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="zh_Hans_CN">
+			<Text>指挥官无法再次攻击</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="zh_Hans_CN">
+			<Text>请先将单位移出军队</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="zh_Hans_CN">
+			<Text>上船后无法使用</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="zh_Hans_CN">
+			<Text>当前没有研究科技</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="zh_Hans_CN">
+			<Text>当前没有研究市政</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="zh_Hans_CN">
+			<Text>已完成：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="zh_Hans_CN">
+			<Text>正在生成{1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="zh_Hans_CN">
+			<Text>已在 {2_Text}, {3_Text} 生成{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="zh_Hans_CN">
+			<Text>无法在此生成{1_Text}。请尝试合适的空地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="zh_Hans_CN">
+			<Text>正在放置{1_Text}...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="zh_Hans_CN">
+			<Text>已在 {2_Text}, {3_Text} 放置{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="zh_Hans_CN">
+			<Text>{1_Text}未出现在该地块。请尝试其他地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="zh_Hans_CN">
+			<Text>已清除 {1_Text}, {2_Text} 的资源。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="zh_Hans_CN">
+			<Text>{1_Text}：左键点击地块，右键停止。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="zh_Hans_CN">
+			<Text>已停止放置。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="zh_Hans_CN">
+			<Text>已添加 {1_Text} x {2_Text}。请在资源界面分配。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="zh_Hans_CN">
+			<Text>已添加 {1_Text} x {2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="zh_Hans_CN">
+			<Text>已请求{1_Text}。需要空的巨作槽位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="zh_Hans_CN">
+			<Text>单位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="zh_Hans_CN">
+			<Text>{1_Text}：移动力已恢复。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="zh_Hans_CN">
+			<Text>{1_Text}：正在重置...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="zh_Hans_CN">
+			<Text>{1_Text}：可以再次攻击。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="zh_Hans_CN">
+			<Text>{1_Text}：游戏不允许重置。未做任何更改。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="zh_Hans_CN">
+			<Text>{1_Text}：已替换，但新单位本回合无法攻击。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="zh_Hans_CN">
+			<Text>移动力已恢复。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="zh_Hans_CN">
+			<Text>已恢复 {1_Text} 个单位的移动力。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="zh_Hans_CN">
+			<Text>单位已治疗。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="zh_Hans_CN">
+			<Text>已治疗 {1_Text} 个单位。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="zh_Hans_CN">
+			<Text>修复建筑：{1_Text}，恢复区块：{2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="zh_Hans_CN">
+			<Text>没有损坏。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="zh_Hans_CN">
+			<Text>所有定居点：{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="zh_Hans_CN">
+			<Text>生产已完成。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="zh_Hans_CN">
+			<Text>开关 Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>生成单位，添加资源、巨作和产出，修复定居点等。在游戏中按 F2 或点击左上角的魔杖按钮。在线多人游戏中已禁用。</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_NAME" Language="ko_KR">
+			<Text>Cheat Console</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESOURCES" Language="ko_KR">
+			<Text>자원</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNITS" Language="ko_KR">
+			<Text>유닛</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ITEMS" Language="ko_KR">
+			<Text>아이템</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMPIRE" Language="ko_KR">
+			<Text>제국</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ACTIONS" Language="ko_KR">
+			<Text>활동</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENTS" Language="ko_KR">
+			<Text>정착지</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_TO_EMPIRE" Language="ko_KR">
+			<Text>제국에 추가</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_ON_MAP" Language="ko_KR">
+			<Text>지도에 배치</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_TILE" Language="ko_KR">
+			<Text>타일 비우기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_RESOURCE" Language="ko_KR">
+			<Text>자원 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_RESOURCES" Language="ko_KR">
+			<Text>자원 검색</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_UNITS" Language="ko_KR">
+			<Text>유닛 검색</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_ITEMS" Language="ko_KR">
+			<Text>아이템 검색</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEAR_SEARCH" Language="ko_KR">
+			<Text>검색 지우기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_MATCH" Language="ko_KR">
+			<Text>검색어와 필터에 맞는 항목이 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SHOW_ALL" Language="ko_KR">
+			<Text>모두 표시</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL" Language="ko_KR">
+			<Text>전체</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_TIERS" Language="ko_KR">
+			<Text>모든 등급</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAND" Language="ko_KR">
+			<Text>지상</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NAVAL" Language="ko_KR">
+			<Text>해상</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AIR" Language="ko_KR">
+			<Text>공중</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMMANDERS" Language="ko_KR">
+			<Text>사령관</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CIVILIANS" Language="ko_KR">
+			<Text>민간인</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SUPPORT" Language="ko_KR">
+			<Text>지원</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INVENTORY" Language="ko_KR">
+			<Text>보관함</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISTANT" Language="ko_KR">
+			<Text>{1_Text} (먼 땅)</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECTED" Language="ko_KR">
+			<Text>선택: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LAST_SELECTED" Language="ko_KR">
+			<Text>마지막 선택: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_UNIT" Language="ko_KR">
+			<Text>선택한 유닛 없음</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CITY" Language="ko_KR">
+			<Text>선택한 정착지 없음</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GOLD" Language="ko_KR">
+			<Text>금</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_INFLUENCE" Language="ko_KR">
+			<Text>영향력</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SCIENCE" Language="ko_KR">
+			<Text>과학</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CULTURE" Language="ko_KR">
+			<Text>문화</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HAPPINESS" Language="ko_KR">
+			<Text>행복도</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TECH" Language="ko_KR">
+			<Text>현재 기술 완료</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_CIVIC" Language="ko_KR">
+			<Text>현재 사회 제도 완료</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATE" Language="ko_KR">
+			<Text>기념 행사 시작</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTES" Language="ko_KR">
+			<Text>지도자 속성</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POINT" Language="ko_KR">
+			<Text>+1 점</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICIES" Language="ko_KR">
+			<Text>정책</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_SLOT" Language="ko_KR">
+			<Text>+1 슬롯</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP" Language="ko_KR">
+			<Text>지도</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EXPLORE" Language="ko_KR">
+			<Text>전체 지도 탐험</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_FOG" Language="ko_KR">
+			<Text>전장의 안개 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ATTRIBUTE_POINT" Language="ko_KR">
+			<Text>지도자 속성 점수 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_POLICY_SLOT" Language="ko_KR">
+			<Text>정책 슬롯 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CELEBRATION_STARTED" Language="ko_KR">
+			<Text>기념 행사를 시작했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MAP_EXPLORED" Language="ko_KR">
+			<Text>지도를 탐험했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FOG_REMOVED" Language="ko_KR">
+			<Text>전장의 안개를 제거했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION" Language="ko_KR">
+			<Text>행동 초기화</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_ACTION_NOTE" Language="ko_KR">
+			<Text>이번 턴에 다시 공격 가능</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET" Language="ko_KR">
+			<Text>공격할 때마다 초기화</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_AUTO_RESET_NOTE" Language="ko_KR">
+			<Text>사령관과 군대는 제외</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_MOVEMENT" Language="ko_KR">
+			<Text>이동력 회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESTORE_ALL" Language="ko_KR">
+			<Text>모든 이동력 회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL" Language="ko_KR">
+			<Text>회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_ALL" Language="ko_KR">
+			<Text>모두 회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP" Language="ko_KR">
+			<Text>경험치 +500</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_XP_NOTE" Language="ko_KR">
+			<Text>사령관 전용</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED" Language="ko_KR">
+			<Text>무제한 이동</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNLIMITED_NOTE" Language="ko_KR">
+			<Text>이동이나 공격 후 회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_UNIT" Language="ko_KR">
+			<Text>이 유닛</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_UNITS" Language="ko_KR">
+			<Text>모든 유닛</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_THIS_ONE" Language="ko_KR">
+			<Text>이 정착지</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_OF_THEM" Language="ko_KR">
+			<Text>모두</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR" Language="ko_KR">
+			<Text>수리</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_ALL" Language="ko_KR">
+			<Text>모두 수리</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIR_NOTE" Language="ko_KR">
+			<Text>건물, 특수지구, 성벽</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_PRODUCTION" Language="ko_KR">
+			<Text>생산 완료</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_POPULATION" Language="ko_KR">
+			<Text>인구 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADD_RESOURCE_SLOT" Language="ko_KR">
+			<Text>자원 슬롯 +1</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ON" Language="ko_KR">
+			<Text>켜기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OFF" Language="ko_KR">
+			<Text>끄기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOP" Language="ko_KR">
+			<Text>중지</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVE" Language="ko_KR">
+			<Text>이동</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_LEFT" Language="ko_KR">
+			<Text>왼쪽에 붙입니다. 제목을 끌면 원하는 곳으로 옮길 수 있습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SNAP_RIGHT" Language="ko_KR">
+			<Text>오른쪽에 붙입니다. 제목을 끌면 원하는 곳으로 옮길 수 있습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE" Language="ko_KR">
+			<Text>최소화</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MINIMISE_TIP" Language="ko_KR">
+			<Text>최소화 또는 복원</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLOSE" Language="ko_KR">
+			<Text>닫기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_MAP" Language="ko_KR">
+			<Text>자원을 고른 뒤 지도의 타일을 클릭하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_RESOURCES_EMPIRE" Language="ko_KR">
+			<Text>자원을 고르면 제국에 추가됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_UNITS" Language="ko_KR">
+			<Text>유닛을 고른 뒤 지도의 타일을 클릭하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ITEMS" Language="ko_KR">
+			<Text>고르면 받습니다. 걸작에는 빈 슬롯이 필요합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ACTIONS" Language="ko_KR">
+			<Text>게임에서 유닛이나 정착지를 선택한 뒤 활동을 고르세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EMPIRE" Language="ko_KR">
+			<Text>변경 사항은 즉시 적용되며 되돌릴 수 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MULTIPLAYER" Language="ko_KR">
+			<Text>멀티플레이에서는 사용할 수 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAILED" Language="ko_KR">
+			<Text>{1_Text} 실패: {2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TAB_FAILED" Language="ko_KR">
+			<Text>이 탭을 표시할 수 없습니다: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_PLAYER" Language="ko_KR">
+			<Text>로컬 플레이어가 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_UNIT" Language="ko_KR">
+			<Text>먼저 유닛을 선택하세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SELECT_CITY" Language="ko_KR">
+			<Text>먼저 정착지를 선택하세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_OWN_UNIT" Language="ko_KR">
+			<Text>자신의 유닛을 선택하세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_WORKING" Language="ko_KR">
+			<Text>이전 유닛을 처리하는 중입니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WAIT_BUSY" Language="ko_KR">
+			<Text>유닛의 행동이 끝날 때까지 기다리세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNREADABLE" Language="ko_KR">
+			<Text>유닛 정보를 읽을 수 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_COMMANDERS" Language="ko_KR">
+			<Text>사령관은 다시 공격할 수 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LEAVE_ARMY" Language="ko_KR">
+			<Text>먼저 유닛을 군대에서 빼세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EMBARKED" Language="ko_KR">
+			<Text>승선 중에는 불가능합니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TECH" Language="ko_KR">
+			<Text>연구 중인 기술이 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_CIVIC" Language="ko_KR">
+			<Text>연구 중인 사회 제도가 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_COMPLETED" Language="ko_KR">
+			<Text>완료: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNING" Language="ko_KR">
+			<Text>{1_Text} 생성 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED" Language="ko_KR">
+			<Text>{1_Text} 생성 완료 ({2_Text}, {3_Text}).</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWN_REFUSED" Language="ko_KR">
+			<Text>그곳에는 {1_Text} 배치 불가. 비어 있는 알맞은 타일을 고르세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACING" Language="ko_KR">
+			<Text>{1_Text} 배치 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACED" Language="ko_KR">
+			<Text>{1_Text} 배치 완료 ({2_Text}, {3_Text}).</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PLACE_FAILED" Language="ko_KR">
+			<Text>그 타일에 {1_Text} 배치 실패. 다른 타일을 고르세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLEARED" Language="ko_KR">
+			<Text>자원 제거 완료 ({1_Text}, {2_Text}).</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ARMED" Language="ko_KR">
+			<Text>{1_Text}: 타일을 왼쪽 클릭. 오른쪽 클릭으로 중지.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STOPPED" Language="ko_KR">
+			<Text>배치를 중지했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_GRANTED" Language="ko_KR">
+			<Text>{2_Text} {1_Text}개 추가. 자원 화면에서 배정하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ADDED" Language="ko_KR">
+			<Text>{2_Text} {1_Text}개 추가.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REQUESTED" Language="ko_KR">
+			<Text>{1_Text} 요청됨. 빈 걸작 슬롯이 필요합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT" Language="ko_KR">
+			<Text>유닛</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_UNIT_RESTORED" Language="ko_KR">
+			<Text>{1_Text}: 이동력 회복됨.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESETTING" Language="ko_KR">
+			<Text>{1_Text}: 초기화 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_READY" Language="ko_KR">
+			<Text>{1_Text}: 다시 공격할 수 있습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_RESET_REFUSED" Language="ko_KR">
+			<Text>{1_Text}: 게임이 초기화를 허용하지 않았습니다. 변경 사항이 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPLACED_ONLY" Language="ko_KR">
+			<Text>{1_Text}: 교체했지만 새 유닛은 이번 턴에 공격할 수 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_MOVEMENT_RESTORED" Language="ko_KR">
+			<Text>이동력을 회복했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_RESTORED" Language="ko_KR">
+			<Text>유닛 {1_Text}개의 이동력을 회복했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEALED" Language="ko_KR">
+			<Text>유닛을 회복했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_HEALED" Language="ko_KR">
+			<Text>유닛 {1_Text}개를 회복했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REPAIRED" Language="ko_KR">
+			<Text>건물 수리: {1_Text}, 특수지구 회복: {2_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NOT_DAMAGED" Language="ko_KR">
+			<Text>피해가 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALL_SETTLEMENTS" Language="ko_KR">
+			<Text>모든 정착지: {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_PRODUCTION_FINISHED" Language="ko_KR">
+			<Text>생산을 완료했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TOGGLE" Language="ko_KR">
+			<Text>Cheat Console 열기/닫기</Text>
+		</Replace>
+		<Replace Tag="LOC_MOD_CHEAT_CONSOLE_DESCRIPTION" Language="ko_KR">
+			<Text>유닛 생성, 자원과 걸작 추가, 산출량 증가, 정착지 수리 등을 할 수 있습니다. 게임에서 F2를 누르거나 왼쪽 위의 지팡이 버튼을 누르세요. 온라인 멀티플레이에서는 사용할 수 없습니다.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>
