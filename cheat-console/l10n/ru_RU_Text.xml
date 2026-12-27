@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ru_RU">
 			<Text>Место нашлось только для {1_Text} из {2_Text}: {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="ru_RU">
+			<Text>Занять свободные клетки</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="ru_RU">
+			<Text>Дальность в клетках</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="ru_RU">
+			<Text>Обычный рост — до 3</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="ru_RU">
+			<Text>Клетки занимаются...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="ru_RU">
+			<Text>Занято клеток: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="ru_RU">
+			<Text>Занято клеток: {1_Text} из {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="ru_RU">
+			<Text>Свободных клеток рядом больше нет.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="ru_RU">
+			<Text>Игра не передала ни одной клетки.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="ru_RU">
+			<Text>Земля</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="ru_RU">
+			<Text>Здания</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="ru_RU">
+			<Text>Чудеса</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="ru_RU">
+			<Text>События</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="ru_RU">
+			<Text>Поиск зданий</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="ru_RU">
+			<Text>Доступные</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="ru_RU">
+			<Text>Все</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="ru_RU">
+			<Text>Выберите здание, затем выделенную клетку.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="ru_RU">
+			<Text>Без правил. Выделенные клетки безопасны.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="ru_RU">
+			<Text>Выберите событие, затем выделенную клетку.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="ru_RU">
+			<Text>Находка</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="ru_RU">
+			<Text>Паводки</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="ru_RU">
+			<Text>Извержения</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="ru_RU">
+			<Text>Бури</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="ru_RU">
+			<Text>выберите одну из выделенных клеток</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="ru_RU">
+			<Text>прошлое здание ещё не готово</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="ru_RU">
+			<Text>{1_Text}: будет готово в конце хода.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="ru_RU">
+			<Text>Игра не завершила: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="ru_RU">
+			<Text>выберите выделенную реку</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="ru_RU">
+			<Text>выберите выделенный вулкан</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="ru_RU">
+			<Text>{1_Text}: начало в {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="ru_RU">
+			<Text>Игра не запустила: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="ru_RU">
+			<Text>выберите пустую ничью землю</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="ru_RU">
+			<Text>в этой эпохе нет находок</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="ru_RU">
+			<Text>{1_Text}: сейчас нет подходящих клеток.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="ru_RU">
+			<Text>столицу убрать нельзя</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="ru_RU">
+			<Text>{1_Text}: больше нет.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="ru_RU">
+			<Text>Убрать поселение</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="ru_RU">
+			<Text>Кроме столицы</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

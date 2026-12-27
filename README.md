@@ -13,9 +13,11 @@ By nevi0.
 - **Units:** pick any unit of the current Age, then click tiles to spawn it. Filter by type and tier, and place 1, 3 or 5 per click.
 - **Items:** grant great works and inventory items.
 - **Empire:** gold, influence, science, culture and happiness; finish the current tech or civic, or learn all of this Age; start a celebration; attribute points and policy slots; reveal the map.
-- **Units and settlements:** let a unit attack again in the same turn, by hand or after every attack, heal, restore movement, unlimited movement, commander XP; finish production, add population and resource slots; repair buildings and districts; upgrade a town to a city for free.
+- **Units and settlements:** let a unit attack again in the same turn, by hand or after every attack, heal, restore movement, unlimited movement, commander XP; finish production, add population and resource slots; repair buildings and districts; upgrade a town to a city for free; claim all free tiles around them; remove a settlement.
 - **Diplomacy:** improve or worsen relations with civilizations you have met, form alliances, declare war or make peace.
 - **Map:** change terrain, biomes and features, or place towns, by clicking tiles.
+- **Buildings and wonders:** place what the game allows right now, or anything of the current Age. Finished at once and free.
+- **Disasters and discoveries:** start storms, floods and eruptions, or place discoveries. Tiles that work are highlighted.
 - **Other civilizations:** give yields or units to anyone you have met. Remove any unit by clicking it.
 - **Age progress:** add 10 points for all players. It comes as a Future Tech, with its usual rewards.
 - **Autoplay:** let the computer play 1, 5 or 10 turns for you.
@@ -47,9 +49,11 @@ Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedet
 
 ## Good to know
 
-- Cheats change your game for good. Learning everything, Age progress, autoplay and declaring war first save it as "Cheat Console", unless you switch that off on the Empire tab. Save yourself before the others.
+- Cheats change your game for good. The biggest ones, such as learning everything, autoplay, disasters and removing a settlement, first save it as "Cheat Console", unless you switch that off on the Empire tab. Save yourself before the others.
 - Cheats are disabled in online multiplayer.
-- Only units of the current Age can be spawned, because the game does not load the others.
+- Only units, buildings and wonders of the current Age are available, because the game does not load the others.
+- "Any" buildings ignore most of the game's placement rules. The mod only checks the basics, such as terrain and free space.
+- Floods need a river, eruptions a volcano, and each kind of storm its own kind of ground.
 - Great works need a free slot in one of your buildings.
 - Reset action swaps a unit that has attacked for an identical new one with the same health, because the game has no call to restore attacks. It does not work on commanders, units in an army or embarked units.
 - The panel follows the language of the game: English, German, French, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Japanese, Korean, Simplified and Traditional Chinese. Corrections to the files in `cheat-console/l10n` are welcome.

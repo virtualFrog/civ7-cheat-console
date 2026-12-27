@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ko_KR">
 			<Text>{2_Text}개 중 {1_Text}개만 배치됨: {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="ko_KR">
+			<Text>빈 타일 모두 확보</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="ko_KR">
+			<Text>확보 범위(타일)</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="ko_KR">
+			<Text>일반 성장은 3까지</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="ko_KR">
+			<Text>타일 확보 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="ko_KR">
+			<Text>확보한 타일: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="ko_KR">
+			<Text>확보한 타일: {2_Text}개 중 {1_Text}개.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="ko_KR">
+			<Text>범위 안에 빈 타일이 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="ko_KR">
+			<Text>타일을 확보하지 못했습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="ko_KR">
+			<Text>지형</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="ko_KR">
+			<Text>건물</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="ko_KR">
+			<Text>불가사의</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="ko_KR">
+			<Text>이벤트</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="ko_KR">
+			<Text>건물 검색</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="ko_KR">
+			<Text>건설 가능</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="ko_KR">
+			<Text>모두</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="ko_KR">
+			<Text>건물을 고른 뒤 강조된 타일을 클릭하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="ko_KR">
+			<Text>규칙을 무시합니다. 강조된 타일은 안전합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="ko_KR">
+			<Text>이벤트를 고른 뒤 강조된 타일을 클릭하세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="ko_KR">
+			<Text>발견물</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="ko_KR">
+			<Text>홍수</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="ko_KR">
+			<Text>분화</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="ko_KR">
+			<Text>폭풍</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="ko_KR">
+			<Text>강조된 타일을 고르세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="ko_KR">
+			<Text>이전 건물이 아직 완성되지 않았습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="ko_KR">
+			<Text>{1_Text}: 턴이 끝나면 완성됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="ko_KR">
+			<Text>완성되지 않음: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="ko_KR">
+			<Text>강조된 강을 고르세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="ko_KR">
+			<Text>강조된 화산을 고르세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="ko_KR">
+			<Text>{1_Text} 시작: {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="ko_KR">
+			<Text>시작되지 않음: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="ko_KR">
+			<Text>주인 없는 빈 땅을 고르세요</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="ko_KR">
+			<Text>이 시대에는 발견물이 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="ko_KR">
+			<Text>{1_Text}: 지금 맞는 타일이 없습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="ko_KR">
+			<Text>수도는 제거할 수 없습니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="ko_KR">
+			<Text>{1_Text}: 제거되었습니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="ko_KR">
+			<Text>정착지 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="ko_KR">
+			<Text>수도 제외</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

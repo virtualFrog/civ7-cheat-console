@@ -634,5 +634,116 @@
 		<Row Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME">
 			<Text>Only {1_Text} of {2_Text} found a place: {3_Text}.</Text>
 		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES">
+			<Text>Claim all free tiles</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH">
+			<Text>Claiming reach in tiles</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE">
+			<Text>Normal growth ends at 3</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLAIMING">
+			<Text>Claiming tiles...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED">
+			<Text>Tiles claimed: {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME">
+			<Text>Tiles claimed: {1_Text} of {2_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES">
+			<Text>No free tiles left within reach.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED">
+			<Text>The game did not hand over any tiles.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_LANDSCAPE">
+			<Text>Land</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_BUILDINGS">
+			<Text>Buildings</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_WONDERS">
+			<Text>Wonders</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EVENTS">
+			<Text>Events</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS">
+			<Text>Search buildings</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW">
+			<Text>Allowed now</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ANY">
+			<Text>Any</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS">
+			<Text>Pick a building, then click a highlighted tile.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING">
+			<Text>Ignores the rules. Highlighted tiles are the safe ones.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS">
+			<Text>Pick an event, then click a highlighted tile.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_DISCOVERY">
+			<Text>Discovery</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FLOODS">
+			<Text>Floods</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_ERUPTIONS">
+			<Text>Eruptions</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STORMS">
+			<Text>Storms</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED">
+			<Text>choose one of the highlighted tiles</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING">
+			<Text>the last building is not finished yet</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN">
+			<Text>{1_Text} will be finished when you end your turn.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED">
+			<Text>The game did not finish {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER">
+			<Text>choose a highlighted river</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO">
+			<Text>choose a highlighted volcano</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED">
+			<Text>{1_Text} started at {2_Text}, {3_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED">
+			<Text>The game did not start: {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY">
+			<Text>choose empty land that nobody owns</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES">
+			<Text>there are no discoveries in this Age</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS">
+			<Text>{1_Text}: no tile fits right now.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL">
+			<Text>the capital cannot be removed</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED">
+			<Text>{1_Text} is gone.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT">
+			<Text>Remove settlement</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE">
+			<Text>Not your capital</Text>
+		</Row>
 	</EnglishText>
 </Database>

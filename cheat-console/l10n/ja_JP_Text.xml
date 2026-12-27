@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ja_JP">
 			<Text>{2_Text}体中{1_Text}体だけ配置できました：{3_Text}。</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="ja_JP">
+			<Text>空きタイルをすべて獲得</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="ja_JP">
+			<Text>獲得する範囲（タイル）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="ja_JP">
+			<Text>通常の成長は3まで</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="ja_JP">
+			<Text>タイルを獲得中...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="ja_JP">
+			<Text>獲得したタイル：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="ja_JP">
+			<Text>獲得したタイル：{2_Text}中{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="ja_JP">
+			<Text>範囲内に空きタイルはありません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="ja_JP">
+			<Text>タイルを獲得できませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="ja_JP">
+			<Text>地形</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="ja_JP">
+			<Text>建造物</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="ja_JP">
+			<Text>遺産</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="ja_JP">
+			<Text>イベント</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="ja_JP">
+			<Text>建造物を検索</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="ja_JP">
+			<Text>建設可能</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="ja_JP">
+			<Text>すべて</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="ja_JP">
+			<Text>建造物を選び、強調されたタイルをクリックします。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="ja_JP">
+			<Text>ルールを無視します。強調されたタイルは安全です。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="ja_JP">
+			<Text>イベントを選び、強調されたタイルをクリックします。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="ja_JP">
+			<Text>発見物</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="ja_JP">
+			<Text>洪水</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="ja_JP">
+			<Text>噴火</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="ja_JP">
+			<Text>嵐</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="ja_JP">
+			<Text>強調されたタイルを選んでください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="ja_JP">
+			<Text>前の建造物がまだ完成していません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="ja_JP">
+			<Text>{1_Text}はターン終了時に完成します。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="ja_JP">
+			<Text>{1_Text}は完成しませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="ja_JP">
+			<Text>強調された川を選んでください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="ja_JP">
+			<Text>強調された火山を選んでください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="ja_JP">
+			<Text>{1_Text}が{2_Text}, {3_Text}で発生しました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="ja_JP">
+			<Text>{1_Text}は発生しませんでした。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="ja_JP">
+			<Text>誰のものでもない空き地を選んでください</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="ja_JP">
+			<Text>この時代に発見物はありません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="ja_JP">
+			<Text>{1_Text}：今は置けるタイルがありません。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="ja_JP">
+			<Text>首都は除去できません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="ja_JP">
+			<Text>{1_Text}はなくなりました。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="ja_JP">
+			<Text>居住地を除去</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="ja_JP">
+			<Text>首都以外</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

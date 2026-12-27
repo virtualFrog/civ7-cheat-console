@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="es_ES">
 			<Text>Solo {1_Text} de {2_Text} encontraron sitio: {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="es_ES">
+			<Text>Reclamar casillas libres</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="es_ES">
+			<Text>Alcance en casillas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="es_ES">
+			<Text>El crecimiento normal llega a 3</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="es_ES">
+			<Text>Reclamando casillas...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="es_ES">
+			<Text>Casillas reclamadas: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="es_ES">
+			<Text>Casillas reclamadas: {1_Text} de {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="es_ES">
+			<Text>No quedan casillas libres al alcance.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="es_ES">
+			<Text>El juego no ha cedido ninguna casilla.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="es_ES">
+			<Text>Tierra</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="es_ES">
+			<Text>Edificios</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="es_ES">
+			<Text>Maravillas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="es_ES">
+			<Text>Eventos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="es_ES">
+			<Text>Buscar edificios</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="es_ES">
+			<Text>Permitidos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="es_ES">
+			<Text>Todos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="es_ES">
+			<Text>Elige un edificio y haz clic en una casilla marcada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="es_ES">
+			<Text>Sin reglas. Las casillas marcadas son seguras.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="es_ES">
+			<Text>Elige un evento y haz clic en una casilla marcada.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="es_ES">
+			<Text>Hallazgo</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="es_ES">
+			<Text>Inundaciones</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="es_ES">
+			<Text>Erupciones</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="es_ES">
+			<Text>Tormentas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="es_ES">
+			<Text>elige una de las casillas marcadas</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="es_ES">
+			<Text>el último edificio aún no está terminado</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="es_ES">
+			<Text>{1_Text} se terminará al final del turno.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="es_ES">
+			<Text>El juego no ha terminado: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="es_ES">
+			<Text>elige un río marcado</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="es_ES">
+			<Text>elige un volcán marcado</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="es_ES">
+			<Text>{1_Text}: empieza en {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="es_ES">
+			<Text>El juego no ha iniciado: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="es_ES">
+			<Text>elige tierra vacía y sin dueño</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="es_ES">
+			<Text>no hay hallazgos en esta era</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="es_ES">
+			<Text>{1_Text}: ahora no encaja en ninguna casilla.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="es_ES">
+			<Text>la capital no se puede quitar</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="es_ES">
+			<Text>{1_Text} ya no existe.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="es_ES">
+			<Text>Quitar asentamiento</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="es_ES">
+			<Text>La capital no</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

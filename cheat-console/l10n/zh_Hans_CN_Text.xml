@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="zh_Hans_CN">
 			<Text>{2_Text} 个中只有 {1_Text} 个找到位置：{3_Text}。</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="zh_Hans_CN">
+			<Text>占领所有空闲地块</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="zh_Hans_CN">
+			<Text>占领范围（格）</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="zh_Hans_CN">
+			<Text>正常扩张最多3格</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="zh_Hans_CN">
+			<Text>正在占领地块...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="zh_Hans_CN">
+			<Text>已占领地块：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="zh_Hans_CN">
+			<Text>已占领地块：{1_Text}/{2_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="zh_Hans_CN">
+			<Text>范围内没有空闲地块了。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="zh_Hans_CN">
+			<Text>游戏没有交出任何地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="zh_Hans_CN">
+			<Text>地形</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="zh_Hans_CN">
+			<Text>建筑</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="zh_Hans_CN">
+			<Text>奇观</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="zh_Hans_CN">
+			<Text>事件</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="zh_Hans_CN">
+			<Text>搜索建筑</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="zh_Hans_CN">
+			<Text>当前可建</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="zh_Hans_CN">
+			<Text>全部</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="zh_Hans_CN">
+			<Text>选择建筑，然后点击高亮的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="zh_Hans_CN">
+			<Text>无视规则。高亮的地块是安全的。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="zh_Hans_CN">
+			<Text>选择事件，然后点击高亮的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="zh_Hans_CN">
+			<Text>发现</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="zh_Hans_CN">
+			<Text>洪水</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="zh_Hans_CN">
+			<Text>喷发</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="zh_Hans_CN">
+			<Text>风暴</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="zh_Hans_CN">
+			<Text>请选择高亮的地块</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="zh_Hans_CN">
+			<Text>上一座建筑尚未完成</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="zh_Hans_CN">
+			<Text>{1_Text}将在回合结束时完成。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="zh_Hans_CN">
+			<Text>游戏没有完成{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="zh_Hans_CN">
+			<Text>请选择高亮的河流</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="zh_Hans_CN">
+			<Text>请选择高亮的火山</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="zh_Hans_CN">
+			<Text>{1_Text}已在{2_Text}, {3_Text}开始。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="zh_Hans_CN">
+			<Text>游戏没有启动：{1_Text}。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="zh_Hans_CN">
+			<Text>请选择无主的空地</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="zh_Hans_CN">
+			<Text>这个时代没有发现</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="zh_Hans_CN">
+			<Text>{1_Text}：目前没有合适的地块。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="zh_Hans_CN">
+			<Text>不能移除首都</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="zh_Hans_CN">
+			<Text>{1_Text}已移除。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="zh_Hans_CN">
+			<Text>移除定居点</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="zh_Hans_CN">
+			<Text>首都除外</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

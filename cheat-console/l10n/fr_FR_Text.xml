@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="fr_FR">
 			<Text>Seulement {1_Text} sur {2_Text} ont trouvé une place : {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="fr_FR">
+			<Text>Prendre les cases libres</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="fr_FR">
+			<Text>Portée en cases</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="fr_FR">
+			<Text>La croissance normale s'arrête à 3</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="fr_FR">
+			<Text>Acquisition des cases...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="fr_FR">
+			<Text>Cases acquises : {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="fr_FR">
+			<Text>Cases acquises : {1_Text} sur {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="fr_FR">
+			<Text>Plus aucune case libre à portée.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="fr_FR">
+			<Text>Le jeu n'a cédé aucune case.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="fr_FR">
+			<Text>Terres</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="fr_FR">
+			<Text>Bâtiments</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="fr_FR">
+			<Text>Merveilles</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="fr_FR">
+			<Text>Événements</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="fr_FR">
+			<Text>Rechercher</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="fr_FR">
+			<Text>Autorisés</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="fr_FR">
+			<Text>Tous</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="fr_FR">
+			<Text>Choisissez un bâtiment, puis une case marquée.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="fr_FR">
+			<Text>Sans règles. Les cases marquées sont sûres.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="fr_FR">
+			<Text>Choisissez un événement, puis une case marquée.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="fr_FR">
+			<Text>Découverte</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="fr_FR">
+			<Text>Crues</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="fr_FR">
+			<Text>Éruptions</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="fr_FR">
+			<Text>Tempêtes</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="fr_FR">
+			<Text>choisissez une des cases marquées</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="fr_FR">
+			<Text>le dernier bâtiment n'est pas encore terminé</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="fr_FR">
+			<Text>{1_Text} sera terminé à la fin du tour.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="fr_FR">
+			<Text>Le jeu n'a pas terminé : {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="fr_FR">
+			<Text>choisissez une rivière marquée</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="fr_FR">
+			<Text>choisissez un volcan marqué</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="fr_FR">
+			<Text>{1_Text} : début en {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="fr_FR">
+			<Text>Le jeu n'a pas lancé : {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="fr_FR">
+			<Text>choisissez une terre vide sans propriétaire</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="fr_FR">
+			<Text>il n'y a pas de découvertes à cet âge</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="fr_FR">
+			<Text>{1_Text} : aucune case ne convient.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="fr_FR">
+			<Text>la capitale ne peut pas être retirée</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="fr_FR">
+			<Text>{1_Text} n'existe plus.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="fr_FR">
+			<Text>Retirer la colonie</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="fr_FR">
+			<Text>Sauf la capitale</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

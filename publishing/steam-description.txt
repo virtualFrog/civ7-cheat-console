@@ -10,12 +10,15 @@ Press [b]F2[/b] in game, or click the wand button in the row at the top left.
 [*][b]Boost your empire:[/b] add gold, influence, science, culture and happiness. Finish the current tech or civic, learn all of this Age, start a celebration, or gain attribute points and policy slots.
 [*][b]Steer diplomacy:[/b] improve or worsen relations, form alliances, declare war or make peace.
 [*][b]Edit the map:[/b] change terrain, biomes and features, place towns, or remove any unit by clicking tiles.
+[*][b]Place buildings and wonders:[/b] what the game allows right now, or anything of the current Age. They are finished at once and free.
+[*][b]Unleash disasters:[/b] start storms, floods and eruptions, or place discoveries. Tiles that work are highlighted.
 [*][b]Help or challenge others:[/b] give yields or units to any civilization you have met.
 [*][b]Age progress:[/b] add 10 points for all players. It comes as a Future Tech, with its usual rewards.
 [*][b]Autoplay:[/b] let the computer play 1, 5 or 10 turns for you.
 [*][b]Reveal the map:[/b] explore all of it, or remove the fog of war.
 [*][b]Command your units:[/b] attack again in the same turn, by hand or automatically after every attack, heal, restore movement, switch on unlimited movement, or give commanders experience.
 [*][b]Help your settlements:[/b] repair damage, finish production, add population and resource slots, or upgrade a town to a city for free.
+[*][b]Grow or remove settlements:[/b] claim all free tiles around them with one click, or remove a settlement.
 [*][b]Set it once:[/b] heal all units, finish production or top up your gold automatically every turn.
 [/list]
 
@@ -23,9 +26,11 @@ Click the star on a unit, resource or item to keep it at the top of its list. Yo
 
 [h2]Good to know[/h2]
 [list]
-[*][b]Cheats cannot be undone.[/b] The biggest ones (learn all, Age progress, autoplay and declaring war) first save your game as "Cheat Console". You can switch that off on the Empire tab. Save yourself before the others.
+[*][b]Cheats cannot be undone.[/b] The biggest ones, such as learn all, autoplay, disasters and removing a settlement, first save your game as "Cheat Console". You can switch that off on the Empire tab. Save yourself before the others.
 [*]Cheats are disabled in online multiplayer.
-[*]You can only spawn units of the current Age, because the game does not load the others.
+[*]Only units, buildings and wonders of the current Age are available, because the game does not load the others.
+[*]"Any" buildings ignore most of the game's placement rules, so save first.
+[*]Floods need a river, eruptions a volcano, and each kind of storm its own kind of ground.
 [*]Great works need a free slot in one of your buildings.
 [*]Reset action replaces a unit that has attacked with an identical new one at the same health. It does not work on commanders, units in an army or embarked units.
 [*]Map editing keeps land as land and water as water. It leaves rivers, natural wonders and built-up tiles alone.

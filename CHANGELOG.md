@@ -1,5 +1,15 @@
 # Changelog
 
+## 5
+
+- Buildings and wonders: pick one on the Map tab, then click a highlighted tile. It is finished at once and costs nothing. "Allowed now" follows the game's rules; "Any" offers everything of the current Age.
+- Disasters: start storms, floods and eruptions. The tiles where each one can happen are highlighted.
+- Discoveries: place them on empty land that nobody owns.
+- Claim all free tiles around one or all of your settlements, up to 3 or 5 tiles away.
+- Remove a settlement, except your capital.
+- Volcanoes you place on the map are now active and can erupt.
+- "Save before big cheats" also covers "Any" buildings, disasters, claiming tiles and removing a settlement.
+- If the game is slow, upgrading a town no longer costs you gold.
 ## 4
 
 - Favourites: click the star on a unit, resource or item to keep it at the top of its list. Favourites and the panel position are remembered between games.

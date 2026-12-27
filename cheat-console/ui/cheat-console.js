@@ -83,8 +83,11 @@
     amount: 1,
     spawnCount: 1, // units per click on the map
     cityAmount: 1, // population and resource slots per click
+    claimReach: 3, // tiles from the center
     resourceMode: "empire", // "empire" = add to empire, "map" = place on a tile
-    filters: { resources: "ALL", units: "ALL", items: "ALL", map: "ALL" },
+    mapMode: "land", // "land", "build" or "events"
+    anyBuilding: false, // false = only what the game allows right now
+    filters: { resources: "ALL", units: "ALL", items: "ALL", map: "ALL", build: "ALL", events: "ALL" },
     tier: "ALL", // Units tab: "ALL" or a number
     search: "", // cleared when the tab changes
     recipient: null, // who receives gifts and units on Empire and Units: a player id, or null for you
@@ -208,6 +211,20 @@
       }
       return t("SAVING");
     });
+  }
+
+  /**
+   * Like saveThenRun, but what the cheat is for is settled at the click: prepare returns the
+   * cheat, so selecting something else while the game saves changes nothing.
+   */
+  function prepareThenRun(label, prepare) {
+    let action = null;
+    run(label, () => {
+      action = prepare();
+    });
+    if (action) {
+      saveThenRun(label, action);
+    }
   }
 
   function endSave() {
@@ -574,9 +591,41 @@
   let upgrading = false;
 
   /**
-   * The same request as the game's own upgrade button. The game always charges for it, so
-   * the price is given first, and taken back if the town was not upgraded after all.
+   * The game always charges for a purchase, so the price is given first, and taken back
+   * if nothing was bought after all. done(worked, reason) is called at the end.
    */
+  function buyForFree(id, args, cost, succeeded, done) {
+    const treasury = requirePlayer().Treasury;
+    const price = Math.max(0, Math.ceil(cost));
+    let balanceBefore = null;
+    const finish = (worked, reason) => {
+      const wasCharged = balanceBefore !== null && treasury.goldBalance <= balanceBefore - price + 1;
+      if (!worked && price && !wasCharged) {
+        treasury.changeGoldBalance(-price, -1);
+      }
+      done(worked, reason);
+    };
+    if (price) {
+      treasury.changeGoldBalance(price, -1);
+    }
+    setTimeout(() => {
+      try {
+        const check = Game.CityCommands.canStart(id, CityCommandTypes.PURCHASE, args, false);
+        if (!check.Success) {
+          finish(false, check.FailureReasons?.map((reason) => Locale.compose(reason)).join(" "));
+          return;
+        }
+        balanceBefore = treasury.goldBalance;
+        Game.CityCommands.sendRequest(id, CityCommandTypes.PURCHASE, args);
+      } catch (e) {
+        finish(false, `${e && e.message ? e.message : e}`);
+        return;
+      }
+      waitUntil(succeeded, (worked) => finish(worked));
+    }, GOLD_ARRIVES_MS);
+  }
+
+  /** The same request as the game's own upgrade button. */
   function upgradeToCity() {
     const city = requireCity();
     if (!city.isTown) {
@@ -586,40 +635,125 @@
       return inCity(city, t("UPGRADING"));
     }
     const id = city.id;
-    const args = { Directive: OrderTypes.ORDER_TOWN_UPGRADE };
-    const treasury = requirePlayer().Treasury;
-    const price = Math.max(0, Math.ceil(city.Gold?.getTownUpgradeCost() ?? 0));
-    const finish = (message, isError) => {
-      upgrading = false;
-      if (isError && price) {
-        treasury.changeGoldBalance(-price, -1);
-      }
-      setStatus(inCity(city, message), isError);
-    };
-    if (price) {
-      treasury.changeGoldBalance(price, -1);
-    }
     upgrading = true;
-    setTimeout(() => {
-      try {
-        const check = Game.CityCommands.canStart(id, CityCommandTypes.PURCHASE, args, false);
-        if (!check.Success) {
-          finish(check.FailureReasons?.map((reason) => Locale.compose(reason)).join(" ") || t("UPGRADE_FAILED"), true);
-          return;
-        }
-        Game.CityCommands.sendRequest(id, CityCommandTypes.PURCHASE, args);
-      } catch (e) {
-        finish(t("FAILED", t("UPGRADE_CITY"), e && e.message ? e.message : e), true);
-        return;
-      }
-      setTimeout(() => {
-        const failed = Cities.get(id)?.isTown !== false;
-        finish(t(failed ? "UPGRADE_FAILED" : "UPGRADED"), failed);
-      }, VERIFY_DELAY_MS);
-    }, GOLD_ARRIVES_MS);
+    buyForFree(id, { Directive: OrderTypes.ORDER_TOWN_UPGRADE }, city.Gold?.getTownUpgradeCost() ?? 0,
+      () => Cities.get(id)?.isTown === false,
+      (worked, reason) => {
+        upgrading = false;
+        setStatus(inCity(city, worked ? t("UPGRADED") : reason || t("UPGRADE_FAILED")), !worked);
+      });
     return inCity(city, t("UPGRADING"));
   }
 
+  // -------------------------------------------------------------- territory
+
+  // Growth ends 3 tiles from the center; the game's own claiming units reach 5.
+  const CLAIM_REACHES = [3, 5];
+  const CLAIM_PASSES = 12; // a tile may only be accepted once the one before it is owned
+  let claiming = false;
+
+  /** Tiles nobody owns within reach of a settlement, nearest first. */
+  function freeTiles(city, reach) {
+    const tiles = [];
+    const seen = new Set();
+    for (let radius = 1; radius <= reach; radius++) {
+      for (const index of GameplayMap.getPlotIndicesInRadius(city.location.x, city.location.y, radius)) {
+        if (seen.has(index)) {
+          continue;
+        }
+        seen.add(index);
+        const { x, y } = GameplayMap.getLocationFromIndex(index);
+        const district = Districts.getIdAtLocation({ x, y });
+        const isBuiltOn = district && district.id !== -1 && district.owner !== -1;
+        if (GameplayMap.getOwner(x, y) === -1 && !isBuiltOn) {
+          tiles.push({ index, loc: { x, y } });
+        }
+      }
+    }
+    return tiles;
+  }
+
+  /** Claims every free tile around these settlements. describe turns the result into a message. */
+  function claimTiles(cities, reach, describe) {
+    if (claiming) {
+      return t("CLAIMING");
+    }
+    const player = requirePlayer();
+    const ids = cities.map((city) => city.id);
+    const wanted = new Map();
+    const tries = new Map(); // "settlement:tile" -> how often it was asked for
+    const triesOf = (city, index) => tries.get(`${city.id.id}:${index}`) ?? 0;
+    let goldBefore = 0;
+    /** Which settlement asks for which tile. If one was refused, the next one in reach has its turn. */
+    const plan = () => {
+      const claims = new Map();
+      for (const city of ids.map((id) => Cities.get(id)).filter(Boolean)) {
+        for (const { index, loc } of freeTiles(city, reach)) {
+          const other = claims.get(index);
+          if (!other || triesOf(city, index) < triesOf(other.city, index)) {
+            claims.set(index, { city, loc });
+          }
+        }
+      }
+      return claims;
+    };
+    const askForTiles = (claims) => {
+      goldBefore = player.Treasury.goldBalance;
+      for (const [index, { city, loc }] of claims) {
+        wanted.set(index, loc);
+        tries.set(`${city.id.id}:${index}`, triesOf(city, index) + 1);
+        try {
+          city.purchasePlot(loc);
+        } catch (e) {
+          console.error(`${LOG} purchasePlot: ${e}`);
+        }
+      }
+    };
+    const countClaimed = () =>
+      [...wanted.values()].filter(({ x, y }) => GameplayMap.getOwner(x, y) === player.id).length;
+    const finish = (claimed) => {
+      claiming = false;
+      if (!claimed) {
+        setStatus(describe(t("CLAIM_FAILED")), true);
+      } else if (claimed < wanted.size) {
+        setStatus(describe(t("TILES_CLAIMED_SOME", claimed, wanted.size)), true);
+      } else {
+        setStatus(describe(t("TILES_CLAIMED", claimed)));
+      }
+    };
+    const check = (pass, claimedBefore) => {
+      try {
+        const claimed = countClaimed();
+        // In case the game charged for them. After each pass, so that little else can come between.
+        const spent = Math.ceil(goldBefore - player.Treasury.goldBalance);
+        if (claimed > claimedBefore && spent > 0) {
+          player.Treasury.changeGoldBalance(spent, -1);
+        }
+        const claims = claimed < wanted.size && pass < CLAIM_PASSES ? plan() : new Map();
+        const isWorthIt = claimed > claimedBefore || [...claims].some(([index, { city }]) => !triesOf(city, index));
+        if (claims.size && isWorthIt) {
+          // The gold just given back has to arrive before it is measured again.
+          setTimeout(() => {
+            askForTiles(claims);
+            setTimeout(() => check(pass + 1, claimed), VERIFY_DELAY_MS);
+          }, spent > 0 ? GOLD_ARRIVES_MS : 0);
+        } else {
+          finish(claimed);
+        }
+      } catch (e) {
+        claiming = false;
+        setStatus(t("FAILED", t("CLAIM_TILES"), e && e.message ? e.message : e), true);
+      }
+    };
+    const claims = plan();
+    if (!claims.size) {
+      return describe(t("NO_FREE_TILES"));
+    }
+    askForTiles(claims);
+    claiming = true;
+    setTimeout(() => check(1, 0), VERIFY_DELAY_MS);
+    return describe(t("CLAIMING"));
+  }
   // ------------------------------------------------------------- every turn
 
   const GOLD_TO_KEEP = 10000;
@@ -826,6 +960,13 @@
     WorldBuilder.MapPlots[set](type, loc);
     setTimeout(() => {
       const worked = tileType(kind, loc) === type;
+      if (worked && kind === "feature" && isVolcano(loc)) {
+        try {
+          wakeVolcano(GameplayMap.getIndexFromLocation(loc));
+        } catch (e) {
+          console.error(`${LOG} Volcano not woken: ${e}`);
+        }
+      }
       setStatus(worked ? t("PLACED", name, loc.x, loc.y) : t("PLACE_FAILED", name), !worked);
     }, VERIFY_DELAY_MS);
     return t("PLACING", name);
@@ -835,6 +976,544 @@
     checkTile("feature", null, loc);
     WorldBuilder.MapPlots.setFeature(FeatureTypes.NO_FEATURE, loc);
     return t("FEATURE_REMOVED", loc.x, loc.y);
+  }
+
+  // -------------------------------------------------- buildings and wonders
+
+  const POLL_MS = 200;
+  const BUILD_TIMEOUT_MS = 5000;
+  const NOT_PLACEABLE = ["BUILDING_PALACE", "BUILDING_CITY_HALL"]; // come with the settlement
+  const BUILDINGS_PER_DISTRICT = 2;
+  const sameTile = (a, b) => a?.x === b?.x && a?.y === b?.y;
+  const constructibleType = (type) => GameInfo.Constructibles.lookup(type)?.ConstructibleType;
+  /** Only one order at a time, so the queue is never changed by two of them. */
+  let building = false;
+
+  /** Asks again and again until check() is true or time runs out. */
+  function waitUntil(check, done, timeout = BUILD_TIMEOUT_MS) {
+    const end = Date.now() + timeout;
+    const ask = () => {
+      let worked = false;
+      try {
+        worked = check();
+      } catch (e) {
+        console.error(`${LOG} ${e}`);
+        done(false);
+        return;
+      }
+      if (worked || Date.now() >= end) {
+        done(worked);
+      } else {
+        setTimeout(ask, POLL_MS);
+      }
+    };
+    setTimeout(ask, POLL_MS);
+  }
+
+  function isBuilt(type, loc) {
+    return (MapConstructibles.getConstructibles(loc.x, loc.y) ?? []).some((id) => {
+      const found = Constructibles.getByComponentID(id);
+      return found && found.complete !== false && constructibleType(found.type) === type;
+    });
+  }
+
+  /** The game's own check. Towns cannot produce buildings, only buy them. */
+  function askToBuild(city, args) {
+    return city.isTown
+      ? Game.CityCommands.canStart(city.id, CityCommandTypes.PURCHASE, args, false)
+      : Game.CityOperations.canStart(city.id, CityOperationTypes.BUILD, args, false);
+  }
+
+  /** Tiles from the game's answer; repairs and moves are something else. */
+  function tilesOf(result, city, type) {
+    if (!result || result.RepairDamaged || result.MoveToNewLocation || result.InQueue) {
+      return [];
+    }
+    const tiles = [...(result.Plots ?? []), ...(result.ExpandUrbanPlots ?? [])];
+    // Too little gold is no reason, because the price is given. The game checks the tile again when buying.
+    const lacksOnlyGold = city.isTown && result.InsufficientFunds && !result.Locked && (result.NeededUnlock ?? -1) === -1;
+    return tiles.length || !lacksOnlyGold ? tiles : freeTilesIn(city, GameInfo.Constructibles.lookup(type));
+  }
+
+  /** Where the game allows this right now: tile index and the settlement that builds it. */
+  function allowedTiles(type) {
+    const tiles = new Map();
+    const args = { ConstructibleType: Database.makeHash(type) };
+    for (const city of requirePlayer().Cities.getCities()) {
+      for (const index of tilesOf(askToBuild(city, args), city, type)) {
+        if (!tiles.has(index)) {
+          tiles.set(index, city.id);
+        }
+      }
+    }
+    return tiles;
+  }
+
+  /** Types that at least one of your settlements could build now. */
+  function allowedTypes() {
+    const types = new Set();
+    for (const city of requirePlayer().Cities.getCities()) {
+      const answers = city.isTown
+        ? Game.CityCommands.canStartQuery(city.id, CityCommandTypes.PURCHASE, CityQueryType.Constructible)
+        : Game.CityOperations.canStartQuery(city.id, CityOperationTypes.BUILD, CityQueryType.Constructible);
+      for (const { index, result } of answers ?? []) {
+        if (tilesOf(result, city, index).length) {
+          types.add(constructibleType(index));
+        }
+      }
+    }
+    return types;
+  }
+
+  function endBuilding(type, name, loc, worked, comesLater = false) {
+    building = false;
+    if (worked) {
+      setStatus(t("PLACED", name, loc.x, loc.y));
+    } else if (comesLater) {
+      setStatus(t("BUILT_NEXT_TURN", name));
+    } else {
+      setStatus(t("BUILD_FAILED", name), true);
+    }
+    showTargets(true);
+  }
+
+  function startBuilding(order) {
+    building = true;
+    try {
+      order();
+    } catch (e) {
+      building = false;
+      throw e;
+    }
+  }
+
+  /** By the rules: an order like any other, moved to the front of the queue and finished at once. */
+  function build(type, name, loc) {
+    const id = allowedTiles(type).get(GameplayMap.getIndexFromLocation(loc));
+    if (!id) {
+      throw new Error(t("TILE_NOT_ALLOWED"));
+    }
+    if (building) {
+      throw new Error(t("STILL_BUILDING"));
+    }
+    const city = Cities.get(id);
+    const args = { ConstructibleType: Database.makeHash(type), X: loc.x, Y: loc.y };
+    if (city.isTown) {
+      const price = askToBuild(city, args).Cost ?? city.Gold?.getBuildingPurchaseCost(YieldTypes.YIELD_GOLD, type) ?? 0;
+      startBuilding(() =>
+        buyForFree(id, args, price, () => isBuilt(type, loc), (worked) => endBuilding(type, name, loc, worked)));
+      return t("PLACING", name);
+    }
+    let wasMoved = false;
+    let wasCompleted = false;
+    const placeInQueue = () => Cities.get(id).BuildQueue.getQueue().findIndex((item) =>
+      constructibleType(item.constructibleType) === type && sameTile(item.location, loc));
+    startBuilding(() => Game.CityOperations.sendRequest(id, CityOperationTypes.BUILD, args));
+    waitUntil(() => {
+      if (isBuilt(type, loc)) {
+        return true;
+      }
+      const at = placeInQueue();
+      if (at === 0 && !wasCompleted) {
+        wasCompleted = true;
+        Cities.get(id).BuildQueue.completeProduction();
+      } else if (at > 0 && !wasMoved) {
+        wasMoved = true;
+        Game.CityOperations.sendRequest(id, CityOperationTypes.BUILD, {
+          InsertMode: CityOperationsParametersValues.MoveTo,
+          QueueSourceLocation: at,
+          QueueDestinationLocation: 0
+        });
+      }
+      return false;
+    }, (worked) => {
+      if (!worked && !wasCompleted) {
+        try {
+          const at = placeInQueue();
+          if (at >= 0) {
+            Game.CityOperations.sendRequest(id, CityOperationTypes.BUILD, {
+              InsertMode: CityOperationsParametersValues.RemoveAt,
+              QueueLocation: at
+            });
+          }
+        } catch (e) {
+          console.error(`${LOG} Order not removed: ${e}`);
+        }
+      }
+      endBuilding(type, name, loc, worked, wasCompleted);
+    });
+    return t("PLACING", name);
+  }
+
+  const isFullTile = (type) => [...(GameInfo.TypeTags ?? [])].some(({ Type, Tag }) => Type === type && Tag === "FULL_TILE");
+
+  /** A wonder exists once in the world, a building once per settlement. Walls once per district, see districtFor. */
+  function existsAlready(def, city) {
+    if (def.ExistingDistrictOnly) {
+      return false;
+    }
+    const cities = def.ConstructibleClass === "WONDER"
+      ? Players.getAlive().flatMap((player) => player.Cities?.getCities() ?? [])
+      : [city];
+    return cities.some((one) => one.Constructibles?.hasConstructible(def.ConstructibleType, false));
+  }
+
+  /**
+   * Without the rules the game checks nothing, so this refuses what it could never have:
+   * wrong terrain, a third building in a district, a wonder on top of something.
+   * Returns the district type to create first, "" if there is one already, or null if it does not fit.
+   */
+  function districtFor(def, loc) {
+    const terrain = tileType("terrain", loc);
+    const terrains = [...(GameInfo.Constructible_ValidTerrains ?? [])]
+      .filter(({ ConstructibleType }) => ConstructibleType === def.ConstructibleType)
+      .map(({ TerrainType }) => TerrainType);
+    const isPlainLand = !GameplayMap.isWater(loc.x, loc.y) && !GameplayMap.isImpassable(loc.x, loc.y) &&
+      terrain !== "TERRAIN_NAVIGABLE_RIVER" && (def.RiverPlacement !== "RIVER" || GameplayMap.isRiver(loc.x, loc.y));
+    const feature = tileType("feature", loc);
+    if (!(terrains.length ? terrains.includes(terrain) : isPlainLand) || (feature && isNaturalWonder(feature)) ||
+      GameplayMap.getResourceType(loc.x, loc.y) !== ResourceTypes.NO_RESOURCE) {
+      return null;
+    }
+    const district = Districts.getAtLocation(loc);
+    if (def.ConstructibleClass === "WONDER") {
+      return district ? null : "DISTRICT_WONDER";
+    }
+    if (!district) {
+      return def.ExistingDistrictOnly ? null : "DISTRICT_URBAN";
+    }
+    if (!["DISTRICT_CITY_CENTER", "DISTRICT_URBAN"].includes(GameInfo.Districts.lookup(district.type)?.DistrictType)) {
+      return null;
+    }
+    const present = (district.getConstructibleIds() ?? [])
+      .map((id) => GameInfo.Constructibles.lookup(Constructibles.getByComponentID(id)?.type))
+      .filter(Boolean);
+    if (def.ExistingDistrictOnly) {
+      return present.some((other) => other.ConstructibleType === def.ConstructibleType) ? null : "";
+    }
+    const taken = present.filter((other) => !other.ExistingDistrictOnly);
+    const isFull = taken.length >= BUILDINGS_PER_DISTRICT || taken.some((other) => isFullTile(other.ConstructibleType)) ||
+      (taken.length > 0 && isFullTile(def.ConstructibleType));
+    return isFull ? null : "";
+  }
+
+  function freeTilesIn(city, def) {
+    return existsAlready(def, city) ? [] : city.getPurchasedPlots().filter((index) =>
+      districtFor(def, GameplayMap.getLocationFromIndex(index)) !== null);
+  }
+
+  function freeTilesFor(type) {
+    const def = GameInfo.Constructibles.lookup(type);
+    return requirePlayer().Cities.getCities().flatMap((city) => freeTilesIn(city, def));
+  }
+
+  /** Without the rules, as the game's own developer panel does it. */
+  function forceBuild(type, name, loc) {
+    if (building) {
+      throw new Error(t("STILL_BUILDING"));
+    }
+    const def = GameInfo.Constructibles.lookup(type);
+    const cityId = MapCities.getCity(loc.x, loc.y);
+    const city = cityId && cityId.owner === localPlayerId() ? Cities.get(cityId) : null;
+    const newDistrict = city && !existsAlready(def, city) ? districtFor(def, loc) : null;
+    if (newDistrict === null) {
+      throw new Error(t("TILE_NOT_ALLOWED"));
+    }
+    const create = (kind, elementType, more) => Game.PlayerOperations.sendRequest(localPlayerId(), "CREATE_ELEMENT", {
+      Kind: kind, Type: elementType, Location: loc, Parent: city.id, Owner: city.owner, ...more
+    });
+    const finish = (worked) => {
+      try {
+        const district = Districts.getAtLocation(loc);
+        if (!worked && newDistrict && district && !district.getConstructibleIds()?.length) {
+          // Do not leave an empty district behind.
+          const { owner, id } = Districts.getIdAtLocation(loc);
+          Game.PlayerOperations.sendRequest(localPlayerId(), "DESTROY_ELEMENT", { Kind: "DISTRICT", Owner: owner, LocalID: id });
+        }
+      } catch (e) {
+        console.error(`${LOG} District not removed: ${e}`);
+      }
+      endBuilding(type, name, loc, worked);
+    };
+    const addBuilding = () => {
+      create("CONSTRUCTIBLE", type, { Progress: 100 });
+      waitUntil(() => isBuilt(type, loc), finish);
+    };
+    if (!newDistrict) {
+      startBuilding(addBuilding);
+      return t("PLACING", name);
+    }
+    startBuilding(() => create("DISTRICT", newDistrict));
+    waitUntil(() => !!Districts.getAtLocation(loc), (hasDistrict) => {
+      try {
+        if (hasDistrict) {
+          addBuilding();
+          return;
+        }
+      } catch (e) {
+        console.error(`${LOG} ${e}`);
+      }
+      finish(false);
+    });
+    return t("PLACING", name);
+  }
+
+  // ----------------------------------------------- disasters and discoveries
+
+  const EVENT_KEYS = { FLOODPLAIN: "FLOODS", VOLCANO: "ERUPTIONS", STORM: "STORMS" };
+  /** Tiles of the disasters the game has reported, to tell whether one really happened. */
+  const eventsSeen = [];
+
+  const isExplored = (loc) => GameplayMap.getRevealedState(localPlayerId(), loc.x, loc.y) !== RevealedStates.HIDDEN;
+
+  /** Every tile you have explored that passes the check. */
+  function exploredTiles(fits) {
+    const tiles = [];
+    for (let index = 0; index < GameplayMap.getPlotCount(); index++) {
+      const loc = GameplayMap.getLocationFromIndex(index);
+      if (isExplored(loc) && fits(loc)) {
+        tiles.push(index);
+      }
+    }
+    return tiles;
+  }
+
+  /** Each kind of storm keeps to one kind of ground: dust storms to desert, hurricanes to the sea. */
+  const isStormGround = (def, loc) => !def.BiomeType || tileType("biome", loc) === def.BiomeType;
+
+  /** Floods need a river with a name, because that is how the game is told which one. */
+  function floodableRivers() {
+    const rivers = [];
+    for (let i = 0; i < MapRivers.numRivers; i++) {
+      const id = MapRivers.getRiverIDByIndex(i);
+      const river = id > 0 ? MapRivers.getRiver(id) : null;
+      const named = river?.isFloodable ? GameInfo.NamedRivers.lookup(river.type) : null;
+      if (named) {
+        rivers.push({ id, river: named.$index, plots: [...(MapRivers.getRiverPlots(id) ?? [])] });
+      }
+    }
+    return rivers;
+  }
+
+  const isVolcano = (loc) => !!GameplayMap.isVolcano(loc.x, loc.y);
+
+  /** The game's own entry for the volcano on this tile, if it keeps one. */
+  function volcanoType(plotIndex) {
+    for (let i = 0; i < MapFeatures.numVolcanoes; i++) {
+      if (MapFeatures.getVolcanoIDByIndex(i) === plotIndex) {
+        return MapFeatures.getVolcanoTypeByIndex(i);
+      }
+    }
+    return null;
+  }
+
+  /**
+   * Volcanoes go by their name, which they get when somebody discovers them. One placed on
+   * explored land has none, so it is woken by its tile. Only then can it erupt.
+   */
+  function wakeVolcano(plotIndex) {
+    if (MapFeatures.isVolcanoActiveAt(plotIndex)) {
+      return;
+    }
+    if (typeof MapFeatures.setVolcanoActiveAt === "function") {
+      MapFeatures.setVolcanoActiveAt(plotIndex, true);
+    }
+    const type = volcanoType(plotIndex);
+    if (!MapFeatures.isVolcanoActiveAt(plotIndex) && type && MapFeatures.getVolcanoIDByType(type) === plotIndex) {
+      MapFeatures.setVolcanoActive(type, true);
+    }
+  }
+
+  function erupt(eventType, name, loc) {
+    const plotIndex = GameplayMap.getIndexFromLocation(loc);
+    if (!isVolcano(loc)) {
+      throw new Error(t("NEEDS_VOLCANO"));
+    }
+    wakeVolcano(plotIndex);
+    // Volcanoes that are natural wonders have an eruption of their own.
+    const feature = tileType("feature", loc);
+    const own = [...GameInfo.RandomEvents].find(({ NaturalWonder }) => NaturalWonder && NaturalWonder === feature);
+    const event = { eventType: own ? own.RandomEventType : eventType, plotIndex };
+    const type = volcanoType(plotIndex);
+    // A type that leads to another tile would make that volcano erupt instead.
+    const ways = type && MapFeatures.getVolcanoIDByType(type) === plotIndex ? [{ ...event, volcano: type }, event] : [event];
+    const seenBefore = eventsSeen.length;
+    // It may still be erupting from before, so only a change counts.
+    const infoNow = () => MapFeatures.getVolcanoEruptionInfoAt(plotIndex);
+    const summary = (info) => `${info?.isErupting} ${info?.severity} ${info?.turnsRemaining}`;
+    const summaryBefore = summary(infoNow());
+    const happened = () => (!!infoNow()?.isErupting && summary(infoNow()) !== summaryBefore) ||
+      eventsSeen.slice(seenBefore).some((tile) => sameTile(tile, loc));
+    const attempt = () => {
+      Game.RandomEvents.applyEvent(ways.shift());
+      waitUntil(happened, (worked) => {
+        if (!worked && ways.length) {
+          try {
+            attempt();
+            return;
+          } catch (e) {
+            console.error(`${LOG} ${e}`);
+          }
+        }
+        if (!worked) {
+          console.error(`${LOG} Volcano ${plotIndex}: ${JSON.stringify({
+            type,
+            active: MapFeatures.isVolcanoActiveAt(plotIndex),
+            byTile: typeof MapFeatures.setVolcanoActiveAt,
+            volcanoes: MapFeatures.numVolcanoes,
+            seen: eventsSeen.slice(seenBefore)
+          })}`);
+        }
+        setStatus(worked ? t("EVENT_STARTED", name, loc.x, loc.y) : t("EVENT_FAILED", name), !worked);
+      }, 2 * VERIFY_DELAY_MS);
+    };
+    attempt();
+    return `${name}...`;
+  }
+  function startEvent(type, name, loc) {
+    const plotIndex = GameplayMap.getIndexFromLocation(loc);
+    const def = GameInfo.RandomEvents.lookup(type);
+    if (!isExplored(loc)) {
+      throw new Error(t("TILE_NOT_ALLOWED"));
+    }
+    if (def.EffectOperatorType === "VOLCANO") {
+      return erupt(type, name, loc);
+    }
+    const event = { eventType: type, plotIndex };
+    let happened;
+    if (def.EffectOperatorType === "FLOODPLAIN") {
+      const target = floodableRivers().find(({ plots }) => plots.includes(plotIndex));
+      if (!target) {
+        throw new Error(t("NEEDS_RIVER"));
+      }
+      event.river = target.river;
+      const wasFlooded = MapRivers.getRiver(target.id)?.isFlooded;
+      happened = () => !wasFlooded && !!MapRivers.getRiver(target.id)?.isFlooded;
+    } else {
+      if (!isStormGround(def, loc)) {
+        throw new Error(t("TILE_NOT_ALLOWED"));
+      }
+      const before = MapStorms.numActiveStorms;
+      happened = () => MapStorms.numActiveStorms > before;
+    }
+    const seenBefore = eventsSeen.length;
+    Game.RandomEvents.applyEvent(event);
+    waitUntil(() => eventsSeen.length > seenBefore || happened(), (worked) => {
+      setStatus(worked ? t("EVENT_STARTED", name, loc.x, loc.y) : t("EVENT_FAILED", name), !worked);
+    }, 2 * VERIFY_DELAY_MS);
+    return `${name}...`;
+  }
+  /** Discoveries of this Age that belong on land. */
+  function discoveryTypes() {
+    const age = GameInfo.Ages.lookup(Game.age)?.AgeType;
+    return [...GameInfo.NarrativeStories].filter((story) =>
+      story.UIActivation === "DISCOVERY" && story.Activation === "AUTO" && !story.NarrativeStoryType.includes("BASE") &&
+      (!story.Age || story.Age === age) && !/COAST|SHIPWRECK/.test(story.Queue ?? "")
+    ).map((story) => story.NarrativeStoryType);
+  }
+
+  function canHoldDiscovery(loc) {
+    if (GameplayMap.isWater(loc.x, loc.y) || GameplayMap.isImpassable(loc.x, loc.y) || GameplayMap.getOwner(loc.x, loc.y) !== -1 ||
+      GameplayMap.getResourceType(loc.x, loc.y) !== ResourceTypes.NO_RESOURCE || MapConstructibles.getConstructibles(loc.x, loc.y)?.length) {
+      return false;
+    }
+    const feature = tileType("feature", loc);
+    const district = Districts.getIdAtLocation(loc);
+    return tileType("terrain", loc) !== "TERRAIN_NAVIGABLE_RIVER" && !(feature && isNaturalWonder(feature)) &&
+      !(district && district.owner !== -1 && district.id !== -1);
+  }
+
+  function placeDiscovery(name, loc) {
+    if (!canHoldDiscovery(loc)) {
+      throw new Error(t("TILE_NO_DISCOVERY"));
+    }
+    const count = () => MapConstructibles.getConstructibles(loc.x, loc.y)?.length ?? 0;
+    const types = discoveryTypes();
+    if (!types.length) {
+      throw new Error(t("NO_DISCOVERIES"));
+    }
+    const type = types[Math.floor(Math.random() * types.length)];
+    MapConstructibles.addDiscoveryType(Database.makeHash(type), loc.x, loc.y);
+    waitUntil(() => count() > 0, (worked) => {
+      showTargets(true);
+      setStatus(worked ? t("PLACED", name, loc.x, loc.y) : t("PLACE_FAILED", name), !worked);
+    }, 2 * VERIFY_DELAY_MS);
+    return t("PLACING", name);
+  }
+
+  // -------------------------------------------------------- highlighted tiles
+
+  const HIGHLIGHT_LAYER = 4; // PLOT_HIGHLIGHT in the game's utilities-overlay.js
+  const HIGHLIGHT_COLOR = { x: 0.8, y: 0.62, z: 0.2, w: 0.55 };
+  let tileOverlay = null;
+  let highlightedFor = null;
+
+  /** Tiles that the armed cheat accepts, or null if it is not limited to some. */
+  function targetTiles({ kind, type }) {
+    if (kind === "build") {
+      return [...allowedTiles(type).keys()];
+    }
+    if (kind === "forceBuild") {
+      return freeTilesFor(type);
+    }
+    if (kind === "discovery") {
+      return exploredTiles(canHoldDiscovery);
+    }
+    if (kind !== "event") {
+      return null;
+    }
+    const def = GameInfo.RandomEvents.lookup(type);
+    if (def.EffectOperatorType === "FLOODPLAIN") {
+      return floodableRivers().flatMap(({ plots }) => plots).filter((index) => isExplored(GameplayMap.getLocationFromIndex(index)));
+    }
+    return exploredTiles(def.EffectOperatorType === "VOLCANO" ? isVolcano : (loc) => isStormGround(def, loc));
+  }
+
+  function showTargets(again = false) {
+    if (!again && highlightedFor === state.armed) {
+      return;
+    }
+    highlightedFor = state.armed;
+    let tiles = null;
+    try {
+      tiles = state.armed && targetTiles(state.armed);
+      tileOverlay?.clearAll();
+      if (tiles?.length) {
+        tileOverlay = tileOverlay || WorldUI.createOverlayGroup("CheatConsoleTiles", HIGHLIGHT_LAYER);
+        tileOverlay.addPlotOverlay().addPlots(tiles, { fillColor: HIGHLIGHT_COLOR });
+      }
+    } catch (e) {
+      console.error(`${LOG} Tiles not highlighted: ${e}`);
+    }
+    if (tiles && !tiles.length && !again) {
+      setStatus(t("NO_TILE_FITS", state.armed.name), true);
+    }
+  }
+
+  // ------------------------------------------------------ removing settlements
+
+  /** Checks the settlement at once and returns the cheat that removes it. */
+  function removeSettlement() {
+    const city = requireCity();
+    if (city.owner !== localPlayerId()) {
+      throw new Error(t("SELECT_CITY"));
+    }
+    if (city.isCapital) {
+      throw new Error(t("IS_CAPITAL"));
+    }
+    const id = city.id;
+    const name = Locale.compose(city.name);
+    return () => {
+      Game.PlayerOperations.sendRequest(localPlayerId(), "DESTROY_ELEMENT", { Kind: "CITY", Owner: id.owner, LocalID: id.id });
+      waitUntil(() => !Cities.get(id), (worked) => {
+        if (worked && lastCityId?.id === id.id) {
+          lastCityId = null;
+        }
+        refreshSelectionNotes();
+        setStatus(worked ? t("SETTLEMENT_REMOVED", name) : t("UNIT_NOT_REMOVED", name), !worked);
+      }, 2 * VERIFY_DELAY_MS);
+      return t("REMOVING_UNIT", name);
+    };
   }
 
   /** Repairs pillaged buildings and improvements, and heals walls and districts. */
@@ -1068,6 +1747,7 @@
     for (const { node, kind, type } of armButtons) {
       node.classList.toggle("cc-on", state.armed?.kind === kind && state.armed?.type === type);
     }
+    showTargets();
   }
 
   function isOverUi() {
@@ -1076,6 +1756,8 @@
     }
     return !!(root && root.matches(":hover"));
   }
+
+  const SAVE_BEFORE = ["forceBuild", "event"]; // what the game itself would not have done
 
   /** Fired by the game on every left click, before the game acts on it. */
   function onMapClick(event) {
@@ -1089,7 +1771,7 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     const { kind, type, name } = state.armed;
-    run(name, () => {
+    (SAVE_BEFORE.includes(kind) ? saveThenRun : run)(name, () => {
       if (kind === "unit") {
         const player = recipient();
         return forRecipient(player, spawnUnit(type, name, loc, player.id, state.spawnCount));
@@ -1099,6 +1781,18 @@
       }
       if (kind === "settlement") {
         return placeTown(name, loc);
+      }
+      if (kind === "build") {
+        return build(type, name, loc);
+      }
+      if (kind === "forceBuild") {
+        return forceBuild(type, name, loc);
+      }
+      if (kind === "event") {
+        return startEvent(type, name, loc);
+      }
+      if (kind === "discovery") {
+        return placeDiscovery(name, loc);
       }
       if (kind === "resource") {
         return placeResource(type, name, loc);
@@ -1296,6 +1990,48 @@
         });
       }
       entries.push(...numberDuplicates(ofKind).sort(byName));
+    }
+    return entries;
+  }
+
+  function buildEntries() {
+    const types = state.anyBuilding ? null : allowedTypes();
+    const entries = [];
+    for (const def of GameInfo.Constructibles) {
+      const type = def.ConstructibleType;
+      const isWonder = def.ConstructibleClass === "WONDER";
+      if ((!isWonder && def.ConstructibleClass !== "BUILDING") || NOT_PLACEABLE.includes(type) || (types && !types.has(type))) {
+        continue;
+      }
+      entries.push({
+        kind: types ? "build" : "forceBuild",
+        type,
+        name: displayName(def.Name, type, /^(BUILDING|WONDER)_/),
+        group: def.ConstructibleClass,
+        groupName: t(isWonder ? "WONDERS" : "BUILDINGS"),
+        iconArgs: [type]
+      });
+    }
+    return entries.sort(byName);
+  }
+
+  function eventEntries() {
+    const entries = [
+      { kind: "discovery", type: "DISCOVERY", name: t("DISCOVERY"), group: "DISCOVERY", groupName: t("DISCOVERY"), color: "#e0bf6e" }
+    ];
+    const operators = Object.keys(EVENT_KEYS);
+    const events = [...GameInfo.RandomEvents].filter((def) => EVENT_KEYS[def.EffectOperatorType] && !def.NaturalWonder);
+    events.sort((a, b) => operators.indexOf(a.EffectOperatorType) - operators.indexOf(b.EffectOperatorType));
+    for (const def of events) {
+      const group = EVENT_KEYS[def.EffectOperatorType];
+      entries.push({
+        kind: "event",
+        type: def.RandomEventType,
+        name: displayName(def.Name, def.RandomEventType, "RANDOM_EVENT_"),
+        group,
+        groupName: t(group),
+        color: GROUP_COLORS[group]
+      });
     }
     return entries;
   }
@@ -1534,7 +2270,13 @@
     SETTLEMENTS: "#e0bf6e",
     TERRAIN: "#b98f5c",
     BIOMES: "#8fbf5a",
-    FEATURES: "#5aa39a"
+    FEATURES: "#5aa39a",
+    BUILDING: "#98b5d9",
+    WONDER: "#e0bf6e",
+    DISCOVERY: "#e0bf6e",
+    FLOODS: "#6fb7d6",
+    ERUPTIONS: "#d0694a",
+    STORMS: "#bfa3d9"
   };
   const FORMATION_KEYS = {
     FORMATION_CLASS_LAND_COMBAT: "LAND",
@@ -1816,7 +2558,7 @@
         lines.push(word);
       }
     }
-    return lines.map((line) => line.trim());
+    return lines.map((line) => line.replace(/\u200b/g, "").trim());
   }
 
   /**
@@ -1824,14 +2566,17 @@
    * sets the lines itself: left alone, Asian names would break inside a word.
    */
   function hexText(name) {
-    // Breaks are allowed after a space, a hyphen or a dot between foreign names, and before a wide bracket.
-    const words = name.split(/(?=\uff08)/).join("\n").match(/[^\s\-\u00b7\u30fb\u2027\uff1d=]*[\s\-\u00b7\u30fb\u2027\uff1d=]+|[^\s\-\u00b7\u30fb\u2027\uff1d=]+/g) || [name];
+    // Breaks are allowed after a space, a hyphen or a dot between foreign names, before a wide bracket,
+    // and where a foreign name in katakana meets kanji (marked with an invisible space).
+    const marked = name.split(/(?=\uff08)/).join("\n").replace(/([\u30a1-\u30ff])([\u4e00-\u9fff])/g, "$1\u200b$2");
+    const words = marked.match(/[^\s\-\u200b\u00b7\u30fb\u2027\uff1d=]*[\s\-\u200b\u00b7\u30fb\u2027\uff1d=]+|[^\s\-\u200b\u00b7\u30fb\u2027\uff1d=]+/g) || [name];
     let result = null;
     for (const [size, maxLines] of HEX_TEXT_STEPS) {
       const available = HEX_TEXT_WIDTH / size;
       const lines = breakLines(words, available);
       result = { size, lines };
-      if (lines.length <= maxLines && lines.every((line) => textWidth(line) <= available)) {
+      const endsAlone = lines.length > 1 && lines[lines.length - 1].length === 1; // a single letter
+      if (lines.length <= maxLines && !endsAlone && lines.every((line) => textWidth(line) <= available)) {
         break;
       }
     }
@@ -2323,6 +3068,23 @@
           }], null);
         everyTurnRow(content, "finishEveryTurn", t("FINISH_TURN_NOTE"));
         row(t("UPGRADE_CITY"), t("UPGRADE_CITY_NOTE"), [t("THIS_ONE"), t("UPGRADE_CITY"), upgradeToCity], null);
+        ledgerRow(content, { name: t("CLAIM_REACH"), note: t("CLAIM_REACH_NOTE") }, []).appendChild(segmented(
+          CLAIM_REACHES.map((reach) => [String(reach), state.claimReach === reach, () => {
+            state.claimReach = reach;
+          }, `${t("CLAIM_REACH")}: ${reach}`])
+        ));
+        // Tiles cannot be given back, so these save first.
+        row(t("CLAIM_TILES"), null,
+          [t("THIS_ONE"), t("CLAIM_TILES"), () => {
+            const city = requireCity();
+            const reach = state.claimReach;
+            return () => claimTiles([city], reach, (message) => inCity(city, message));
+          }, false, prepareThenRun],
+          [t("ALL_OF_THEM"), `${t("CLAIM_TILES")}: ${t("ALL_OF_THEM")}`, () => {
+            const cities = requirePlayer().Cities.getCities();
+            const reach = state.claimReach;
+            return () => claimTiles(cities, reach, (message) => t("ALL_SETTLEMENTS", message));
+          }, false, prepareThenRun]);
         ledgerRow(content, { name: t("AMOUNT"), note: t("AMOUNT_NOTE") }, []).appendChild(segmented(
           [1, 5, 10].map((amount) => [`x${amount}`, state.cityAmount === amount, () => {
             state.cityAmount = amount;
@@ -2348,6 +3110,8 @@
         };
         cityRow("POPULATION", (city) => city.addRuralPopulation(1));
         cityRow("RESOURCE_SLOTS", (city) => city.Resources.addToAssignedResourceCap(1));
+        row(t("REMOVE_SETTLEMENT"), t("REMOVE_SETTLEMENT_NOTE"),
+          [t("THIS_ONE"), t("REMOVE_SETTLEMENT"), removeSettlement, true, prepareThenRun], null);
       }
     },
     diplomacy: {
@@ -2392,6 +3156,31 @@
     map: {
       nameKey: "MAP",
       build(options, content) {
+        const modes = el("cc-bar");
+        const change = (changes) => () => {
+          state.armed = null;
+          set({ ...changes, search: "", status: "", statusIsError: false });
+        };
+        modes.appendChild(segmented([["land", "LANDSCAPE"], ["build", "BUILDINGS"], ["events", "EVENTS"]].map(([mode, key]) =>
+          [t(key), state.mapMode === mode, change({ mapMode: mode })])));
+        options.appendChild(modes);
+        const pick = (entry) => arm(entry.kind, entry.type, entry.name);
+        if (state.mapMode === "build") {
+          const entries = buildEntries();
+          options.appendChild(searchBar(t("SEARCH_BUILDINGS"), segmented([
+            [t("ALLOWED_NOW"), !state.anyBuilding, change({ anyBuilding: false })],
+            [t("ANY"), state.anyBuilding, change({ anyBuilding: true })]
+          ])));
+          options.appendChild(filterRow("build", entries));
+          listInto(content, "build", entries, tile, pick, "build");
+          return;
+        }
+        if (state.mapMode === "events") {
+          const entries = eventEntries();
+          options.appendChild(filterRow("events", entries));
+          listInto(content, "events", entries, tile, pick, "event");
+          return;
+        }
         const entries = mapEntries();
         const removeButton = clickable("cc-btn", t("REMOVE_FEATURE"), () => arm("clearFeature", null, t("REMOVE_FEATURE")));
         armButtons.push({ node: removeButton, kind: "clearFeature", type: null });
@@ -2526,7 +3315,10 @@
       case "diplomacy":
         return t("HINT_DIPLOMACY");
       case "map":
-        return t("HINT_MAP");
+        if (state.mapMode === "build") {
+          return t(state.anyBuilding ? "HINT_ANY_BUILDING" : "HINT_BUILDINGS");
+        }
+        return t(state.mapMode === "events" ? "HINT_EVENTS" : "HINT_MAP");
       default:
         return t("HINT_EMPIRE");
     }
@@ -2570,6 +3362,7 @@
     hexField = null;
     selectionNotes = [];
     if (!state.open) {
+      showTargets(); // nothing stays highlighted
       return;
     }
     root = el(`cc-panel cc-${state.side}${isOpening ? " cc-enter" : ""}${state.minimized ? " cc-min" : ""}`);
@@ -2740,6 +3533,9 @@
   engine.on("AgeProgressionChanged", refreshSelectionNotes);
   engine.on("TechNodeCompleted", removeQuietPopups);
   engine.on("CultureNodeCompleted", removeQuietPopups);
+  engine.on("RandomEventOccurred", (data) => {
+    eventsSeen.push(data?.location ?? null);
+  });
   engine.on("SaveComplete", onSaveComplete);
   engine.on("LocalPlayerTurnBegin", onTurnBegin);
   // The game needs a moment to hand the empire back.

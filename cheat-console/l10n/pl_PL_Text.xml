@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="pl_PL">
 			<Text>Miejsce znalazło tylko {1_Text} z {2_Text}: {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="pl_PL">
+			<Text>Zajmij wolne pola</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="pl_PL">
+			<Text>Zasięg w polach</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="pl_PL">
+			<Text>Zwykły wzrost sięga 3</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="pl_PL">
+			<Text>Zajmowanie pól...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="pl_PL">
+			<Text>Zajęte pola: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="pl_PL">
+			<Text>Zajęte pola: {1_Text} z {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="pl_PL">
+			<Text>Brak wolnych pól w zasięgu.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="pl_PL">
+			<Text>Gra nie przekazała żadnych pól.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="pl_PL">
+			<Text>Ląd</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="pl_PL">
+			<Text>Budowle</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="pl_PL">
+			<Text>Cuda</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="pl_PL">
+			<Text>Zdarzenia</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="pl_PL">
+			<Text>Szukaj budowli</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="pl_PL">
+			<Text>Dozwolone</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="pl_PL">
+			<Text>Wszystkie</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="pl_PL">
+			<Text>Wybierz budowlę, potem kliknij zaznaczone pole.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="pl_PL">
+			<Text>Bez zasad. Zaznaczone pola są bezpieczne.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="pl_PL">
+			<Text>Wybierz zdarzenie, potem kliknij zaznaczone pole.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="pl_PL">
+			<Text>Odkrycie</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="pl_PL">
+			<Text>Powodzie</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="pl_PL">
+			<Text>Erupcje</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="pl_PL">
+			<Text>Burze</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="pl_PL">
+			<Text>wybierz jedno z zaznaczonych pól</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="pl_PL">
+			<Text>ostatnia budowla nie jest jeszcze gotowa</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="pl_PL">
+			<Text>{1_Text}: gotowe na koniec tury.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="pl_PL">
+			<Text>Gra nie ukończyła: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="pl_PL">
+			<Text>wybierz zaznaczoną rzekę</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="pl_PL">
+			<Text>wybierz zaznaczony wulkan</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="pl_PL">
+			<Text>{1_Text}: początek na {2_Text}, {3_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="pl_PL">
+			<Text>Gra nie rozpoczęła: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="pl_PL">
+			<Text>wybierz pusty ląd bez właściciela</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="pl_PL">
+			<Text>w tej erze nie ma odkryć</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="pl_PL">
+			<Text>{1_Text}: teraz żadne pole nie pasuje.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="pl_PL">
+			<Text>stolicy nie można usunąć</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="pl_PL">
+			<Text>{1_Text}: usunięto.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="pl_PL">
+			<Text>Usuń osiedle</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="pl_PL">
+			<Text>Oprócz stolicy</Text>
+		</Replace>
 	</LocalizedText>
 </Database>

@@ -634,5 +634,116 @@
 		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="de_DE">
 			<Text>Nur {1_Text} von {2_Text} haben Platz gefunden: {3_Text}.</Text>
 		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_TILES" Language="de_DE">
+			<Text>Alle freien Felder nehmen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH" Language="de_DE">
+			<Text>Reichweite in Feldern</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_REACH_NOTE" Language="de_DE">
+			<Text>Normales Wachstum endet bei 3</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIMING" Language="de_DE">
+			<Text>Felder werden übernommen...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED" Language="de_DE">
+			<Text>Übernommene Felder: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILES_CLAIMED_SOME" Language="de_DE">
+			<Text>Übernommene Felder: {1_Text} von {2_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_FREE_TILES" Language="de_DE">
+			<Text>Keine freien Felder mehr in Reichweite.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_CLAIM_FAILED" Language="de_DE">
+			<Text>Das Spiel hat keine Felder übergeben.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_LANDSCAPE" Language="de_DE">
+			<Text>Land</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILDINGS" Language="de_DE">
+			<Text>Gebäude</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_WONDERS" Language="de_DE">
+			<Text>Wunder</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENTS" Language="de_DE">
+			<Text>Ereignisse</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SEARCH_BUILDINGS" Language="de_DE">
+			<Text>Gebäude suchen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ALLOWED_NOW" Language="de_DE">
+			<Text>Erlaubt</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ANY" Language="de_DE">
+			<Text>Alle</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_BUILDINGS" Language="de_DE">
+			<Text>Gebäude wählen, dann markiertes Feld anklicken.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_ANY_BUILDING" Language="de_DE">
+			<Text>Ohne Regeln. Markierte Felder sind sicher.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HINT_EVENTS" Language="de_DE">
+			<Text>Ereignis wählen, dann markiertes Feld anklicken.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_DISCOVERY" Language="de_DE">
+			<Text>Entdeckung</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FLOODS" Language="de_DE">
+			<Text>Fluten</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_ERUPTIONS" Language="de_DE">
+			<Text>Ausbrüche</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STORMS" Language="de_DE">
+			<Text>Stürme</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NOT_ALLOWED" Language="de_DE">
+			<Text>wähle eines der markierten Felder</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_BUILDING" Language="de_DE">
+			<Text>das letzte Gebäude ist noch nicht fertig</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILT_NEXT_TURN" Language="de_DE">
+			<Text>{1_Text} wird am Ende der Runde fertig.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_BUILD_FAILED" Language="de_DE">
+			<Text>Das Spiel hat {1_Text} nicht fertiggestellt.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_RIVER" Language="de_DE">
+			<Text>wähle einen markierten Fluss</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NEEDS_VOLCANO" Language="de_DE">
+			<Text>wähle einen markierten Vulkan</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_STARTED" Language="de_DE">
+			<Text>{1_Text} bei {2_Text}, {3_Text} gestartet.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_EVENT_FAILED" Language="de_DE">
+			<Text>Das Spiel hat nicht gestartet: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_TILE_NO_DISCOVERY" Language="de_DE">
+			<Text>wähle freies Land ohne Besitzer</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_DISCOVERIES" Language="de_DE">
+			<Text>in diesem Zeitalter gibt es keine Entdeckungen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_NO_TILE_FITS" Language="de_DE">
+			<Text>{1_Text}: Gerade passt kein Feld.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_IS_CAPITAL" Language="de_DE">
+			<Text>die Hauptstadt kann nicht entfernt werden</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SETTLEMENT_REMOVED" Language="de_DE">
+			<Text>{1_Text} ist weg.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT" Language="de_DE">
+			<Text>Siedlung entfernen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_REMOVE_SETTLEMENT_NOTE" Language="de_DE">
+			<Text>Nicht die Hauptstadt</Text>
+		</Replace>
 	</LocalizedText>
 </Database>
