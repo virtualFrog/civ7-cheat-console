@@ -533,7 +533,7 @@
 			<Text>Upgrade to city</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE">
-			<Text>At the normal gold price</Text>
+			<Text>Free of charge</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY">
 			<Text>This is already a city.</Text>
@@ -545,7 +545,7 @@
 			<Text>Now a city.</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED">
-			<Text>Not possible right now. Do you have enough gold?</Text>
+			<Text>Not possible right now.</Text>
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_AUTOPLAY">
 			<Text>Autoplay</Text>
@@ -591,6 +591,48 @@
 		</Row>
 		<Row Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED">
 			<Text>Still at war with {1_Text}.</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FAV_ADD">
+			<Text>Add to favourites</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE">
+			<Text>Remove from favourites</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HEAL_TURN">
+			<Text>Heal every turn</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE">
+			<Text>All your units</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_TURN">
+			<Text>Finish production every turn</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE">
+			<Text>In all your cities</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD">
+			<Text>Keep gold topped up</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE">
+			<Text>At least {1_Text} every turn</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST">
+			<Text>Save before big cheats</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE">
+			<Text>As "Cheat Console", other saves stay</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SAVING">
+			<Text>Saving the game first...</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_STILL_SAVING">
+			<Text>the last save is still running</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED">
+			<Text>Could not save, so nothing was changed. Try again, or switch off "{1_Text}".</Text>
+		</Row>
+		<Row Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME">
+			<Text>Only {1_Text} of {2_Text} found a place: {3_Text}.</Text>
 		</Row>
 	</EnglishText>
 </Database>

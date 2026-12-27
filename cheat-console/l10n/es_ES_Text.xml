@@ -533,7 +533,7 @@
 			<Text>Convertir en ciudad</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="es_ES">
-			<Text>Al precio normal en oro</Text>
+			<Text>Gratis</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="es_ES">
 			<Text>Ya es una ciudad.</Text>
@@ -545,7 +545,7 @@
 			<Text>Ahora es una ciudad.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="es_ES">
-			<Text>Ahora no es posible. ¿Tienes suficiente oro?</Text>
+			<Text>Ahora no es posible.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="es_ES">
 			<Text>Juego automático</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="es_ES">
 			<Text>La guerra continúa: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="es_ES">
+			<Text>Añadir a favoritos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="es_ES">
+			<Text>Quitar de favoritos</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="es_ES">
+			<Text>Curar cada turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="es_ES">
+			<Text>Todas tus unidades</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="es_ES">
+			<Text>Acabar producción cada turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="es_ES">
+			<Text>En todas tus ciudades</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="es_ES">
+			<Text>Mantener el oro lleno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="es_ES">
+			<Text>Al menos {1_Text} cada turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="es_ES">
+			<Text>Guardar antes de trucos grandes</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="es_ES">
+			<Text>Como "Cheat Console", aparte</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="es_ES">
+			<Text>Guardando la partida primero...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="es_ES">
+			<Text>el último guardado sigue en curso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="es_ES">
+			<Text>No se pudo guardar y no se cambió nada. Inténtalo de nuevo o desactiva "{1_Text}".</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="es_ES">
+			<Text>Solo {1_Text} de {2_Text} encontraron sitio: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

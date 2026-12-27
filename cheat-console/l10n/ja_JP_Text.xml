@@ -533,7 +533,7 @@
 			<Text>都市にする</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="ja_JP">
-			<Text>通常のゴールド価格</Text>
+			<Text>無料</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="ja_JP">
 			<Text>すでに都市です。</Text>
@@ -545,7 +545,7 @@
 			<Text>都市になりました。</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="ja_JP">
-			<Text>今はできません。ゴールドは足りていますか？</Text>
+			<Text>今はできません。</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="ja_JP">
 			<Text>自動プレイ</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="ja_JP">
 			<Text>{1_Text}との戦争は続いています。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="ja_JP">
+			<Text>お気に入りに追加</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="ja_JP">
+			<Text>お気に入りから削除</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="ja_JP">
+			<Text>毎ターン回復</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="ja_JP">
+			<Text>自分の全ユニット</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="ja_JP">
+			<Text>毎ターン生産を完了</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="ja_JP">
+			<Text>自分の全都市</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="ja_JP">
+			<Text>ゴールドを補充</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="ja_JP">
+			<Text>毎ターン最低{1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="ja_JP">
+			<Text>大きなチートの前にセーブ</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="ja_JP">
+			<Text>「Cheat Console」として別に保存</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="ja_JP">
+			<Text>先にゲームをセーブしています...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="ja_JP">
+			<Text>前回のセーブがまだ終わっていません</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="ja_JP">
+			<Text>セーブできなかったため、何も変更していません。もう一度試すか、「{1_Text}」をオフにしてください。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ja_JP">
+			<Text>{2_Text}体中{1_Text}体だけ配置できました：{3_Text}。</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

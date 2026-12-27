@@ -533,7 +533,7 @@
 			<Text>轉變為城市</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="zh_Hant_HK">
-			<Text>按正常金幣價格</Text>
+			<Text>免費</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="zh_Hant_HK">
 			<Text>這已經是城市。</Text>
@@ -545,7 +545,7 @@
 			<Text>現在是城市。</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="zh_Hant_HK">
-			<Text>現在無法轉變。金幣足夠嗎？</Text>
+			<Text>現在無法轉變。</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="zh_Hant_HK">
 			<Text>自動遊玩</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="zh_Hant_HK">
 			<Text>仍與{1_Text}交戰。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="zh_Hant_HK">
+			<Text>加入收藏</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="zh_Hant_HK">
+			<Text>從收藏中移除</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="zh_Hant_HK">
+			<Text>每回合治療</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="zh_Hant_HK">
+			<Text>你的所有單位</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="zh_Hant_HK">
+			<Text>每回合完成生產</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="zh_Hant_HK">
+			<Text>你的所有城市</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="zh_Hant_HK">
+			<Text>保持金幣充足</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="zh_Hant_HK">
+			<Text>每回合至少 {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="zh_Hant_HK">
+			<Text>重大作弊前存檔</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="zh_Hant_HK">
+			<Text>另存為「Cheat Console」</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="zh_Hant_HK">
+			<Text>正在先儲存遊戲...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="zh_Hant_HK">
+			<Text>上一次存檔仍在進行</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="zh_Hant_HK">
+			<Text>無法存檔，因此未作任何更改。請重試，或關閉「{1_Text}」。</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="zh_Hant_HK">
+			<Text>{2_Text} 個中只有 {1_Text} 個找到位置：{3_Text}。</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

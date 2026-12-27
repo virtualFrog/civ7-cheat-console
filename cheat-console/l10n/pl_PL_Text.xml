@@ -533,7 +533,7 @@
 			<Text>Przekształć w miasto</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="pl_PL">
-			<Text>Za zwykłą cenę w złocie</Text>
+			<Text>Za darmo</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="pl_PL">
 			<Text>To już jest miasto.</Text>
@@ -545,7 +545,7 @@
 			<Text>To teraz miasto.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="pl_PL">
-			<Text>Teraz to niemożliwe. Czy masz dość złota?</Text>
+			<Text>Teraz to niemożliwe.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="pl_PL">
 			<Text>Automatyczna gra</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="pl_PL">
 			<Text>Wojna wciąż trwa: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="pl_PL">
+			<Text>Dodaj do ulubionych</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="pl_PL">
+			<Text>Usuń z ulubionych</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="pl_PL">
+			<Text>Lecz co turę</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="pl_PL">
+			<Text>Wszystkie twoje jednostki</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="pl_PL">
+			<Text>Kończ produkcję co turę</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="pl_PL">
+			<Text>We wszystkich twoich miastach</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="pl_PL">
+			<Text>Uzupełniaj złoto</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="pl_PL">
+			<Text>Co najmniej {1_Text} co turę</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="pl_PL">
+			<Text>Zapisz przed dużymi kodami</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="pl_PL">
+			<Text>Jako „Cheat Console”, osobno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="pl_PL">
+			<Text>Najpierw zapisuję grę...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="pl_PL">
+			<Text>poprzedni zapis jeszcze trwa</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="pl_PL">
+			<Text>Nie udało się zapisać, nic nie zmieniono. Spróbuj ponownie lub wyłącz „{1_Text}”.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="pl_PL">
+			<Text>Miejsce znalazło tylko {1_Text} z {2_Text}: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

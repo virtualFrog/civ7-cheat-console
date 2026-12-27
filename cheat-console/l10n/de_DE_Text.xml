@@ -533,7 +533,7 @@
 			<Text>In Stadt umwandeln</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="de_DE">
-			<Text>Zum normalen Goldpreis</Text>
+			<Text>Kostenlos</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="de_DE">
 			<Text>Das ist schon eine Stadt.</Text>
@@ -545,7 +545,7 @@
 			<Text>Jetzt eine Stadt.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="de_DE">
-			<Text>Gerade nicht möglich. Hast du genug Gold?</Text>
+			<Text>Gerade nicht möglich.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="de_DE">
 			<Text>Autoplay</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="de_DE">
 			<Text>Weiterhin im Krieg: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="de_DE">
+			<Text>Zu Favoriten hinzufügen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="de_DE">
+			<Text>Aus Favoriten entfernen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="de_DE">
+			<Text>Jede Runde heilen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="de_DE">
+			<Text>Alle deine Einheiten</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="de_DE">
+			<Text>Produktion jede Runde beenden</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="de_DE">
+			<Text>In allen deinen Städten</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="de_DE">
+			<Text>Gold immer auffüllen</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="de_DE">
+			<Text>Jede Runde mindestens {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="de_DE">
+			<Text>Vor großen Cheats speichern</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="de_DE">
+			<Text>Als „Cheat Console“, andere bleiben</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="de_DE">
+			<Text>Spiel wird zuerst gespeichert...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="de_DE">
+			<Text>der letzte Speichervorgang läuft noch</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="de_DE">
+			<Text>Speichern fehlgeschlagen, nichts wurde geändert. Versuche es erneut oder schalte „{1_Text}“ aus.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="de_DE">
+			<Text>Nur {1_Text} von {2_Text} haben Platz gefunden: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

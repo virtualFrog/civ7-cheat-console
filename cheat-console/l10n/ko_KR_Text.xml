@@ -533,7 +533,7 @@
 			<Text>도시로 전환</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="ko_KR">
-			<Text>일반 금 가격</Text>
+			<Text>무료</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="ko_KR">
 			<Text>이미 도시입니다.</Text>
@@ -545,7 +545,7 @@
 			<Text>이제 도시입니다.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="ko_KR">
-			<Text>지금은 할 수 없습니다. 금이 충분한가요?</Text>
+			<Text>지금은 할 수 없습니다.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="ko_KR">
 			<Text>자동 플레이</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="ko_KR">
 			<Text>{1_Text}: 전쟁이 계속됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="ko_KR">
+			<Text>즐겨찾기에 추가</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="ko_KR">
+			<Text>즐겨찾기에서 제거</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="ko_KR">
+			<Text>매 턴 회복</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="ko_KR">
+			<Text>내 모든 유닛</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="ko_KR">
+			<Text>매 턴 생산 완료</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="ko_KR">
+			<Text>내 모든 도시</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="ko_KR">
+			<Text>금 계속 채우기</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="ko_KR">
+			<Text>매 턴 최소 {1_Text}</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="ko_KR">
+			<Text>큰 치트 전에 저장</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="ko_KR">
+			<Text>"Cheat Console"로 따로 저장</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="ko_KR">
+			<Text>먼저 게임을 저장하는 중...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="ko_KR">
+			<Text>이전 저장이 아직 진행 중입니다</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="ko_KR">
+			<Text>저장하지 못해 아무것도 바꾸지 않았습니다. 다시 시도하거나 "{1_Text}"을(를) 끄세요.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ko_KR">
+			<Text>{2_Text}개 중 {1_Text}개만 배치됨: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

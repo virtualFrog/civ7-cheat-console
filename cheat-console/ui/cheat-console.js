@@ -18,29 +18,53 @@
   const DOCK_TAG = "cheat-console-dock-button";
   const VERIFY_DELAY_MS = 1000;
 
-  const POSITION_KEY = "cheat-console-position";
+  // Mods share one storage entry by convention, each under its own name, because separate
+  // entries have been reported to get in each other's way. Never write it without reading it first.
+  const SHARED_SETTINGS_KEY = "modSettings";
+  const SETTINGS_NAME = "cheat-console";
+  const OLD_POSITION_KEY = "cheat-console-position"; // up to version 3
 
-  function loadPosition() {
+  function readSharedSettings() {
+    const shared = JSON.parse(localStorage.getItem(SHARED_SETTINGS_KEY) || "{}");
+    if (!shared || typeof shared !== "object" || Array.isArray(shared)) {
+      throw new Error("unexpected format");
+    }
+    return shared;
+  }
+
+  function loadSettings() {
+    let saved = {};
     try {
-      const saved = JSON.parse(localStorage.getItem(POSITION_KEY));
-      return saved && Number.isFinite(saved.left) && Number.isFinite(saved.top) ? saved : null;
+      saved = readSharedSettings()[SETTINGS_NAME] || { position: JSON.parse(localStorage.getItem(OLD_POSITION_KEY)) };
     } catch (e) {
-      return null;
+      console.warn(`${LOG} Settings not readable: ${e}`);
+    }
+    const { position, favourites, saveFirst } = saved;
+    const list = (key) => (Array.isArray(favourites?.[key]) ? favourites[key].filter((type) => typeof type === "string") : []);
+    return {
+      position: position && Number.isFinite(position.left) && Number.isFinite(position.top) ? position : null,
+      favourites: { resources: list("resources"), units: list("units"), items: list("items") },
+      saveFirst: saveFirst !== false
+    };
+  }
+
+  const settings = loadSettings();
+
+  function saveSettings() {
+    try {
+      const shared = readSharedSettings();
+      shared[SETTINGS_NAME] = settings;
+      localStorage.setItem(SHARED_SETTINGS_KEY, JSON.stringify(shared));
+    } catch (e) {
+      // Not saved: the settings still hold until the game is reloaded.
+      console.warn(`${LOG} Settings not saved: ${e}`);
     }
   }
 
   function savePosition(position) {
-    try {
-      if (position) {
-        localStorage.setItem(POSITION_KEY, JSON.stringify(position));
-      } else {
-        localStorage.removeItem(POSITION_KEY);
-      }
-    } catch (e) {
-      // Not saved: the position still holds until the game is reloaded.
-    }
+    settings.position = position;
+    saveSettings();
   }
-
   /** Set from /core/ui/input/cursor.js; tells us whether the mouse is over UI. */
   let gameCursor = null;
   let popupQueue = null;
@@ -49,11 +73,15 @@
     open: false,
     tab: "resources",
     side: "left",
-    position: loadPosition(), // { left, top } in pixels once dragged, else null
+    position: settings.position, // { left, top } in pixels once dragged, else null
     minimized: false,
-    unlimitedMoves: false, // both switches are deliberately off again after every load
+    unlimitedMoves: false, // these switches are deliberately off again after every load
     autoReset: false,
+    healEveryTurn: false,
+    finishEveryTurn: false,
+    keepGold: false,
     amount: 1,
+    spawnCount: 1, // units per click on the map
     cityAmount: 1, // population and resource slots per click
     resourceMode: "empire", // "empire" = add to empire, "map" = place on a tile
     filters: { resources: "ALL", units: "ALL", items: "ALL", map: "ALL" },
@@ -145,6 +173,68 @@
     }
   }
 
+  const SAVE_NAME = "Cheat Console"; // a save of its own, so the player's quicksave stays
+  const SAVE_TIMEOUT_MS = 10000; // as in the game's own save screen
+  /** The cheat that waits for its save: { label, action, timer }. */
+  let waitingForSave = null;
+
+  /** For cheats that change a lot: saves the game, and runs the cheat only once that has worked. */
+  function saveThenRun(label, action) {
+    if (!settings.saveFirst) {
+      run(label, action);
+      return;
+    }
+    run(label, () => {
+      if (waitingForSave) {
+        throw new Error(t("STILL_SAVING"));
+      }
+      waitingForSave = { label, action, timer: setTimeout(saveFailed, SAVE_TIMEOUT_MS) };
+      let started = false;
+      try {
+        started = Network.saveGame({
+          Location: SaveLocations.LOCAL_STORAGE,
+          LocationCategories: SaveLocationCategories.NORMAL,
+          Type: GameStateStorage.getGameConfigurationSaveType(),
+          ContentType: SaveFileTypes.GAME_STATE,
+          Overwrite: true,
+          FileName: SAVE_NAME
+        });
+      } catch (e) {
+        console.error(`${LOG} Network.saveGame: ${e}`);
+      }
+      if (!started) {
+        endSave();
+        throw new Error(t("SAVE_FAILED", t("SAVE_FIRST")));
+      }
+      return t("SAVING");
+    });
+  }
+
+  function endSave() {
+    const waiting = waitingForSave;
+    clearTimeout(waiting?.timer);
+    waitingForSave = null;
+    return waiting;
+  }
+
+  function saveFailed() {
+    endSave();
+    setStatus(t("SAVE_FAILED", t("SAVE_FIRST")), true);
+  }
+
+  function onSaveComplete(result) {
+    // Autosaves and quicksaves report here too.
+    if (!waitingForSave || result.options & (SaveLocationCategories.AUTOSAVE | SaveLocationCategories.QUICKSAVE)) {
+      return;
+    }
+    if (result.result !== SerializerResult.RESULT_OK) {
+      saveFailed();
+      return;
+    }
+    const { label, action } = endSave();
+    setTimeout(() => run(label, action), 0); // after the game's own listeners
+  }
+
   function requirePlayer() {
     const player = localPlayer();
     if (!player) {
@@ -202,36 +292,68 @@
 
   const unitCount = (owner) => Players.get(owner)?.Units?.getUnitIds()?.length ?? 0;
 
-  function spawnUnit(type, name, loc, owner = localPlayerId()) {
-    const before = unitCount(owner);
-    Game.PlayerOperations.sendRequest(localPlayerId(), "CREATE_ELEMENT", {
-      Kind: "UNIT",
-      Type: type,
-      Location: loc,
-      Owner: owner,
-      IndependentIndex: -1
-    });
-    // The request is asynchronous, so check afterwards and fall back to the
-    // direct call the game's age-transition script uses.
-    setTimeout(() => {
-      if (unitCount(owner) > before) {
-        setStatus(t("SPAWNED", name, loc.x, loc.y));
-        return;
-      }
-      try {
-        const result = Units.create(owner, { Type: type, Location: loc });
-        if (result && result.Success) {
-          setStatus(t("SPAWNED", name, loc.x, loc.y));
-          return;
+  const SPAWN_RADIUS = 3;
+
+  /** The clicked tile, then the nearest empty ones a unit of the same kind can stand on. */
+  function spawnTiles(loc, count, owner) {
+    const tiles = [loc];
+    const seen = new Set([GameplayMap.getIndexFromLocation(loc)]);
+    const onWater = !!GameplayMap.isWater(loc.x, loc.y);
+    for (let radius = 1; radius <= SPAWN_RADIUS && tiles.length < count; radius++) {
+      for (const index of GameplayMap.getPlotIndicesInRadius(loc.x, loc.y, radius)) {
+        if (seen.has(index) || tiles.length >= count) {
+          continue;
         }
-      } catch (e) {
-        console.error(`${LOG} Units.create: ${e}`);
+        seen.add(index);
+        const spot = GameplayMap.getLocationFromIndex(index);
+        const district = Districts.getIdAtLocation(spot);
+        const isForeign = district && district.id !== -1 && district.owner !== -1 && district.owner !== owner;
+        if (!isForeign && !!GameplayMap.isWater(spot.x, spot.y) === onWater &&
+          !GameplayMap.isImpassable(spot.x, spot.y) && !MapUnits.getUnits(spot.x, spot.y)?.length) {
+          tiles.push({ x: spot.x, y: spot.y });
+        }
       }
-      setStatus(t("SPAWN_REFUSED", name), true);
-    }, VERIFY_DELAY_MS);
-    return t("SPAWNING", name);
+    }
+    return tiles;
   }
 
+  function spawnUnit(type, name, loc, owner = localPlayerId(), count = 1) {
+    const tiles = count > 1 ? spawnTiles(loc, count, owner) : [loc];
+    const label = count > 1 ? `${count}x ${name}` : name;
+    const before = unitCount(owner);
+    for (const tile of tiles) {
+      Game.PlayerOperations.sendRequest(localPlayerId(), "CREATE_ELEMENT", {
+        Kind: "UNIT",
+        Type: type,
+        Location: tile,
+        Owner: owner,
+        IndependentIndex: -1
+      });
+    }
+    // The requests are asynchronous, so check afterwards and fall back to the
+    // direct call the game's age-transition script uses.
+    setTimeout(() => {
+      let spawned = unitCount(owner) - before;
+      if (spawned <= 0) {
+        spawned = 0;
+        for (const tile of tiles) {
+          try {
+            spawned += Units.create(owner, { Type: type, Location: tile })?.Success ? 1 : 0;
+          } catch (e) {
+            console.error(`${LOG} Units.create: ${e}`);
+          }
+        }
+      }
+      if (spawned >= count) {
+        setStatus(t("SPAWNED", label, loc.x, loc.y));
+      } else if (spawned) {
+        setStatus(t("SPAWNED_SOME", spawned, count, name), true);
+      } else {
+        setStatus(t("SPAWN_REFUSED", name), true);
+      }
+    }, VERIFY_DELAY_MS);
+    return t("SPAWNING", label);
+  }
   /** Removes one unit per click, whoever it belongs to. */
   function removeUnit(loc) {
     const id = MapUnits.getUnits(loc.x, loc.y)?.[0];
@@ -448,26 +570,104 @@
     return `${t("AGE_PROGRESS")} +10...`;
   }
 
-  /** The same request as the game's own upgrade button, so it costs the same gold. */
+  const GOLD_ARRIVES_MS = 300;
+  let upgrading = false;
+
+  /**
+   * The same request as the game's own upgrade button. The game always charges for it, so
+   * the price is given first, and taken back if the town was not upgraded after all.
+   */
   function upgradeToCity() {
     const city = requireCity();
     if (!city.isTown) {
       throw new Error(t("ALREADY_CITY"));
     }
+    if (upgrading) {
+      return inCity(city, t("UPGRADING"));
+    }
     const id = city.id;
     const args = { Directive: OrderTypes.ORDER_TOWN_UPGRADE };
-    const check = Game.CityCommands.canStart(id, CityCommandTypes.PURCHASE, args, false);
-    if (!check.Success) {
-      throw new Error(check.FailureReasons?.map((reason) => Locale.compose(reason)).join(" ") || t("UPGRADE_FAILED"));
+    const treasury = requirePlayer().Treasury;
+    const price = Math.max(0, Math.ceil(city.Gold?.getTownUpgradeCost() ?? 0));
+    const finish = (message, isError) => {
+      upgrading = false;
+      if (isError && price) {
+        treasury.changeGoldBalance(-price, -1);
+      }
+      setStatus(inCity(city, message), isError);
+    };
+    if (price) {
+      treasury.changeGoldBalance(price, -1);
     }
-    Game.CityCommands.sendRequest(id, CityCommandTypes.PURCHASE, args);
+    upgrading = true;
     setTimeout(() => {
-      const failed = Cities.get(id)?.isTown !== false;
-      setStatus(inCity(city, t(failed ? "UPGRADE_FAILED" : "UPGRADED")), failed);
-    }, VERIFY_DELAY_MS);
+      try {
+        const check = Game.CityCommands.canStart(id, CityCommandTypes.PURCHASE, args, false);
+        if (!check.Success) {
+          finish(check.FailureReasons?.map((reason) => Locale.compose(reason)).join(" ") || t("UPGRADE_FAILED"), true);
+          return;
+        }
+        Game.CityCommands.sendRequest(id, CityCommandTypes.PURCHASE, args);
+      } catch (e) {
+        finish(t("FAILED", t("UPGRADE_CITY"), e && e.message ? e.message : e), true);
+        return;
+      }
+      setTimeout(() => {
+        const failed = Cities.get(id)?.isTown !== false;
+        finish(t(failed ? "UPGRADE_FAILED" : "UPGRADED"), failed);
+      }, VERIFY_DELAY_MS);
+    }, GOLD_ARRIVES_MS);
     return inCity(city, t("UPGRADING"));
   }
 
+  // ------------------------------------------------------------- every turn
+
+  const GOLD_TO_KEEP = 10000;
+
+  function healAll() {
+    const ids = requirePlayer().Units.getUnitIds();
+    ids.forEach((id) => Units.setDamage(id, 0));
+    return ids.length;
+  }
+
+  function finishAllProduction() {
+    for (const city of requirePlayer().Cities.getCities()) {
+      if (!city.isTown && city.BuildQueue && !city.BuildQueue.isEmpty) {
+        city.BuildQueue.completeProduction();
+      }
+    }
+  }
+
+  function fillGold() {
+    const treasury = requirePlayer().Treasury;
+    const missing = Math.ceil(GOLD_TO_KEEP - treasury.goldBalance);
+    if (missing > 0) {
+      treasury.changeGoldBalance(missing, -1);
+    }
+  }
+
+  /** Switches that act when switched on and again at the start of each of your turns. */
+  const EVERY_TURN = {
+    healEveryTurn: { key: "HEAL_TURN", act: healAll },
+    finishEveryTurn: { key: "FINISH_TURN", act: finishAllProduction },
+    keepGold: { key: "KEEP_GOLD", act: fillGold }
+  };
+
+  function onTurnBegin() {
+    if (state.autoplayTurns || isMultiplayer()) {
+      return;
+    }
+    for (const [name, { key, act }] of Object.entries(EVERY_TURN)) {
+      if (!state[name]) {
+        continue;
+      }
+      try {
+        act();
+      } catch (e) {
+        setStatus(t("FAILED", t(key), e && e.message ? e.message : e), true);
+      }
+    }
+  }
   // -------------------------------------------------------------- diplomacy
 
   /** The other major civilizations the player has met. */
@@ -892,7 +1092,7 @@
     run(name, () => {
       if (kind === "unit") {
         const player = recipient();
-        return forRecipient(player, spawnUnit(type, name, loc, player.id));
+        return forRecipient(player, spawnUnit(type, name, loc, player.id, state.spawnCount));
       }
       if (kind === "removeUnit") {
         return removeUnit(loc);
@@ -1199,7 +1399,7 @@
     .cc-hexdot { width: 0.65rem; height: 0.75rem; margin-right: 0.3rem; flex-shrink: 0;
       clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); }
 
-    .cc-for { display: flex; flex-direction: row; align-items: center; }
+    .cc-for, .cc-per-click { display: flex; flex-direction: row; align-items: center; }
     .cc-for-label { margin-right: 0.6rem; color: #a9acb3; }
     .cc-for-box { display: flex; flex-direction: row; align-items: center; height: 1.9rem;
       border: 0.0555555556rem solid #4c5366; background-color: rgba(5, 7, 13, 0.6); }
@@ -1269,6 +1469,16 @@
     .cc-line:hover { background-color: #333640; border-bottom-color: #c9b083; }
     .cc-line-icon { width: 1.9rem; height: 1.9rem; margin: 0 0.6rem 0 0.2rem; flex-shrink: 0; background-size: contain; background-position: center; background-repeat: no-repeat; }
     .cc-line-name { flex: 1 1 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+    .cc-fav { position: absolute; top: 1.7rem; right: 0.2rem; width: 1.4rem; height: 1.4rem; display: flex; align-items: center;
+      justify-content: center; opacity: 0; cursor: pointer; pointer-events: auto; }
+    .cc-line .cc-fav { position: relative; top: 0; right: 0; flex-shrink: 0; }
+    .cc-fav-shape { width: 0.95rem; height: 0.95rem; background-color: #c2c4cc; pointer-events: none;
+      clip-path: polygon(50% 0%, 62% 36%, 100% 36%, 69% 58%, 81% 95%, 50% 72%, 19% 95%, 31% 58%, 0% 36%, 38% 36%); }
+    .cc-entry:hover .cc-fav { opacity: 0.6; }
+    .cc-entry .cc-fav:hover, .cc-entry .cc-fav.cc-on { opacity: 1; }
+    .cc-fav.cc-on .cc-fav-shape { background-color: #f0c95a; }
+    .cc-hex.cc-on .cc-fav-shape { background-color: #12151f; }
 
     .cc-section { display: flex; flex-direction: row; align-items: center; justify-content: space-between; width: 28.8rem; height: 2.4rem; margin-top: 0.3rem; }
     .cc-section-name { font-family: ${TITLE_FONT}; font-size: 1.1666666667rem; color: #f3e6c8; }
@@ -1649,6 +1859,40 @@
     return node;
   }
 
+  /** Marks an entry as a favourite, which moves it to the top of its list. */
+  function favouriteStar(list, entry) {
+    const star = clickable("cc-fav", undefined, (event) => {
+      event.stopPropagation(); // the entry itself was not picked
+      entry.isFavourite = !entry.isFavourite;
+      if (entry.isFavourite) {
+        list.push(entry.type);
+      } else {
+        list.splice(list.indexOf(entry.type), 1);
+      }
+      saveSettings();
+      update();
+      sortFavourites();
+      applySearch();
+    }, false);
+    const update = () => {
+      const label = t(entry.isFavourite ? "FAV_REMOVE" : "FAV_ADD");
+      star.classList.toggle("cc-on", entry.isFavourite);
+      star.setAttribute("aria-label", `${label}: ${entry.name}`);
+      star.setAttribute("data-tooltip-content", label);
+    };
+    star.appendChild(el("cc-fav-shape"));
+    update();
+    return star;
+  }
+
+  /** Favourites first, everything else in its usual order. Moves nodes, so the scroll position stays. */
+  function sortFavourites() {
+    searchable.sort((a, b) => Number(!!b.entry.isFavourite) - Number(!!a.entry.isFavourite) || a.order - b.order);
+    for (const { node } of searchable) {
+      node.parentNode.insertBefore(node, node.parentNode === hexField ? null : emptyEl);
+    }
+  }
+
   // In rem: hexes 6.2 wide and 7.16 high, plus a gap of 0.2.
   const HEX_COLUMNS = 4;
   const HEX_STEP_X = 6.4;
@@ -1657,15 +1901,18 @@
 
   /**
    * Every second row is shifted by half a tile, as on the map. With byLine, each upgrade
-   * line has a row of its own and the columns stand for the tiers.
+   * line has a row of its own and the columns stand for the tiers. Favourites come before
+   * that in rows of their own.
    */
   function layoutHexes(field, shown, byLine) {
     let row = 0;
     let column = 0;
     let currentLine = null;
+    let wasFavourite = false;
     for (const { node, entry } of shown) {
-      const line = byLine && entry.tier > 0 ? entry.line : null;
-      if (column && (line !== currentLine || column >= HEX_COLUMNS)) {
+      const isFavourite = byLine && entry.isFavourite;
+      const line = byLine && !isFavourite && entry.tier > 0 ? entry.line : null;
+      if (column && (line !== currentLine || (wasFavourite && !isFavourite) || column >= HEX_COLUMNS)) {
         row++;
         column = 0;
       }
@@ -1673,6 +1920,7 @@
         column = Math.max(column, Math.min(entry.tier, HEX_COLUMNS) - 1);
       }
       currentLine = line;
+      wasFavourite = isFavourite;
       node.style.left = `${(column + (row % 2) / 2) * HEX_STEP_X}rem`;
       node.style.top = `${row * HEX_STEP_Y}rem`;
       column++;
@@ -1696,6 +1944,7 @@
       container.appendChild(hexField);
       parent = hexField;
     }
+    const favourites = settings.favourites[key]; // the Map tab has none
     for (const entry of entries) {
       if (state.filters[key] !== "ALL" && entry.group !== state.filters[key]) {
         continue;
@@ -1704,7 +1953,11 @@
       if (armKind) {
         armButtons.push({ node, kind: entry.kind || armKind, type: entry.type });
       }
-      searchable.push({ node, text: fold(entry.name), entry });
+      if (favourites) {
+        entry.isFavourite = favourites.includes(entry.type);
+        node.appendChild(favouriteStar(favourites, entry));
+      }
+      searchable.push({ node, text: fold(entry.name), entry, order: searchable.length });
       parent.appendChild(node);
     }
     emptyEl = el("cc-empty");
@@ -1714,6 +1967,7 @@
       set({ search: "", tier: "ALL" });
     }));
     container.appendChild(emptyEl);
+    sortFavourites();
     applySearch();
   }
 
@@ -1779,8 +2033,9 @@
   /**
    * One row: name on the left, its controls on the right.
    * cheats: [button text, full name, action, needs a second click]; null leaves that column empty.
+   * start is saveThenRun for cheats that change a lot.
    */
-  function ledgerRow(container, { name, note, icon, color, buttonClass = "" }, cheats) {
+  function ledgerRow(container, { name, note, icon, color, buttonClass = "", start = run }, cheats) {
     const row = el("cc-ledger");
     if (icon) {
       row.appendChild(setIcon(el("cc-ledger-icon"), null, icon));
@@ -1800,19 +2055,41 @@
         row.appendChild(el("cc-gap"));
         continue;
       }
-      const [buttonText, label, action, needsConfirmation] = cheat;
+      const [buttonText, label, action, needsConfirmation, startThis = start] = cheat;
       const button = el(`cc-btn ${buttonClass}`, buttonText);
       button.setAttribute("role", "button");
       if (needsConfirmation) {
-        withConfirmation(button, buttonText, () => run(label, action));
+        withConfirmation(button, buttonText, () => startThis(label, action));
       } else {
-        button.addEventListener("click", () => run(label, action));
+        button.addEventListener("click", () => startThis(label, action));
       }
       button.setAttribute("aria-label", label);
       row.appendChild(button);
     }
     container.appendChild(row);
     return row;
+  }
+
+  /** A row with Off and On. onChange may throw; the panel then reports it. */
+  function switchRow(container, name, note, isOn, onChange) {
+    const change = (on) => () => run(name, () => {
+      onChange(on);
+      return `${name}: ${t(on ? "ON" : "OFF")}`;
+    });
+    ledgerRow(container, { name, note }, []).appendChild(segmented([
+      [t("OFF"), !isOn, change(false), `${name}: ${t("OFF")}`],
+      [t("ON"), isOn, change(true), `${name}: ${t("ON")}`]
+    ]));
+  }
+
+  function everyTurnRow(container, name, note) {
+    const { key, act } = EVERY_TURN[name];
+    switchRow(container, t(key), note, state[name], (on) => {
+      state[name] = on;
+      if (on) {
+        act();
+      }
+    });
   }
 
   const TABS = {
@@ -1860,8 +2137,16 @@
         }));
         const removeButton = clickable("cc-btn", t("REMOVE_UNIT"), () => arm("removeUnit", null, t("REMOVE_UNIT")));
         armButtons.push({ node: removeButton, kind: "removeUnit", type: null });
-        bar.appendChild(removeButton);
         options.appendChild(bar);
+        const placing = el("cc-bar");
+        const perClick = el("cc-per-click");
+        perClick.appendChild(el("cc-for-label", t("AMOUNT")));
+        perClick.appendChild(segmented([1, 3, 5].map((count) => [`x${count}`, state.spawnCount === count, () => {
+          state.spawnCount = count;
+        }])));
+        placing.appendChild(perClick);
+        placing.appendChild(removeButton);
+        options.appendChild(placing);
         options.appendChild(searchBar(t("SEARCH_UNITS"), tierPicker(entries)));
         options.appendChild(filterRow("units", entries));
         const inTier = entries.filter((entry) => state.tier === "ALL" || entry.tier === state.tier);
@@ -1926,8 +2211,13 @@
         if (!isYou) {
           return;
         }
+        everyTurnRow(content, "keepGold", t("KEEP_GOLD_NOTE", "10,000"));
+        switchRow(content, t("SAVE_FIRST"), t("SAVE_FIRST_NOTE"), settings.saveFirst, (on) => {
+          settings.saveFirst = on;
+          saveSettings();
+        });
         for (const [key, kind] of [["ALL_TECHS", "tech"], ["ALL_CIVICS", "civic"]]) {
-          ledgerRow(content, { name: t(key), note: t("OF_THIS_AGE") }, [
+          ledgerRow(content, { name: t(key), note: t("OF_THIS_AGE"), start: saveThenRun }, [
             [t("LEARN_ALL"), t(key), () => learnAll(kind), true]
           ]);
         }
@@ -1951,7 +2241,7 @@
         ]);
         if (hasAgeProgress()) {
           const getNote = () => t("AGE_NOTE", ...ageProgress());
-          const row = ledgerRow(content, { name: t("AGE_PROGRESS"), note: getNote() }, [
+          const row = ledgerRow(content, { name: t("AGE_PROGRESS"), note: getNote(), start: saveThenRun }, [
             ["+10", `${t("AGE_PROGRESS")} +10`, addAgeProgress]
           ]);
           selectionNotes.push({ node: row.querySelector(".cc-ledger-note"), getNote });
@@ -1962,7 +2252,8 @@
           const label = `${t("AUTOPLAY")}: ${text}`;
           return [text, state.autoplayTurns === turns, () => {
             if (turns || state.autoplayTurns) {
-              run(label, () => setAutoplay(turns));
+              // Not again when only the number of turns changes.
+              (turns && !state.autoplayTurns ? saveThenRun : run)(label, () => setAutoplay(turns));
             }
             refreshArmed(); // shows what is really running if it was refused
           }, label];
@@ -1976,21 +2267,12 @@
       build(_options, content) {
         const row = (name, note, one, all) =>
           ledgerRow(content, { name, note, buttonClass: "cc-scope" }, [one, all]);
-        const switchRow = (name, note, isOn, onChange) => {
-          const change = (on) => () => run(name, () => {
-            onChange(on);
-            return `${name}: ${t(on ? "ON" : "OFF")}`;
-          });
-          ledgerRow(content, { name, note }, []).appendChild(segmented([
-            [t("OFF"), !isOn, change(false), `${name}: ${t("OFF")}`],
-            [t("ON"), isOn, change(true), `${name}: ${t("ON")}`]
-          ]));
-        };
+
 
         sectionTitle(content, t("UNITS"), selectedUnitNote);
         row(t("RESET_ACTION"), t("RESET_ACTION_NOTE"),
           [t("THIS_UNIT"), t("RESET_ACTION"), () => resetAction(requireUnit())], null);
-        switchRow(t("AUTO_RESET"), t("AUTO_RESET_NOTE"), state.autoReset, (on) => {
+        switchRow(content, t("AUTO_RESET"), t("AUTO_RESET_NOTE"), state.autoReset, (on) => {
           state.autoReset = on;
         });
         row(t("RESTORE_MOVEMENT"), null,
@@ -2004,17 +2286,14 @@
             Units.setDamage(requireUnit().id, 0);
             return t("HEALED");
           }],
-          [t("ALL_UNITS"), t("HEAL_ALL"), () => {
-            const ids = requirePlayer().Units.getUnitIds();
-            ids.forEach((id) => Units.setDamage(id, 0));
-            return t("ALL_HEALED", ids.length);
-          }]);
+          [t("ALL_UNITS"), t("HEAL_ALL"), () => t("ALL_HEALED", healAll())]);
+        everyTurnRow(content, "healEveryTurn", t("HEAL_TURN_NOTE"));
         row(t("ADD_XP"), t("ADD_XP_NOTE"),
           [t("THIS_UNIT"), t("ADD_XP"), () => {
             Units.changeExperience(requireUnit().id, 500);
             return t("ADD_XP");
           }], null);
-        switchRow(t("UNLIMITED"), t("UNLIMITED_NOTE"), state.unlimitedMoves, (on) => {
+        switchRow(content, t("UNLIMITED"), t("UNLIMITED_NOTE"), state.unlimitedMoves, (on) => {
           state.unlimitedMoves = on;
           if (on) {
             restoreAllMoves();
@@ -2042,6 +2321,7 @@
             city.BuildQueue.completeProduction();
             return inCity(city, t("PRODUCTION_FINISHED"));
           }], null);
+        everyTurnRow(content, "finishEveryTurn", t("FINISH_TURN_NOTE"));
         row(t("UPGRADE_CITY"), t("UPGRADE_CITY_NOTE"), [t("THIS_ONE"), t("UPGRADE_CITY"), upgradeToCity], null);
         ledgerRow(content, { name: t("AMOUNT"), note: t("AMOUNT_NOTE") }, []).appendChild(segmented(
           [1, 5, 10].map((amount) => [`x${amount}`, state.cityAmount === amount, () => {
@@ -2092,7 +2372,7 @@
           selectionNotes.push({ node: person.querySelector(".cc-ledger-note"), getNote });
           const choices = ledgerRow(content, { name: "" }, [
             [t("FORM_ALLIANCE"), `${t("FORM_ALLIANCE")}: ${name}`, () => formAlliance(other)],
-            [t("DECLARE_WAR"), `${t("DECLARE_WAR")}: ${name}`, () => declareWar(other), true],
+            [t("DECLARE_WAR"), `${t("DECLARE_WAR")}: ${name}`, () => declareWar(other), true, saveThenRun],
             [t("MAKE_PEACE"), `${t("MAKE_PEACE")}: ${name}`, () => makePeace(other)]
           ]);
           choices.classList.add("cc-ledger-pair");
@@ -2460,6 +2740,8 @@
   engine.on("AgeProgressionChanged", refreshSelectionNotes);
   engine.on("TechNodeCompleted", removeQuietPopups);
   engine.on("CultureNodeCompleted", removeQuietPopups);
+  engine.on("SaveComplete", onSaveComplete);
+  engine.on("LocalPlayerTurnBegin", onTurnBegin);
   // The game needs a moment to hand the empire back.
   engine.on("AutoplayEnded", () => setTimeout(autoplayEnded, 500));
   engine.on("UnitMoveComplete", (data) => refillMoves(data.unit));

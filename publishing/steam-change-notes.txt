@@ -1,15 +1,11 @@
-Version 3
+Version 4
 
 [list]
-[*][b]Diplomacy:[/b] a new tab to improve or worsen relations, form alliances, declare war and make peace.
-[*][b]Map:[/b] a new tab to change terrain, biomes and features by clicking tiles.
-[*][b]Towns and units:[/b] place a town, upgrade it to a city, and remove any unit by clicking it.
-[*][b]Other civilizations:[/b] give yields or units to anyone you have met.
-[*][b]Age progress:[/b] add 10 points for all players.
-[*][b]Autoplay:[/b] let the computer play 1, 5 or 10 turns.
-[*][b]Learn everything:[/b] get all technologies or civics of the current Age.
-[*][b]Units in order:[/b] each upgrade line has its own row, with unique units right below the unit they replace.
-[*][b]Bigger steps:[/b] up to 10 attribute points, population or resource slots per click, also for all settlements at once.
+[*][b]Favourites:[/b] click the star on a unit, resource or item to keep it at the top of its list, also in your next games.
+[*][b]Several units per click:[/b] place 1, 3 or 5 at once. The extra ones go to free tiles nearby.
+[*][b]Every turn:[/b] new switches to heal all your units, finish production in all your cities, and keep your gold at 10,000 or more.
+[*][b]Save before big cheats:[/b] learn all, Age progress, autoplay and declaring war first save your game as "Cheat Console". Your other saves are not touched, and you can switch this off on the Empire tab.
+[*][b]Free upgrade:[/b] turning a town into a city no longer costs gold.
 [/list]
 
-Save before you edit the map. Found a wrong translation? Please leave a comment.
+Found a problem or a wrong translation? Please leave a comment.

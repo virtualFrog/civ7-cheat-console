@@ -533,7 +533,7 @@
 			<Text>Превратить в город</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="ru_RU">
-			<Text>По обычной цене в золоте</Text>
+			<Text>Бесплатно</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="ru_RU">
 			<Text>Это уже город.</Text>
@@ -545,7 +545,7 @@
 			<Text>Теперь это город.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="ru_RU">
-			<Text>Сейчас невозможно. Хватает ли золота?</Text>
+			<Text>Сейчас невозможно.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="ru_RU">
 			<Text>Автоигра</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="ru_RU">
 			<Text>Война продолжается: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="ru_RU">
+			<Text>В избранное</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="ru_RU">
+			<Text>Убрать из избранного</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="ru_RU">
+			<Text>Лечить каждый ход</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="ru_RU">
+			<Text>Все ваши юниты</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="ru_RU">
+			<Text>Завершать стройку каждый ход</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="ru_RU">
+			<Text>Во всех ваших городах</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="ru_RU">
+			<Text>Пополнять золото</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="ru_RU">
+			<Text>Не меньше {1_Text} каждый ход</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="ru_RU">
+			<Text>Сохранять перед крупными читами</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="ru_RU">
+			<Text>Как «Cheat Console», отдельно</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="ru_RU">
+			<Text>Сначала сохраняю игру...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="ru_RU">
+			<Text>прошлое сохранение ещё идёт</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="ru_RU">
+			<Text>Не удалось сохранить, ничего не изменено. Повторите или выключите «{1_Text}».</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="ru_RU">
+			<Text>Место нашлось только для {1_Text} из {2_Text}: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

@@ -533,7 +533,7 @@
 			<Text>Converti in città</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_CITY_NOTE" Language="it_IT">
-			<Text>Al normale prezzo in oro</Text>
+			<Text>Gratis</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_ALREADY_CITY" Language="it_IT">
 			<Text>È già una città.</Text>
@@ -545,7 +545,7 @@
 			<Text>Ora è una città.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_UPGRADE_FAILED" Language="it_IT">
-			<Text>Ora non è possibile. Hai abbastanza oro?</Text>
+			<Text>Ora non è possibile.</Text>
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_AUTOPLAY" Language="it_IT">
 			<Text>Gioco automatico</Text>
@@ -591,6 +591,48 @@
 		</Replace>
 		<Replace Tag="LOC_CHEAT_CONSOLE_PEACE_FAILED" Language="it_IT">
 			<Text>La guerra continua: {1_Text}.</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_ADD" Language="it_IT">
+			<Text>Aggiungi ai preferiti</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FAV_REMOVE" Language="it_IT">
+			<Text>Rimuovi dai preferiti</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN" Language="it_IT">
+			<Text>Cura a ogni turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_HEAL_TURN_NOTE" Language="it_IT">
+			<Text>Tutte le tue unità</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN" Language="it_IT">
+			<Text>Completa produzione ogni turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_FINISH_TURN_NOTE" Language="it_IT">
+			<Text>In tutte le tue città</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD" Language="it_IT">
+			<Text>Mantieni pieno l'oro</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_KEEP_GOLD_NOTE" Language="it_IT">
+			<Text>Almeno {1_Text} a ogni turno</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST" Language="it_IT">
+			<Text>Salva prima dei trucchi grandi</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FIRST_NOTE" Language="it_IT">
+			<Text>Come "Cheat Console", a parte</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVING" Language="it_IT">
+			<Text>Prima salvo la partita...</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_STILL_SAVING" Language="it_IT">
+			<Text>l'ultimo salvataggio è ancora in corso</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SAVE_FAILED" Language="it_IT">
+			<Text>Salvataggio non riuscito, nulla è cambiato. Riprova o disattiva "{1_Text}".</Text>
+		</Replace>
+		<Replace Tag="LOC_CHEAT_CONSOLE_SPAWNED_SOME" Language="it_IT">
+			<Text>Solo {1_Text} su {2_Text} hanno trovato posto: {3_Text}.</Text>
 		</Replace>
 	</LocalizedText>
 </Database>

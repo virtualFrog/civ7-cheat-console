@@ -1,5 +1,12 @@
 # Changelog
 
+## 4
+
+- Favourites: click the star on a unit, resource or item to keep it at the top of its list. Favourites and the panel position are remembered between games.
+- Place 1, 3 or 5 units per click. The extra ones go to free tiles nearby.
+- New switches: heal all your units every turn, finish production in all your cities every turn, and keep your gold at 10,000 or more.
+- Save before big cheats: learning everything, Age progress, autoplay and declaring war first save your game as "Cheat Console". Your other saves are not touched, and you can switch this off on the Empire tab.
+- Upgrading a town to a city is now free.
 ## 3
 
 - New Diplomacy tab: improve or worsen relations, form alliances, declare war and make peace.

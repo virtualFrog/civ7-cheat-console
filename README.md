@@ -10,15 +10,17 @@ By nevi0.
 ## Features
 
 - **Resources:** add any resource straight to your empire, or click tiles to place and clear them.
-- **Units:** pick any unit of the current Age, then click tiles to spawn it. Filter by type and tier.
+- **Units:** pick any unit of the current Age, then click tiles to spawn it. Filter by type and tier, and place 1, 3 or 5 per click.
 - **Items:** grant great works and inventory items.
 - **Empire:** gold, influence, science, culture and happiness; finish the current tech or civic, or learn all of this Age; start a celebration; attribute points and policy slots; reveal the map.
-- **Units and settlements:** let a unit attack again in the same turn, by hand or after every attack, heal, restore movement, unlimited movement, commander XP; finish production, add population and resource slots; repair buildings and districts; upgrade a town to a city.
+- **Units and settlements:** let a unit attack again in the same turn, by hand or after every attack, heal, restore movement, unlimited movement, commander XP; finish production, add population and resource slots; repair buildings and districts; upgrade a town to a city for free.
 - **Diplomacy:** improve or worsen relations with civilizations you have met, form alliances, declare war or make peace.
 - **Map:** change terrain, biomes and features, or place towns, by clicking tiles.
 - **Other civilizations:** give yields or units to anyone you have met. Remove any unit by clicking it.
 - **Age progress:** add 10 points for all players. It comes as a Future Tech, with its usual rewards.
 - **Autoplay:** let the computer play 1, 5 or 10 turns for you.
+- **Every turn:** switches that heal all your units, finish production in all your cities or keep your gold at 10,000 or more.
+- **Favourites:** click the star on a unit, resource or item to keep it at the top of its list.
 - **Search:** find any resource, unit or item by name.
 - **Panel:** drag it anywhere by its title, minimise it, or snap it to either side.
 
@@ -45,7 +47,7 @@ Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedet
 
 ## Good to know
 
-- Cheats change your game for good. Save first.
+- Cheats change your game for good. Learning everything, Age progress, autoplay and declaring war first save it as "Cheat Console", unless you switch that off on the Empire tab. Save yourself before the others.
 - Cheats are disabled in online multiplayer.
 - Only units of the current Age can be spawned, because the game does not load the others.
 - Great works need a free slot in one of your buildings.
