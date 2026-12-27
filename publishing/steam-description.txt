@@ -15,7 +15,7 @@ Press [b]F2[/b] in game, or click the wand button in the row at the top left.
 [*][b]Autoplay:[/b] let the computer play 1, 5 or 10 turns for you.
 [*][b]Reveal the map:[/b] explore all of it, or remove the fog of war.
 [*][b]Command your units:[/b] attack again in the same turn, by hand or automatically after every attack, heal, restore movement, switch on unlimited movement, or give commanders experience.
-[*][b]Help your settlements:[/b] repair damage, finish production, add population and resource slots.
+[*][b]Help your settlements:[/b] repair damage, finish production, add population and resource slots, or upgrade a town to a city.
 [/list]
 
 You can search resources, units and items by name. Drag the panel anywhere by its title, or minimise it while you place things.
@@ -34,5 +34,7 @@ You can search resources, units and items by name. Drag the panel anywhere by it
 
 [h2]Found a problem?[/h2]
 Leave a comment with what you clicked and the message at the bottom of the panel.
+
+The source code and older versions are on [url=https://github.com/virtualFrog/civ7-cheat-console]GitHub[/url].
 
 Made by nevi0. This is an unofficial fan project, not affiliated with Firaxis Games or 2K.

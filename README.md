@@ -22,6 +22,14 @@ By nevi0.
 - **Search:** find any resource, unit or item by name.
 - **Panel:** drag it anywhere by its title, minimise it, or snap it to either side.
 
+## Screenshots
+
+![Map tab](publishing/screenshots/version-3/2-map.jpg)
+
+![Diplomacy tab](publishing/screenshots/version-3/3-diplomacy.jpg)
+
+More in [publishing/screenshots/version-3](publishing/screenshots/version-3).
+
 ## Use
 
 Press **F2** in game, or click the wand button in the row at the top left.
